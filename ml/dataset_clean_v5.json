@@ -1,0 +1,15 @@
+{
+  "source": "pip_finetune_v5.jsonl",
+  "kept": 55176,
+  "dropped": 33704,
+  "stats": {
+    "input": 88880,
+    "dropped/too-long": 1720,
+    "dropped/duplicate-pair": 31984
+  },
+  "unique_replies_before": 12126,
+  "unique_replies_after": 11094,
+  "unique_situations": 1602,
+  "actions_seen": {},
+  "mean_words": 11.26
+}

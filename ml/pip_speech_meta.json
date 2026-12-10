@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "params": 59141,
+  "frames": 144,
+  "slots": 17,
+  "drives": 10,
+  "onnx_agreement": 1.0,
+  "eval": {
+    "generated": 400,
+    "distinct_ratio": 0.9325,
+    "novel": 71,
+    "mood_overlap": 0,
+    "registers": {
+      "warm": 63,
+      "tired": 44,
+      "cold": 68,
+      "bright": 37,
+      "hollow": 47,
+      "afraid": 43,
+      "proud": 42,
+      "sad": 56
+    }
+  },
+  "shipped": "pip_speech.onnx (fp32)"
+}

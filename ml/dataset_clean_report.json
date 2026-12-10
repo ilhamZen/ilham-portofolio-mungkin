@@ -1,0 +1,30 @@
+{
+  "source": "pip_finetune_v4.jsonl",
+  "kept": 6636,
+  "dropped": 122164,
+  "stats": {
+    "input": 128800,
+    "action_tag_stripped": 26581,
+    "dropped/duplicate-pair": 118872,
+    "dropped/overrepresented": 3292
+  },
+  "unique_replies_before": 1367,
+  "unique_replies_after": 292,
+  "unique_situations": 1262,
+  "actions_seen": {
+    "mark_ore": 5945,
+    "speed_you": 3755,
+    "light_up": 2899,
+    "lift_you": 2411,
+    "strike_one": 2258,
+    "give_food": 2223,
+    "give_potion": 1981,
+    "warm_you": 1819,
+    "fetch_item": 1564,
+    "scout_ahead": 613,
+    "shield_you": 581,
+    "frighten": 356,
+    "ally_help": 176
+  },
+  "mean_words": 6.62
+}

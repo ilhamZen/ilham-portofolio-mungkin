@@ -1,0 +1,1024 @@
+{
+ "mobs": [
+  [
+   "Allay",
+   "allay"
+  ],
+  [
+   "Armadillo",
+   "armadillo"
+  ],
+  [
+   "Armor Stand",
+   "armor_stand"
+  ],
+  [
+   "Axolotl",
+   "axolotl"
+  ],
+  [
+   "Bat",
+   "bat"
+  ],
+  [
+   "Bee",
+   "bee"
+  ],
+  [
+   "Blaze",
+   "blaze"
+  ],
+  [
+   "Bogged",
+   "bogged"
+  ],
+  [
+   "Breeze",
+   "breeze"
+  ],
+  [
+   "Camel",
+   "camel"
+  ],
+  [
+   "Camel Husk",
+   "camel_husk"
+  ],
+  [
+   "Cat",
+   "cat"
+  ],
+  [
+   "Cave Spider",
+   "cave_spider"
+  ],
+  [
+   "Chicken",
+   "chicken"
+  ],
+  [
+   "Cod",
+   "cod"
+  ],
+  [
+   "Copper Golem",
+   "copper_golem"
+  ],
+  [
+   "Cow",
+   "cow"
+  ],
+  [
+   "Creaking",
+   "creaking"
+  ],
+  [
+   "Creeper",
+   "creeper"
+  ],
+  [
+   "Dolphin",
+   "dolphin"
+  ],
+  [
+   "Donkey",
+   "donkey"
+  ],
+  [
+   "Drowned",
+   "drowned"
+  ],
+  [
+   "Elder Guardian",
+   "elder_guardian"
+  ],
+  [
+   "Ender Dragon",
+   "ender_dragon"
+  ],
+  [
+   "Enderman",
+   "enderman"
+  ],
+  [
+   "Endermite",
+   "endermite"
+  ],
+  [
+   "Evoker",
+   "evoker"
+  ],
+  [
+   "Fox",
+   "fox"
+  ],
+  [
+   "Frog",
+   "frog"
+  ],
+  [
+   "Frostbite",
+   "frostbite"
+  ],
+  [
+   "Ghast",
+   "ghast"
+  ],
+  [
+   "Giant",
+   "giant"
+  ],
+  [
+   "Glow Squid",
+   "glow_squid"
+  ],
+  [
+   "Goat",
+   "goat"
+  ],
+  [
+   "Guardian",
+   "guardian"
+  ],
+  [
+   "Happy Ghast",
+   "happy_ghast"
+  ],
+  [
+   "Hoglin",
+   "hoglin"
+  ],
+  [
+   "Horse",
+   "horse"
+  ],
+  [
+   "Husk",
+   "husk"
+  ],
+  [
+   "Illusioner",
+   "illusioner"
+  ],
+  [
+   "Iron Golem",
+   "iron_golem"
+  ],
+  [
+   "Llama",
+   "llama"
+  ],
+  [
+   "Magma Cube",
+   "magma_cube"
+  ],
+  [
+   "Mooshroom",
+   "mooshroom"
+  ],
+  [
+   "Mule",
+   "mule"
+  ],
+  [
+   "Nautilus",
+   "nautilus"
+  ],
+  [
+   "Ocelot",
+   "ocelot"
+  ],
+  [
+   "Panda",
+   "panda"
+  ],
+  [
+   "Parched",
+   "parched"
+  ],
+  [
+   "Parrot",
+   "parrot"
+  ],
+  [
+   "Phantom",
+   "phantom"
+  ],
+  [
+   "Pig",
+   "pig"
+  ],
+  [
+   "Piglin",
+   "piglin"
+  ],
+  [
+   "Piglin Brute",
+   "piglin_brute"
+  ],
+  [
+   "Pillager",
+   "pillager"
+  ],
+  [
+   "Player",
+   "player"
+  ],
+  [
+   "Polar Bear",
+   "polar_bear"
+  ],
+  [
+   "Pufferfish",
+   "pufferfish"
+  ],
+  [
+   "Rabbit",
+   "rabbit"
+  ],
+  [
+   "Ravager",
+   "ravager"
+  ],
+  [
+   "Salmon",
+   "salmon"
+  ],
+  [
+   "Sheep",
+   "sheep"
+  ],
+  [
+   "Shulker",
+   "shulker"
+  ],
+  [
+   "Silverfish",
+   "silverfish"
+  ],
+  [
+   "Skeleton",
+   "skeleton"
+  ],
+  [
+   "Skeleton Horse",
+   "skeleton_horse"
+  ],
+  [
+   "Slime",
+   "slime"
+  ],
+  [
+   "Sniffer",
+   "sniffer"
+  ],
+  [
+   "Snow Golem",
+   "snow_golem"
+  ],
+  [
+   "Spider",
+   "spider"
+  ],
+  [
+   "Squid",
+   "squid"
+  ],
+  [
+   "Stray",
+   "stray"
+  ],
+  [
+   "Strider",
+   "strider"
+  ],
+  [
+   "Sulfur Cube",
+   "sulfur_cube"
+  ],
+  [
+   "Tadpole",
+   "tadpole"
+  ],
+  [
+   "Trader Llama",
+   "trader_llama"
+  ],
+  [
+   "Tropical Fish",
+   "tropical_fish"
+  ],
+  [
+   "Turtle",
+   "turtle"
+  ],
+  [
+   "Vex",
+   "vex"
+  ],
+  [
+   "Villager",
+   "villager"
+  ],
+  [
+   "Vindicator",
+   "vindicator"
+  ],
+  [
+   "Wandering Trader",
+   "wandering_trader"
+  ],
+  [
+   "Warden",
+   "warden"
+  ],
+  [
+   "Witch",
+   "witch"
+  ],
+  [
+   "Wither",
+   "wither"
+  ],
+  [
+   "Wither Skeleton",
+   "wither_skeleton"
+  ],
+  [
+   "Wolf",
+   "wolf"
+  ],
+  [
+   "Zoglin",
+   "zoglin"
+  ],
+  [
+   "Zombie",
+   "zombie"
+  ],
+  [
+   "Zombie Horse",
+   "zombie_horse"
+  ],
+  [
+   "Zombie Nautilus",
+   "zombie_nautilus"
+  ],
+  [
+   "Zombie Villager",
+   "zombie_villager"
+  ],
+  [
+   "Zombified Piglin",
+   "zombified_piglin"
+  ],
+  [
+   "Area Effect Cloud",
+   "area_effect_cloud"
+  ],
+  [
+   "Cushion",
+   "cushion"
+  ],
+  [
+   "End Crystal",
+   "end_crystal"
+  ],
+  [
+   "Evoker Fangs",
+   "evoker_fangs"
+  ],
+  [
+   "Fishing Bobber",
+   "fishing_bobber"
+  ],
+  [
+   "Glow Item Frame",
+   "glow_item_frame"
+  ],
+  [
+   "Item Frame",
+   "item_frame"
+  ],
+  [
+   "Leash Knot",
+   "leash_knot"
+  ],
+  [
+   "Lightning Bolt",
+   "lightning_bolt"
+  ],
+  [
+   "Mannequin",
+   "mannequin"
+  ],
+  [
+   "Marker",
+   "marker"
+  ],
+  [
+   "Interaction",
+   "interaction"
+  ],
+  [
+   "Ominous Item Spawner",
+   "ominous_item_spawner"
+  ],
+  [
+   "Block Display",
+   "block_display"
+  ],
+  [
+   "Item Display",
+   "item_display"
+  ],
+  [
+   "Text Display",
+   "text_display"
+  ],
+  [
+   "Painting",
+   "painting"
+  ],
+  [
+   "Arrow",
+   "arrow"
+  ],
+  [
+   "Breeze Wind Charge",
+   "breeze_wind_charge"
+  ],
+  [
+   "Dragon Fireball",
+   "dragon_fireball"
+  ],
+  [
+   "Egg",
+   "egg"
+  ],
+  [
+   "Ender Pearl",
+   "ender_pearl"
+  ],
+  [
+   "Bottle o' Enchanting",
+   "experience_bottle"
+  ],
+  [
+   "Eye of Ender",
+   "eye_of_ender"
+  ],
+  [
+   "Fireball",
+   "fireball"
+  ],
+  [
+   "Firework Rocket",
+   "firework_rocket"
+  ],
+  [
+   "Ice Ball",
+   "ice_ball"
+  ],
+  [
+   "Lingering Potion",
+   "lingering_potion"
+  ],
+  [
+   "Llama Spit",
+   "llama_spit"
+  ],
+  [
+   "Splash Potion",
+   "splash_potion"
+  ],
+  [
+   "Shulker Bullet",
+   "shulker_bullet"
+  ],
+  [
+   "Small Fireball",
+   "small_fireball"
+  ],
+  [
+   "Snowball",
+   "snowball"
+  ],
+  [
+   "Spectral Arrow",
+   "spectral_arrow"
+  ],
+  [
+   "Trident",
+   "trident"
+  ],
+  [
+   "Wind Charge",
+   "wind_charge"
+  ],
+  [
+   "Wither Skull",
+   "wither_skull"
+  ],
+  [
+   "Acacia Boat",
+   "acacia_boat"
+  ],
+  [
+   "Acacia Boat with Chest",
+   "acacia_chest_boat"
+  ],
+  [
+   "Bamboo Raft with Chest",
+   "bamboo_chest_raft"
+  ],
+  [
+   "Bamboo Raft",
+   "bamboo_raft"
+  ],
+  [
+   "Birch Boat",
+   "birch_boat"
+  ],
+  [
+   "Birch Boat with Chest",
+   "birch_chest_boat"
+  ],
+  [
+   "Cherry Boat",
+   "cherry_boat"
+  ],
+  [
+   "Cherry Boat with Chest",
+   "cherry_chest_boat"
+  ],
+  [
+   "Minecart with Chest",
+   "chest_minecart"
+  ],
+  [
+   "Minecart with Command Block",
+   "command_block_minecart"
+  ],
+  [
+   "Dark Oak Boat",
+   "dark_oak_boat"
+  ],
+  [
+   "Dark Oak Boat with Chest",
+   "dark_oak_chest_boat"
+  ],
+  [
+   "Minecart with Furnace",
+   "furnace_minecart"
+  ],
+  [
+   "Minecart with Hopper",
+   "hopper_minecart"
+  ],
+  [
+   "Jungle Boat",
+   "jungle_boat"
+  ],
+  [
+   "Jungle Boat with Chest",
+   "jungle_chest_boat"
+  ],
+  [
+   "Mangrove Boat",
+   "mangrove_boat"
+  ],
+  [
+   "Mangrove Boat with Chest",
+   "mangrove_chest_boat"
+  ],
+  [
+   "Minecart",
+   "minecart"
+  ],
+  [
+   "Oak Boat",
+   "oak_boat"
+  ],
+  [
+   "Oak Boat with Chest",
+   "oak_chest_boat"
+  ],
+  [
+   "Pale Oak Boat",
+   "pale_oak_boat"
+  ],
+  [
+   "Pale Oak Boat with Chest",
+   "pale_oak_chest_boat"
+  ],
+  [
+   "Poplar Boat",
+   "poplar_boat"
+  ],
+  [
+   "Poplar Boat with Chest",
+   "poplar_chest_boat"
+  ],
+  [
+   "Minecart with Monster Spawner",
+   "spawner_minecart"
+  ],
+  [
+   "Spruce Boat",
+   "spruce_boat"
+  ],
+  [
+   "Spruce Boat with Chest",
+   "spruce_chest_boat"
+  ],
+  [
+   "Minecart with TNT",
+   "tnt_minecart"
+  ],
+  [
+   "Falling Block",
+   "falling_block"
+  ],
+  [
+   "Primed TNT",
+   "tnt"
+  ],
+  [
+   "Experience Orb",
+   "experience_orb"
+  ],
+  [
+   "Item",
+   "item"
+  ]
+ ],
+ "effects": [
+  [
+   "Absorption",
+   "absorption"
+  ],
+  [
+   "Bad Omen",
+   "bad_omen"
+  ],
+  [
+   "Blindness",
+   "blindness"
+  ],
+  [
+   "Breath of the Nautilus",
+   "breath_of_the_nautilus"
+  ],
+  [
+   "Conduit Power",
+   "conduit_power"
+  ],
+  [
+   "Darkness",
+   "darkness"
+  ],
+  [
+   "Dolphin's Grace",
+   "dolphins_grace"
+  ],
+  [
+   "Fire Resistance",
+   "fire_resistance"
+  ],
+  [
+   "Glowing",
+   "glowing"
+  ],
+  [
+   "Haste",
+   "haste"
+  ],
+  [
+   "Health Boost",
+   "health_boost"
+  ],
+  [
+   "Hero of the Village",
+   "hero_of_the_village"
+  ],
+  [
+   "Hunger",
+   "hunger"
+  ],
+  [
+   "Infested",
+   "infested"
+  ],
+  [
+   "Instant Health",
+   "instant_health"
+  ],
+  [
+   "Instant Damage",
+   "instant_damage"
+  ],
+  [
+   "Invisibility",
+   "invisibility"
+  ],
+  [
+   "Jump Boost",
+   "jump_boost"
+  ],
+  [
+   "Levitation",
+   "levitation"
+  ],
+  [
+   "Luck",
+   "luck"
+  ],
+  [
+   "Mining Fatigue",
+   "mining_fatigue"
+  ],
+  [
+   "Nausea",
+   "nausea"
+  ],
+  [
+   "Night Vision",
+   "night_vision"
+  ],
+  [
+   "Oozing",
+   "oozing"
+  ],
+  [
+   "Poison",
+   "poison"
+  ],
+  [
+   "Raid Omen",
+   "raid_omen"
+  ],
+  [
+   "Regeneration",
+   "regeneration"
+  ],
+  [
+   "Resistance",
+   "resistance"
+  ],
+  [
+   "Saturation",
+   "saturation"
+  ],
+  [
+   "Slow Falling",
+   "slow_falling"
+  ],
+  [
+   "Slowness",
+   "slowness"
+  ],
+  [
+   "Speed",
+   "speed"
+  ],
+  [
+   "Strength",
+   "strength"
+  ],
+  [
+   "Trial Omen",
+   "trial_omen"
+  ],
+  [
+   "Bad Luck",
+   "unluck"
+  ],
+  [
+   "Water Breathing",
+   "water_breathing"
+  ],
+  [
+   "Weakness",
+   "weakness"
+  ],
+  [
+   "Weaving",
+   "weaving"
+  ],
+  [
+   "Wind Charged",
+   "wind_charged"
+  ],
+  [
+   "Wither",
+   "wither"
+  ]
+ ],
+ "structures": [
+  [
+   "Bamboo Jungle Abandoned Camp",
+   "abandoned_camp_bamboo_jungle"
+  ],
+  [
+   "Birch Forest Abandoned Camp",
+   "abandoned_camp_birch_forest"
+  ],
+  [
+   "Cherry Grove Abandoned Camp",
+   "abandoned_camp_cherry_grove"
+  ],
+  [
+   "Dappled Forest Abandoned Camp",
+   "abandoned_camp_dappled_forest"
+  ],
+  [
+   "Flower Forest Abandoned Camp",
+   "abandoned_camp_flower_forest"
+  ],
+  [
+   "Forest Abandoned Camp",
+   "abandoned_camp_forest"
+  ],
+  [
+   "Meadow Abandoned Camp",
+   "abandoned_camp_meadow"
+  ],
+  [
+   "Old Growth Birch Forest Abandoned Camp",
+   "abandoned_camp_old_growth_birch_forest"
+  ],
+  [
+   "Old Growth Pine Taiga Abandoned Camp",
+   "abandoned_camp_old_growth_pine_taiga"
+  ],
+  [
+   "Old Growth Spruce Taiga Abandoned Camp",
+   "abandoned_camp_old_growth_spruce_taiga"
+  ],
+  [
+   "Pale Garden Abandoned Camp",
+   "abandoned_camp_pale_garden"
+  ],
+  [
+   "Savanna Abandoned Camp",
+   "abandoned_camp_savanna"
+  ],
+  [
+   "Snowy Taiga Abandoned Camp",
+   "abandoned_camp_snowy_taiga"
+  ],
+  [
+   "Sparse Jungle Abandoned Camp",
+   "abandoned_camp_sparse_jungle"
+  ],
+  [
+   "Swamp Abandoned Camp",
+   "abandoned_camp_swamp"
+  ],
+  [
+   "Taiga Abandoned Camp",
+   "abandoned_camp_taiga"
+  ],
+  [
+   "Windswept Forest Abandoned Camp",
+   "abandoned_camp_windswept_forest"
+  ],
+  [
+   "Wooded Badlands Abandoned Camp",
+   "abandoned_camp_wooded_badlands"
+  ],
+  [
+   "Ancient City",
+   "ancient_city"
+  ],
+  [
+   "Bastion Remnant",
+   "bastion_remnant"
+  ],
+  [
+   "Buried Treasure",
+   "buried_treasure"
+  ],
+  [
+   "Desert Pyramid",
+   "desert_pyramid"
+  ],
+  [
+   "End City",
+   "end_city"
+  ],
+  [
+   "Nether Fortress",
+   "fortress"
+  ],
+  [
+   "Igloo",
+   "igloo"
+  ],
+  [
+   "Jungle Pyramid",
+   "jungle_pyramid"
+  ],
+  [
+   "Woodland Mansion",
+   "mansion"
+  ],
+  [
+   "Mineshaft",
+   "mineshaft"
+  ],
+  [
+   "Badlands Mineshaft",
+   "mineshaft_mesa"
+  ],
+  [
+   "Ocean Monument",
+   "monument"
+  ],
+  [
+   "Nether Fossil",
+   "nether_fossil"
+  ],
+  [
+   "Warm Ocean Ruins",
+   "ocean_ruin_warm"
+  ],
+  [
+   "Cold Ocean Ruins",
+   "ocean_ruin_cold"
+  ],
+  [
+   "Pillager Outpost",
+   "pillager_outpost"
+  ],
+  [
+   "Ruined Portal",
+   "ruined_portal"
+  ],
+  [
+   "Desert Ruined Portal",
+   "ruined_portal_desert"
+  ],
+  [
+   "Jungle Ruined Portal",
+   "ruined_portal_jungle"
+  ],
+  [
+   "Mountain Ruined Portal",
+   "ruined_portal_mountain"
+  ],
+  [
+   "Ocean Ruined Portal",
+   "ruined_portal_ocean"
+  ],
+  [
+   "Swamp Ruined Portal",
+   "ruined_portal_swamp"
+  ],
+  [
+   "Shipwreck",
+   "shipwreck"
+  ],
+  [
+   "Beached Shipwreck",
+   "shipwreck_beached"
+  ],
+  [
+   "Stronghold",
+   "stronghold"
+  ],
+  [
+   "Swamp Hut",
+   "swamp_hut"
+  ],
+  [
+   "Trail Ruins",
+   "trail_ruins"
+  ],
+  [
+   "Trial Chambers",
+   "trial_chambers"
+  ],
+  [
+   "Plains Village",
+   "village_plains"
+  ],
+  [
+   "Snowy Village",
+   "village_snowy"
+  ],
+  [
+   "Savanna Village",
+   "village_savanna"
+  ],
+  [
+   "Desert Village",
+   "village_desert"
+  ],
+  [
+   "Taiga Village",
+   "village_taiga"
+  ]
+ ]
+}
