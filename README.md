@@ -4,10 +4,6 @@
 
 *"Jika pertanyaannya adalah: 'Apakah AI bisa jalan di server tanpa sinyal dan tanpa API berbayar?'—jawabannya bisa. Saya sudah mengujinya, dan berhasil."*
 
-![Java](https://shields.io)
-![PaperMC](https://shields.io)
-![ONNX](https://shields.io)
-![Status](https://shields.io)
 
 <img src="screenshots/pip_allay.png" alt="Pip AI Companion" width="380"/>
 
