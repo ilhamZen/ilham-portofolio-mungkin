@@ -4,7 +4,7 @@
 
 > **"Jika pertanyaannya adalah: *'Apakah AI bisa jalan di server tanpa sinyal dan tanpa API berbayar?'*—jawabannya bisa. Saya sudah mengujinya, dan berhasil."**
 
-`Java 21+` • `PaperMC / Spigot` • `Embedded ONNX Runtime` • `Custom BPE Tokenizer` • `100% Offline`
+`Java 25 (Wajib)` • `Paper / Purpur 26.3` • `Embedded ONNX Runtime` • `Custom BPE Tokenizer` • `100% Offline`
 
 <br>
 
@@ -12,7 +12,8 @@
 
 <br>
 
-*Prototipe pendamping otonom berbasis kecerdasan buatan yang berjalan mandiri di dalam satu arsip `.jar` (~281 MB) tanpa koneksi internet maupun API cloud pihak ketiga.*
+> ⚠️ **STATUS PROYEK: EXPERIMENTAL & ABANDONED (DITINGGALKAN)**  
+> *Proyek ini dibuat murni sebagai eksperimen R&D untuk menguji seberapa jauh model AI lokal dapat berjalan mandiri di dalam arsip plugin Minecraft tanpa internet. Pengembangan sudah dihentikan sepenuhnya dan tidak akan menerima pembaruan fitur atau perbaikan bug lagi.*
 
 </div>
 
@@ -20,7 +21,7 @@
 
 ## Ringkasan Proyek
 
-Mayoritas plugin AI untuk Minecraft hanyalah perantara (*wrapper*) ringan yang mengirim permintaan ke API berbayar seperti OpenAI atau Gemini. **NobleCompanion** mengambil pendekatan berbeda dengan membundel seluruh jaringan saraf, *tokenizer*, dan *native runtime* langsung di dalam plugin server.
+Mayoritas plugin AI untuk Minecraft hanyalah perantara (*wrapper*) ringan yang mengirim permintaan ke API berbayar seperti OpenAI atau Gemini. **NobleCompanion** mengambil pendekatan berbeda dengan membundel seluruh jaringan saraf, *tokenizer*, dan *native runtime* langsung di dalam satu arsip `.jar` (`~281 MB`).
 
 Hasilnya adalah **Pip**—entitas pendamping melayang yang mampu membaca konteks lingkungan pemain secara proaktif, mengambil keputusan taktis secara otonom, dan merespons dalam bahasa alami tanpa membebani performa server.
 
@@ -45,7 +46,7 @@ Hasilnya adalah **Pip**—entitas pendamping melayang yang mampu membaca konteks
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────┐
-│                        MINECRAFT SERVER (PAPERMC)                       │
+│                    MINECRAFT SERVER (PAPER / PURPUR 26.3)               │
 │                                                                         │
 │   [ PlayerContextUpdater ] ──► Y-Level, Cuaca, Bahaya, HP & Stamina     │
 │              │                                                          │
@@ -79,22 +80,29 @@ Jaringan saraf ringan (`16 -> 132 -> 68 -> 22`) yang mengevaluasi kondisi pemain
 
 ---
 
-## Hardware Benchmark & Batasan Rekayasa (*Engineering Trade-offs*)
+## Hardware Benchmark & Alasan Proyek Ditinggalkan (*Honest Retrospective*)
 
 | Metrik Pengujian | Hasil Benchmark | Keterangan |
 | :--- | :--- | :--- |
+| **Versi Server Uji Terakhir** | **Paper / Purpur 26.3** | Berjalan di lingkungan Minecraft 26.3 |
+| **Kebutuhan Runtime** | **Java 25 (Wajib)** | Disesuaikan dengan standar JDK 25 pada Paper/Purpur 26.3 |
 | **Perangkat Uji** | NVIDIA Quadro T1000 (4 GB VRAM) | Berjalan bersamaan dengan Server + Client Minecraft |
 | **Kecepatan Inferensi** | **~60 tokens/sec** | Respons dialog terasa instan (*real-time*) |
 | **Stabilitas Server** | **20.00 TPS (`~3.13 ms MSPT`)** | Jauh di bawah batas lag server (`50.00 ms MSPT`) |
 | **Koneksi Internet** | **0 KB/s (100% Offline)** | Seluruh bobot model & ONNX native dibundel di `.jar` |
 
-> **Status Proyek — *Completed Proof of Concept (Archived)*:**  
-> Eksperimen ini berhasil membuktikan hipotesis bahwa model AI lokal dapat berjalan mandiri di dalam arsip plugin Minecraft pada GPU berkapasitas 4 GB VRAM dengan kecepatan `~60 t/s` tanpa menurunkan TPS server. Pengembangan fitur lanjutan dihentikan setelah batas *latency vs. intelligence trade-off* pada model berukuran kecil terpetakan secara empiris.
+### Kenapa Proyek Ini Ditinggalkan?
+1. **Batas *Latency vs. Intelligence Trade-off*:** Target utama eksperimen ini adalah **cepat dan ringan** (`~60 t/s` di VRAM 4 GB). Namun, model berukuran kecil yang mengejar kecepatan tinggi memiliki kapasitas penalaran terbatas—dialognya masih terasa kaku dan cenderung berulang.
+2. **Kompleksitas *Data Curation*:** Membuat dialog AI kecil terasa benar-benar natural membutuhkan proses kurasi dataset sintetis yang sangat panjang dibandingkan tujuan awal proyek ini yang hanya untuk eksperimen teknis (*proof of concept*).
+3. **Tujuan Eksperimen Sudah Tercapai:** Pertanyaan utama mengenai apakah AI lokal dapat berjalan *offline* di dalam plugin server pada perangkat terbatas sudah terjawab dan terbukti berhasil.
 
 ---
 
-## Instalasi & Uji Coba
+## Persyaratan & Cara Menjalankan
+
+* **Runtime:** **Java 25** (wajib — tidak kompatibel dengan Java versi di bawahnya).
+* **Server Software:** **Paper 26.3** atau **Purpur 26.3** (versi terakhir yang diuji).
 
 1. Unduh file rilis final **`NobleCompanion.jar` (~281 MB)** pada halaman **[Releases](../../releases)** di repositori ini.
-2. Salin file `.jar` tersebut ke dalam folder `plugins/` pada server **Paper / Purpur** (direkomendasikan Java 21+).
+2. Salin file `.jar` tersebut ke dalam folder `plugins/` pada server **Paper / Purpur 26.3** yang berjalan dengan **Java 25**.
 3. Jalankan server dan gunakan perintah `/pip` di dalam permainan untuk memanggil pendamping.
