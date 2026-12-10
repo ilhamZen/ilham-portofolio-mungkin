@@ -80,7 +80,18 @@ Jaringan saraf ringan (`16 -> 132 -> 68 -> 22`) yang mengevaluasi kondisi pemain
 
 ---
 
-## Hardware Benchmark & Alasan Proyek Ditinggalkan (*Honest Retrospective*)
+## Known Bugs & Keterbatasan (*Honest Issue Log*)
+
+Karena berstatus eksperimen yang dihentikan (*abandoned*), plugin ini masih memiliki sejumlah bug dan perilaku yang belum sempurna:
+
+* **Sering Diam di Tempat (*Idle State*):** Entitas Pip terkadang hanya diam saja secara fisik; meskipun terlihat diam, sistem sensornya tetap aktif memantau kondisi di sekitar pemain dari jarak berapa pun.
+* **Spam & Berisik Saat Panik (*Danger Cooldown Bug*):** Pip mampu mendeteksi ancaman bahaya di sekitar pemain dengan akurat, namun ketika memasuki status panik/darurat, mekanisme *cooldown* sering terlewati sehingga ia membanjiri *chat* (*spam*) dan terdengar berisik.
+* **Variasi Kalimat Terbatas (*Repetitive Output*):** Akibat ukuran model yang dipangkas demi mengejar kecepatan tinggi dan penggunaan *synthetic dataset*, struktur kalimat yang dihasilkan masih sering terasa mirip satu sama lain.
+* **Glitch pada *Custom Tokenizer*:** Pada kondisi kombinasi input tertentu, proses *decoding* BPE tokenizer terkadang meleset dan memunculkan karakter atau simbol yang tidak jelas di dalam *chat*.
+
+---
+
+## Hardware Benchmark & Alasan Proyek Ditinggalkan
 
 | Metrik Pengujian | Hasil Benchmark | Keterangan |
 | :--- | :--- | :--- |
@@ -92,8 +103,8 @@ Jaringan saraf ringan (`16 -> 132 -> 68 -> 22`) yang mengevaluasi kondisi pemain
 | **Koneksi Internet** | **0 KB/s (100% Offline)** | Seluruh bobot model & ONNX native dibundel di `.jar` |
 
 ### Kenapa Proyek Ini Ditinggalkan?
-1. **Batas *Latency vs. Intelligence Trade-off*:** Target utama eksperimen ini adalah **cepat dan ringan** (`~60 t/s` di VRAM 4 GB). Namun, model berukuran kecil yang mengejar kecepatan tinggi memiliki kapasitas penalaran terbatas—dialognya masih terasa kaku dan cenderung berulang.
-2. **Kompleksitas *Data Curation*:** Membuat dialog AI kecil terasa benar-benar natural membutuhkan proses kurasi dataset sintetis yang sangat panjang dibandingkan tujuan awal proyek ini yang hanya untuk eksperimen teknis (*proof of concept*).
+1. **Batas *Latency vs. Intelligence Trade-off*:** Target utama eksperimen ini adalah **cepat dan ringan** (`~60 t/s` di VRAM 4 GB). Namun, model berukuran kecil yang mengejar kecepatan tinggi memiliki kapasitas penalaran terbatas sehingga dialognya masih terasa kaku.
+2. **Kompleksitas *Data Curation* & *Debugging*:** Menyempurnakan *tokenizer* kustom, menyeimbangkan *cooldown* emosi, dan mengkurasi ribuan variasi dialog membutuhkan waktu yang tidak sebanding dengan tujuan awal proyek ini yang hanya untuk eksperimen teknis.
 3. **Tujuan Eksperimen Sudah Tercapai:** Pertanyaan utama mengenai apakah AI lokal dapat berjalan *offline* di dalam plugin server pada perangkat terbatas sudah terjawab dan terbukti berhasil.
 
 ---
