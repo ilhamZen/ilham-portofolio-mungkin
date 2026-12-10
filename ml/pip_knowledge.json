@@ -1,0 +1,1794 @@
+{
+ "source": "https://minecraft.wiki/w/Java_Edition_data_values (Entities, Effects, Structures)",
+ "counts": {
+  "mobs": 94,
+  "effects": 39,
+  "structures": 51,
+  "self": 14,
+  "total": 198
+ },
+ "facts": [
+  {
+   "kind": "mob",
+   "name": "Allay",
+   "id": "allay",
+   "category": "passive",
+   "text": "Allay \u2014 passive mob: flies to items you give it and brings matching items back.",
+   "question": "What is a Allay in Minecraft?",
+   "answer": "A passive mob that flies to items you give it and brings matching items back."
+  },
+  {
+   "kind": "mob",
+   "name": "Armadillo",
+   "id": "armadillo",
+   "category": "passive",
+   "text": "Armadillo \u2014 passive mob: rolls up when scared and drops scutes used to craft wolf armour.",
+   "question": "What is a Armadillo in Minecraft?",
+   "answer": "A passive mob that rolls up when scared and drops scutes used to craft wolf armour."
+  },
+  {
+   "kind": "mob",
+   "name": "Armor Stand",
+   "id": "armor_stand",
+   "category": "utility",
+   "text": "Armor Stand \u2014 utility mob: a poseable stand for displaying armour.",
+   "question": "What is a Armor Stand in Minecraft?",
+   "answer": "A utility mob is a poseable stand for displaying armour."
+  },
+  {
+   "kind": "mob",
+   "name": "Axolotl",
+   "id": "axolotl",
+   "category": "passive",
+   "text": "Axolotl \u2014 passive mob: swims, hunts fish, and helps you fight underwater.",
+   "question": "What is a Axolotl in Minecraft?",
+   "answer": "A passive mob that swims, hunts fish, and helps you fight underwater."
+  },
+  {
+   "kind": "mob",
+   "name": "Bat",
+   "id": "bat",
+   "category": "passive",
+   "text": "Bat \u2014 passive mob: flutters at night in caves and drops nothing.",
+   "question": "What is a Bat in Minecraft?",
+   "answer": "A passive mob that flutters at night in caves and drops nothing."
+  },
+  {
+   "kind": "mob",
+   "name": "Bee",
+   "id": "bee",
+   "category": "neutral",
+   "text": "Bee \u2014 neutral mob: pollinates crops and is provoked when its nest is disturbed.",
+   "question": "What is a Bee in Minecraft?",
+   "answer": "A neutral mob that pollinates crops and is provoked when its nest is disturbed."
+  },
+  {
+   "kind": "mob",
+   "name": "Blaze",
+   "id": "blaze",
+   "category": "hostile",
+   "text": "Blaze \u2014 hostile mob: shoots fireballs from Nether fortresses and drops blaze rods.",
+   "question": "What is a Blaze in Minecraft?",
+   "answer": "A hostile mob that shoots fireballs from Nether fortresses and drops blaze rods."
+  },
+  {
+   "kind": "mob",
+   "name": "Bogged",
+   "id": "bogged",
+   "category": "hostile",
+   "text": "Bogged \u2014 hostile mob: a skeleton that fires poison-tipped arrows.",
+   "question": "What is a Bogged in Minecraft?",
+   "answer": "A hostile mob is a skeleton that fires poison-tipped arrows."
+  },
+  {
+   "kind": "mob",
+   "name": "Breeze",
+   "id": "breeze",
+   "category": "hostile",
+   "text": "Breeze \u2014 hostile mob: launches wind charges that knock you back and trigger traps.",
+   "question": "What is a Breeze in Minecraft?",
+   "answer": "A hostile mob that launches wind charges that knock you back and trigger traps."
+  },
+  {
+   "kind": "mob",
+   "name": "Camel",
+   "id": "camel",
+   "category": "passive",
+   "text": "Camel \u2014 passive mob: a two-seat mount that can dash and step over blocks.",
+   "question": "What is a Camel in Minecraft?",
+   "answer": "A passive mob is a two-seat mount that can dash and step over blocks."
+  },
+  {
+   "kind": "mob",
+   "name": "Camel Husk",
+   "id": "camel_husk",
+   "category": "hostile",
+   "text": "Camel Husk \u2014 hostile mob: a desert undead that spits at players.",
+   "question": "What is a Camel Husk in Minecraft?",
+   "answer": "A hostile mob is a desert undead that spits at players."
+  },
+  {
+   "kind": "mob",
+   "name": "Cat",
+   "id": "cat",
+   "category": "passive",
+   "text": "Cat \u2014 passive mob: scares creepers and phantoms away and can be tamed.",
+   "question": "What is a Cat in Minecraft?",
+   "answer": "A passive mob that scares creepers and phantoms away and can be tamed."
+  },
+  {
+   "kind": "mob",
+   "name": "Cave Spider",
+   "id": "cave_spider",
+   "category": "hostile",
+   "text": "Cave Spider \u2014 hostile mob: small and fast, and its bites poison you.",
+   "question": "What is a Cave Spider in Minecraft?",
+   "answer": "A hostile mob that small and fast, and its bites poison you."
+  },
+  {
+   "kind": "mob",
+   "name": "Chicken",
+   "id": "chicken",
+   "category": "passive",
+   "text": "Chicken \u2014 passive mob: drops feathers and chicken and lays eggs.",
+   "question": "What is a Chicken in Minecraft?",
+   "answer": "A passive mob that drops feathers and chicken and lays eggs."
+  },
+  {
+   "kind": "mob",
+   "name": "Cod",
+   "id": "cod",
+   "category": "passive",
+   "text": "Cod \u2014 passive mob: a small fish that swims in schools.",
+   "question": "What is a Cod in Minecraft?",
+   "answer": "A passive mob is a small fish that swims in schools."
+  },
+  {
+   "kind": "mob",
+   "name": "Copper Golem",
+   "id": "copper_golem",
+   "category": "utility",
+   "text": "Copper Golem \u2014 utility mob: sorts items into chests and presses copper buttons.",
+   "question": "What is a Copper Golem in Minecraft?",
+   "answer": "A utility mob that sorts items into chests and presses copper buttons."
+  },
+  {
+   "kind": "mob",
+   "name": "Cow",
+   "id": "cow",
+   "category": "passive",
+   "text": "Cow \u2014 passive mob: drops leather and beef and gives milk.",
+   "question": "What is a Cow in Minecraft?",
+   "answer": "A passive mob that drops leather and beef and gives milk."
+  },
+  {
+   "kind": "mob",
+   "name": "Creaking",
+   "id": "creaking",
+   "category": "hostile",
+   "text": "Creaking \u2014 hostile mob: appears in pale oak forests and freezes when you look at it.",
+   "question": "What is a Creaking in Minecraft?",
+   "answer": "A hostile mob that appears in pale oak forests and freezes when you look at it."
+  },
+  {
+   "kind": "mob",
+   "name": "Creeper",
+   "id": "creeper",
+   "category": "hostile",
+   "text": "Creeper \u2014 hostile mob: sneaks up and explodes, destroying blocks.",
+   "question": "What is a Creeper in Minecraft?",
+   "answer": "A hostile mob that sneaks up and explodes, destroying blocks."
+  },
+  {
+   "kind": "mob",
+   "name": "Dolphin",
+   "id": "dolphin",
+   "category": "passive",
+   "text": "Dolphin \u2014 passive mob: swims fast, gives Dolphin's Grace when you swim beside it.",
+   "question": "What is a Dolphin in Minecraft?",
+   "answer": "A passive mob that swims fast, gives Dolphin's Grace when you swim beside it."
+  },
+  {
+   "kind": "mob",
+   "name": "Donkey",
+   "id": "donkey",
+   "category": "passive",
+   "text": "Donkey \u2014 passive mob: a rideable pack animal that can carry a chest.",
+   "question": "What is a Donkey in Minecraft?",
+   "answer": "A passive mob is a rideable pack animal that can carry a chest."
+  },
+  {
+   "kind": "mob",
+   "name": "Drowned",
+   "id": "drowned",
+   "category": "hostile",
+   "text": "Drowned \u2014 hostile mob: a drowned zombie that swims and can throw tridents.",
+   "question": "What is a Drowned in Minecraft?",
+   "answer": "A hostile mob is a drowned zombie that swims and can throw tridents."
+  },
+  {
+   "kind": "mob",
+   "name": "Elder Guardian",
+   "id": "elder_guardian",
+   "category": "hostile",
+   "text": "Elder Guardian \u2014 hostile mob: guards ocean monuments and mines you with fatigue.",
+   "question": "What is a Elder Guardian in Minecraft?",
+   "answer": "A hostile mob that guards ocean monuments and mines you with fatigue."
+  },
+  {
+   "kind": "mob",
+   "name": "Ender Dragon",
+   "id": "ender_dragon",
+   "category": "boss",
+   "text": "Ender Dragon \u2014 boss mob: the End boss, circles the central island and heals from crystals.",
+   "question": "What is a Ender Dragon in Minecraft?",
+   "answer": "A boss mob is the End boss, circles the central island and heals from crystals."
+  },
+  {
+   "kind": "mob",
+   "name": "Enderman",
+   "id": "enderman",
+   "category": "neutral",
+   "text": "Enderman \u2014 neutral mob: teleports, and attacks if you look straight at its face.",
+   "question": "What is a Enderman in Minecraft?",
+   "answer": "A neutral mob that teleports, and attacks if you look straight at its face."
+  },
+  {
+   "kind": "mob",
+   "name": "Endermite",
+   "id": "endermite",
+   "category": "hostile",
+   "text": "Endermite \u2014 hostile mob: a tiny pest that spawns out of ender pearls.",
+   "question": "What is a Endermite in Minecraft?",
+   "answer": "A hostile mob is a tiny pest that spawns out of ender pearls."
+  },
+  {
+   "kind": "mob",
+   "name": "Evoker",
+   "id": "evoker",
+   "category": "hostile",
+   "text": "Evoker \u2014 hostile mob: a woodland mansion raider that summons vexes and fangs.",
+   "question": "What is a Evoker in Minecraft?",
+   "answer": "A hostile mob is a woodland mansion raider that summons vexes and fangs."
+  },
+  {
+   "kind": "mob",
+   "name": "Fox",
+   "id": "fox",
+   "category": "passive",
+   "text": "Fox \u2014 passive mob: sleeps by day, hunts by night, and can be bred.",
+   "question": "What is a Fox in Minecraft?",
+   "answer": "A passive mob that sleeps by day, hunts by night, and can be bred."
+  },
+  {
+   "kind": "mob",
+   "name": "Frog",
+   "id": "frog",
+   "category": "passive",
+   "text": "Frog \u2014 passive mob: eats slimes and magma cubes and lays frogspawn.",
+   "question": "What is a Frog in Minecraft?",
+   "answer": "A passive mob that eats slimes and magma cubes and lays frogspawn."
+  },
+  {
+   "kind": "mob",
+   "name": "Frostbite",
+   "id": "frostbite",
+   "category": "hostile",
+   "text": "Frostbite \u2014 hostile mob: a cold-climate skeleton whose attacks slow you.",
+   "question": "What is a Frostbite in Minecraft?",
+   "answer": "A hostile mob is a cold-climate skeleton whose attacks slow you."
+  },
+  {
+   "kind": "mob",
+   "name": "Ghast",
+   "id": "ghast",
+   "category": "hostile",
+   "text": "Ghast \u2014 hostile mob: a floating Nether mob that fires explosive fireballs.",
+   "question": "What is a Ghast in Minecraft?",
+   "answer": "A hostile mob is a floating Nether mob that fires explosive fireballs."
+  },
+  {
+   "kind": "mob",
+   "name": "Giant",
+   "id": "giant",
+   "category": "other",
+   "text": "Giant \u2014 other mob: a huge zombie that never spawns in normal play.",
+   "question": "What is a Giant in Minecraft?",
+   "answer": "A other mob is a huge zombie that never spawns in normal play."
+  },
+  {
+   "kind": "mob",
+   "name": "Glow Squid",
+   "id": "glow_squid",
+   "category": "passive",
+   "text": "Glow Squid \u2014 passive mob: glows in the dark and drops glow ink sacs.",
+   "question": "What is a Glow Squid in Minecraft?",
+   "answer": "A passive mob that glows in the dark and drops glow ink sacs."
+  },
+  {
+   "kind": "mob",
+   "name": "Goat",
+   "id": "goat",
+   "category": "neutral",
+   "text": "Goat \u2014 neutral mob: rams anything that gets in its way.",
+   "question": "What is a Goat in Minecraft?",
+   "answer": "A neutral mob that rams anything that gets in its way."
+  },
+  {
+   "kind": "mob",
+   "name": "Guardian",
+   "id": "guardian",
+   "category": "hostile",
+   "text": "Guardian \u2014 hostile mob: protects ocean monuments with laser beams.",
+   "question": "What is a Guardian in Minecraft?",
+   "answer": "A hostile mob that protects ocean monuments with laser beams."
+  },
+  {
+   "kind": "mob",
+   "name": "Happy Ghast",
+   "id": "happy_ghast",
+   "category": "passive",
+   "text": "Happy Ghast \u2014 passive mob: a rideable ghast that flies a small group of players.",
+   "question": "What is a Happy Ghast in Minecraft?",
+   "answer": "A passive mob is a rideable ghast that flies a small group of players."
+  },
+  {
+   "kind": "mob",
+   "name": "Hoglin",
+   "id": "hoglin",
+   "category": "hostile",
+   "text": "Hoglin \u2014 hostile mob: charges in the Nether and drops pork chops.",
+   "question": "What is a Hoglin in Minecraft?",
+   "answer": "A hostile mob that charges in the Nether and drops pork chops."
+  },
+  {
+   "kind": "mob",
+   "name": "Horse",
+   "id": "horse",
+   "category": "passive",
+   "text": "Horse \u2014 passive mob: a rideable mount that jumps and can wear horse armour.",
+   "question": "What is a Horse in Minecraft?",
+   "answer": "A passive mob is a rideable mount that jumps and can wear horse armour."
+  },
+  {
+   "kind": "mob",
+   "name": "Husk",
+   "id": "husk",
+   "category": "hostile",
+   "text": "Husk \u2014 hostile mob: a desert zombie that does not burn and adds hunger.",
+   "question": "What is a Husk in Minecraft?",
+   "answer": "A hostile mob is a desert zombie that does not burn and adds hunger."
+  },
+  {
+   "kind": "mob",
+   "name": "Illusioner",
+   "id": "illusioner",
+   "category": "hostile",
+   "text": "Illusioner \u2014 hostile mob: casts blindness and clones itself to confuse you.",
+   "question": "What is a Illusioner in Minecraft?",
+   "answer": "A hostile mob that casts blindness and clones itself to confuse you."
+  },
+  {
+   "kind": "mob",
+   "name": "Iron Golem",
+   "id": "iron_golem",
+   "category": "neutral",
+   "text": "Iron Golem \u2014 neutral mob: a village guardian that throws enemies into the air.",
+   "question": "What is a Iron Golem in Minecraft?",
+   "answer": "A neutral mob is a village guardian that throws enemies into the air."
+  },
+  {
+   "kind": "mob",
+   "name": "Llama",
+   "id": "llama",
+   "category": "neutral",
+   "text": "Llama \u2014 neutral mob: carries items and spits at whatever annoys it.",
+   "question": "What is a Llama in Minecraft?",
+   "answer": "A neutral mob that carries items and spits at whatever annoys it."
+  },
+  {
+   "kind": "mob",
+   "name": "Magma Cube",
+   "id": "magma_cube",
+   "category": "hostile",
+   "text": "Magma Cube \u2014 hostile mob: bounces in the Nether and splits into smaller cubes.",
+   "question": "What is a Magma Cube in Minecraft?",
+   "answer": "A hostile mob that bounces in the Nether and splits into smaller cubes."
+  },
+  {
+   "kind": "mob",
+   "name": "Mooshroom",
+   "id": "mooshroom",
+   "category": "passive",
+   "text": "Mooshroom \u2014 passive mob: a cow that grows mushrooms and can give mushroom stew.",
+   "question": "What is a Mooshroom in Minecraft?",
+   "answer": "A passive mob is a cow that grows mushrooms and can give mushroom stew."
+  },
+  {
+   "kind": "mob",
+   "name": "Mule",
+   "id": "mule",
+   "category": "passive",
+   "text": "Mule \u2014 passive mob: a horse-donkey mix that carries a chest.",
+   "question": "What is a Mule in Minecraft?",
+   "answer": "A passive mob is a horse-donkey mix that carries a chest."
+  },
+  {
+   "kind": "mob",
+   "name": "Nautilus",
+   "id": "nautilus",
+   "category": "passive",
+   "text": "Nautilus \u2014 passive mob: an ocean shell mob that drifts with the current.",
+   "question": "What is a Nautilus in Minecraft?",
+   "answer": "A passive mob is an ocean shell mob that drifts with the current."
+  },
+  {
+   "kind": "mob",
+   "name": "Ocelot",
+   "id": "ocelot",
+   "category": "passive",
+   "text": "Ocelot \u2014 passive mob: a jungle cat that can be tamed into a cat.",
+   "question": "What is a Ocelot in Minecraft?",
+   "answer": "A passive mob is a jungle cat that can be tamed into a cat."
+  },
+  {
+   "kind": "mob",
+   "name": "Panda",
+   "id": "panda",
+   "category": "passive",
+   "text": "Panda \u2014 passive mob: a bamboo-eating bear with several personalities.",
+   "question": "What is a Panda in Minecraft?",
+   "answer": "A passive mob is a bamboo-eating bear with several personalities."
+  },
+  {
+   "kind": "mob",
+   "name": "Parched",
+   "id": "parched",
+   "category": "hostile",
+   "text": "Parched \u2014 hostile mob: a desert skeleton that throws arrows and does not burn.",
+   "question": "What is a Parched in Minecraft?",
+   "answer": "A hostile mob is a desert skeleton that throws arrows and does not burn."
+  },
+  {
+   "kind": "mob",
+   "name": "Parrot",
+   "id": "parrot",
+   "category": "passive",
+   "text": "Parrot \u2014 passive mob: a shoulder-riding bird that imitates nearby mob sounds.",
+   "question": "What is a Parrot in Minecraft?",
+   "answer": "A passive mob is a shoulder-riding bird that imitates nearby mob sounds."
+  },
+  {
+   "kind": "mob",
+   "name": "Phantom",
+   "id": "phantom",
+   "category": "hostile",
+   "text": "Phantom \u2014 hostile mob: swoops at players who have not slept for several days.",
+   "question": "What is a Phantom in Minecraft?",
+   "answer": "A hostile mob that swoops at players who have not slept for several days."
+  },
+  {
+   "kind": "mob",
+   "name": "Pig",
+   "id": "pig",
+   "category": "passive",
+   "text": "Pig \u2014 passive mob: drops pork chops and can wear a saddle.",
+   "question": "What is a Pig in Minecraft?",
+   "answer": "A passive mob that drops pork chops and can wear a saddle."
+  },
+  {
+   "kind": "mob",
+   "name": "Piglin",
+   "id": "piglin",
+   "category": "neutral",
+   "text": "Piglin \u2014 neutral mob: trades gold in the Nether and hates being in the Overworld.",
+   "question": "What is a Piglin in Minecraft?",
+   "answer": "A neutral mob that trades gold in the Nether and hates being in the Overworld."
+  },
+  {
+   "kind": "mob",
+   "name": "Piglin Brute",
+   "id": "piglin_brute",
+   "category": "hostile",
+   "text": "Piglin Brute \u2014 hostile mob: a piglin that never trades and attacks on sight.",
+   "question": "What is a Piglin Brute in Minecraft?",
+   "answer": "A hostile mob is a piglin that never trades and attacks on sight."
+  },
+  {
+   "kind": "mob",
+   "name": "Pillager",
+   "id": "pillager",
+   "category": "hostile",
+   "text": "Pillager \u2014 hostile mob: a raider that crossbows you and captains lead raids.",
+   "question": "What is a Pillager in Minecraft?",
+   "answer": "A hostile mob is a raider that crossbows you and captains lead raids."
+  },
+  {
+   "kind": "mob",
+   "name": "Player",
+   "id": "player",
+   "category": "other",
+   "text": "Player \u2014 other mob: another player, not a mob - treat them as a person.",
+   "question": "What is a Player in Minecraft?",
+   "answer": "A other mob that another player, not a mob - treat them as a person."
+  },
+  {
+   "kind": "mob",
+   "name": "Polar Bear",
+   "id": "polar_bear",
+   "category": "neutral",
+   "text": "Polar Bear \u2014 neutral mob: an arctic bear that attacks when you come close.",
+   "question": "What is a Polar Bear in Minecraft?",
+   "answer": "A neutral mob is an arctic bear that attacks when you come close."
+  },
+  {
+   "kind": "mob",
+   "name": "Pufferfish",
+   "id": "pufferfish",
+   "category": "neutral",
+   "text": "Pufferfish \u2014 neutral mob: inflates and poisons anything that touches it.",
+   "question": "What is a Pufferfish in Minecraft?",
+   "answer": "A neutral mob that inflates and poisons anything that touches it."
+  },
+  {
+   "kind": "mob",
+   "name": "Rabbit",
+   "id": "rabbit",
+   "category": "passive",
+   "text": "Rabbit \u2014 passive mob: a hopping mob that drops rabbit hide and meat.",
+   "question": "What is a Rabbit in Minecraft?",
+   "answer": "A passive mob is a hopping mob that drops rabbit hide and meat."
+  },
+  {
+   "kind": "mob",
+   "name": "Ravager",
+   "id": "ravager",
+   "category": "hostile",
+   "text": "Ravager \u2014 hostile mob: a raider beast that breaks crops and charges.",
+   "question": "What is a Ravager in Minecraft?",
+   "answer": "A hostile mob is a raider beast that breaks crops and charges."
+  },
+  {
+   "kind": "mob",
+   "name": "Salmon",
+   "id": "salmon",
+   "category": "passive",
+   "text": "Salmon \u2014 passive mob: a larger fish that swims upstream.",
+   "question": "What is a Salmon in Minecraft?",
+   "answer": "A passive mob is a larger fish that swims upstream."
+  },
+  {
+   "kind": "mob",
+   "name": "Sheep",
+   "id": "sheep",
+   "category": "passive",
+   "text": "Sheep \u2014 passive mob: grows wool that can be sheared and dyed.",
+   "question": "What is a Sheep in Minecraft?",
+   "answer": "A passive mob that grows wool that can be sheared and dyed."
+  },
+  {
+   "kind": "mob",
+   "name": "Shulker",
+   "id": "shulker",
+   "category": "hostile",
+   "text": "Shulker \u2014 hostile mob: an End mob that floats and shoots levitation.",
+   "question": "What is a Shulker in Minecraft?",
+   "answer": "A hostile mob is an End mob that floats and shoots levitation."
+  },
+  {
+   "kind": "mob",
+   "name": "Silverfish",
+   "id": "silverfish",
+   "category": "hostile",
+   "text": "Silverfish \u2014 hostile mob: hides in infested stone and calls others when attacked.",
+   "question": "What is a Silverfish in Minecraft?",
+   "answer": "A hostile mob that hides in infested stone and calls others when attacked."
+  },
+  {
+   "kind": "mob",
+   "name": "Skeleton",
+   "id": "skeleton",
+   "category": "hostile",
+   "text": "Skeleton \u2014 hostile mob: fires arrows from a bow and burns in daylight.",
+   "question": "What is a Skeleton in Minecraft?",
+   "answer": "A hostile mob that fires arrows from a bow and burns in daylight."
+  },
+  {
+   "kind": "mob",
+   "name": "Skeleton Horse",
+   "id": "skeleton_horse",
+   "category": "neutral",
+   "text": "Skeleton Horse \u2014 neutral mob: a horse that appears during thunderstorms and can be ridden underwater.",
+   "question": "What is a Skeleton Horse in Minecraft?",
+   "answer": "A neutral mob is a horse that appears during thunderstorms and can be ridden underwater."
+  },
+  {
+   "kind": "mob",
+   "name": "Slime",
+   "id": "slime",
+   "category": "hostile",
+   "text": "Slime \u2014 hostile mob: bounces and splits into smaller slimes.",
+   "question": "What is a Slime in Minecraft?",
+   "answer": "A hostile mob that bounces and splits into smaller slimes."
+  },
+  {
+   "kind": "mob",
+   "name": "Sniffer",
+   "id": "sniffer",
+   "category": "passive",
+   "text": "Sniffer \u2014 passive mob: hatches from an egg and digs up ancient seeds.",
+   "question": "What is a Sniffer in Minecraft?",
+   "answer": "A passive mob that hatches from an egg and digs up ancient seeds."
+  },
+  {
+   "kind": "mob",
+   "name": "Snow Golem",
+   "id": "snow_golem",
+   "category": "utility",
+   "text": "Snow Golem \u2014 utility mob: throws snowballs and leaves a trail of snow.",
+   "question": "What is a Snow Golem in Minecraft?",
+   "answer": "A utility mob that throws snowballs and leaves a trail of snow."
+  },
+  {
+   "kind": "mob",
+   "name": "Spider",
+   "id": "spider",
+   "category": "hostile",
+   "text": "Spider \u2014 hostile mob: climbs walls and turns neutral in bright light.",
+   "question": "What is a Spider in Minecraft?",
+   "answer": "A hostile mob that climbs walls and turns neutral in bright light."
+  },
+  {
+   "kind": "mob",
+   "name": "Squid",
+   "id": "squid",
+   "category": "passive",
+   "text": "Squid \u2014 passive mob: drops ink sacks and flees from players.",
+   "question": "What is a Squid in Minecraft?",
+   "answer": "A passive mob that drops ink sacks and flees from players."
+  },
+  {
+   "kind": "mob",
+   "name": "Stray",
+   "id": "stray",
+   "category": "hostile",
+   "text": "Stray \u2014 hostile mob: a cold-climate skeleton with slowness arrows.",
+   "question": "What is a Stray in Minecraft?",
+   "answer": "A hostile mob is a cold-climate skeleton with slowness arrows."
+  },
+  {
+   "kind": "mob",
+   "name": "Strider",
+   "id": "strider",
+   "category": "passive",
+   "text": "Strider \u2014 passive mob: a lava-walking mount that needs a saddle.",
+   "question": "What is a Strider in Minecraft?",
+   "answer": "A passive mob is a lava-walking mount that needs a saddle."
+  },
+  {
+   "kind": "mob",
+   "name": "Sulfur Cube",
+   "id": "sulfur_cube",
+   "category": "hostile",
+   "text": "Sulfur Cube \u2014 hostile mob: a bouncing cube from the sulfur caves.",
+   "question": "What is a Sulfur Cube in Minecraft?",
+   "answer": "A hostile mob is a bouncing cube from the sulfur caves."
+  },
+  {
+   "kind": "mob",
+   "name": "Tadpole",
+   "id": "tadpole",
+   "category": "passive",
+   "text": "Tadpole \u2014 passive mob: grows into a frog.",
+   "question": "What is a Tadpole in Minecraft?",
+   "answer": "A passive mob that grows into a frog."
+  },
+  {
+   "kind": "mob",
+   "name": "Trader Llama",
+   "id": "trader_llama",
+   "category": "utility",
+   "text": "Trader Llama \u2014 utility mob: carries a wandering trader's goods.",
+   "question": "What is a Trader Llama in Minecraft?",
+   "answer": "A utility mob that carries a wandering trader's goods."
+  },
+  {
+   "kind": "mob",
+   "name": "Tropical Fish",
+   "id": "tropical_fish",
+   "category": "passive",
+   "text": "Tropical Fish \u2014 passive mob: a colourful fish that can be captured in a bucket.",
+   "question": "What is a Tropical Fish in Minecraft?",
+   "answer": "A passive mob is a colourful fish that can be captured in a bucket."
+  },
+  {
+   "kind": "mob",
+   "name": "Turtle",
+   "id": "turtle",
+   "category": "passive",
+   "text": "Turtle \u2014 passive mob: lays eggs on beaches and gives scute.",
+   "question": "What is a Turtle in Minecraft?",
+   "answer": "A passive mob that lays eggs on beaches and gives scute."
+  },
+  {
+   "kind": "mob",
+   "name": "Vex",
+   "id": "vex",
+   "category": "hostile",
+   "text": "Vex \u2014 hostile mob: a flying sword that phases through walls, summoned by evokers.",
+   "question": "What is a Vex in Minecraft?",
+   "answer": "A hostile mob is a flying sword that phases through walls, summoned by evokers."
+  },
+  {
+   "kind": "mob",
+   "name": "Villager",
+   "id": "villager",
+   "category": "passive",
+   "text": "Villager \u2014 passive mob: trades goods and works a profession at a job site block.",
+   "question": "What is a Villager in Minecraft?",
+   "answer": "A passive mob that trades goods and works a profession at a job site block."
+  },
+  {
+   "kind": "mob",
+   "name": "Vindicator",
+   "id": "vindicator",
+   "category": "hostile",
+   "text": "Vindicator \u2014 hostile mob: a raider that swings an iron axe.",
+   "question": "What is a Vindicator in Minecraft?",
+   "answer": "A hostile mob is a raider that swings an iron axe."
+  },
+  {
+   "kind": "mob",
+   "name": "Wandering Trader",
+   "id": "wandering_trader",
+   "category": "passive",
+   "text": "Wandering Trader \u2014 passive mob: arrives with llamas and sells rare items.",
+   "question": "What is a Wandering Trader in Minecraft?",
+   "answer": "A passive mob that arrives with llamas and sells rare items."
+  },
+  {
+   "kind": "mob",
+   "name": "Warden",
+   "id": "warden",
+   "category": "hostile",
+   "text": "Warden \u2014 hostile mob: senses vibration in the deep dark and hits hard enough to kill instantly.",
+   "question": "What is a Warden in Minecraft?",
+   "answer": "A hostile mob that senses vibration in the deep dark and hits hard enough to kill instantly."
+  },
+  {
+   "kind": "mob",
+   "name": "Witch",
+   "id": "witch",
+   "category": "hostile",
+   "text": "Witch \u2014 hostile mob: throws splash potions of poison, slowness and harm.",
+   "question": "What is a Witch in Minecraft?",
+   "answer": "A hostile mob that throws splash potions of poison, slowness and harm."
+  },
+  {
+   "kind": "mob",
+   "name": "Wither",
+   "id": "wither",
+   "category": "boss",
+   "text": "Wither \u2014 boss mob: a summoned boss that fires skulls and destroys blocks.",
+   "question": "What is a Wither in Minecraft?",
+   "answer": "A boss mob is a summoned boss that fires skulls and destroys blocks."
+  },
+  {
+   "kind": "mob",
+   "name": "Wither Skeleton",
+   "id": "wither_skeleton",
+   "category": "hostile",
+   "text": "Wither Skeleton \u2014 hostile mob: a Nether skeleton whose hits give the wither effect.",
+   "question": "What is a Wither Skeleton in Minecraft?",
+   "answer": "A hostile mob is a Nether skeleton whose hits give the wither effect."
+  },
+  {
+   "kind": "mob",
+   "name": "Wolf",
+   "id": "wolf",
+   "category": "neutral",
+   "text": "Wolf \u2014 neutral mob: can be tamed and will fight beside you.",
+   "question": "What is a Wolf in Minecraft?",
+   "answer": "A neutral mob that can be tamed and will fight beside you."
+  },
+  {
+   "kind": "mob",
+   "name": "Zoglin",
+   "id": "zoglin",
+   "category": "hostile",
+   "text": "Zoglin \u2014 hostile mob: a zombified hoglin that charges.",
+   "question": "What is a Zoglin in Minecraft?",
+   "answer": "A hostile mob is a zombified hoglin that charges."
+  },
+  {
+   "kind": "mob",
+   "name": "Zombie",
+   "id": "zombie",
+   "category": "hostile",
+   "text": "Zombie \u2014 hostile mob: shambles toward players and burns in daylight.",
+   "question": "What is a Zombie in Minecraft?",
+   "answer": "A hostile mob that shambles toward players and burns in daylight."
+  },
+  {
+   "kind": "mob",
+   "name": "Zombie Horse",
+   "id": "zombie_horse",
+   "category": "neutral",
+   "text": "Zombie Horse \u2014 neutral mob: a rideable undead horse.",
+   "question": "What is a Zombie Horse in Minecraft?",
+   "answer": "A neutral mob is a rideable undead horse."
+  },
+  {
+   "kind": "mob",
+   "name": "Zombie Nautilus",
+   "id": "zombie_nautilus",
+   "category": "hostile",
+   "text": "Zombie Nautilus \u2014 hostile mob: an undead nautilus that drifts through the ocean.",
+   "question": "What is a Zombie Nautilus in Minecraft?",
+   "answer": "A hostile mob is an undead nautilus that drifts through the ocean."
+  },
+  {
+   "kind": "mob",
+   "name": "Zombie Villager",
+   "id": "zombie_villager",
+   "category": "hostile",
+   "text": "Zombie Villager \u2014 hostile mob: a zombie that can be cured back into a villager.",
+   "question": "What is a Zombie Villager in Minecraft?",
+   "answer": "A hostile mob is a zombie that can be cured back into a villager."
+  },
+  {
+   "kind": "mob",
+   "name": "Zombified Piglin",
+   "id": "zombified_piglin",
+   "category": "neutral",
+   "text": "Zombified Piglin \u2014 neutral mob: wanders the Nether and attacks in a group if provoked.",
+   "question": "What is a Zombified Piglin in Minecraft?",
+   "answer": "A neutral mob that wanders the Nether and attacks in a group if provoked."
+  },
+  {
+   "kind": "mob",
+   "name": "Arrow",
+   "id": "arrow",
+   "category": "projectile",
+   "text": "Arrow \u2014 projectile mob: fired from bows and crossbows and sticks into blocks.",
+   "question": "What is a Arrow in Minecraft?",
+   "answer": "A projectile mob that fired from bows and crossbows and sticks into blocks."
+  },
+  {
+   "kind": "effect",
+   "name": "Absorption",
+   "id": "absorption",
+   "category": "effect",
+   "text": "Absorption \u2014 potion effect: adds extra yellow hearts that soak damage first.",
+   "question": "What does the Absorption effect do?",
+   "answer": "It adds extra yellow hearts that soak damage first."
+  },
+  {
+   "kind": "effect",
+   "name": "Bad Omen",
+   "id": "bad_omen",
+   "category": "effect",
+   "text": "Bad Omen \u2014 potion effect: makes the next village you enter start a raid.",
+   "question": "What does the Bad Omen effect do?",
+   "answer": "It makes the next village you enter start a raid."
+  },
+  {
+   "kind": "effect",
+   "name": "Blindness",
+   "id": "blindness",
+   "category": "effect",
+   "text": "Blindness \u2014 potion effect: blacks out your screen except a small radius.",
+   "question": "What does the Blindness effect do?",
+   "answer": "It blacks out your screen except a small radius."
+  },
+  {
+   "kind": "effect",
+   "name": "Breath of the Nautilus",
+   "id": "breath_of_the_nautilus",
+   "category": "effect",
+   "text": "Breath of the Nautilus \u2014 potion effect: lets you breathe underwater for a short time.",
+   "question": "What does the Breath of the Nautilus effect do?",
+   "answer": "It lets you breathe underwater for a short time."
+  },
+  {
+   "kind": "effect",
+   "name": "Conduit Power",
+   "id": "conduit_power",
+   "category": "effect",
+   "text": "Conduit Power \u2014 potion effect: gives underwater breathing, night vision and mining speed near a conduit.",
+   "question": "What does the Conduit Power effect do?",
+   "answer": "It gives underwater breathing, night vision and mining speed near a conduit."
+  },
+  {
+   "kind": "effect",
+   "name": "Dolphin's Grace",
+   "id": "dolphins_grace",
+   "category": "effect",
+   "text": "Dolphin's Grace \u2014 potion effect: makes you swim much faster beside a dolphin.",
+   "question": "What does the Dolphin's Grace effect do?",
+   "answer": "It makes you swim much faster beside a dolphin."
+  },
+  {
+   "kind": "effect",
+   "name": "Fire Resistance",
+   "id": "fire_resistance",
+   "category": "effect",
+   "text": "Fire Resistance \u2014 potion effect: stops fire and lava damage.",
+   "question": "What does the Fire Resistance effect do?",
+   "answer": "It stops fire and lava damage."
+  },
+  {
+   "kind": "effect",
+   "name": "Glowing",
+   "id": "glowing",
+   "category": "effect",
+   "text": "Glowing \u2014 potion effect: outlines you so every player can see you through walls.",
+   "question": "What does the Glowing effect do?",
+   "answer": "It outlines you so every player can see you through walls."
+  },
+  {
+   "kind": "effect",
+   "name": "Haste",
+   "id": "haste",
+   "category": "effect",
+   "text": "Haste \u2014 potion effect: makes you mine blocks faster.",
+   "question": "What does the Haste effect do?",
+   "answer": "It makes you mine blocks faster."
+  },
+  {
+   "kind": "effect",
+   "name": "Health Boost",
+   "id": "health_boost",
+   "category": "effect",
+   "text": "Health Boost \u2014 potion effect: raises your maximum health.",
+   "question": "What does the Health Boost effect do?",
+   "answer": "It raises your maximum health."
+  },
+  {
+   "kind": "effect",
+   "name": "Hero of the Village",
+   "id": "hero_of_the_village",
+   "category": "effect",
+   "text": "Hero of the Village \u2014 potion effect: makes villagers give you discounts after a raid.",
+   "question": "What does the Hero of the Village effect do?",
+   "answer": "It makes villagers give you discounts after a raid."
+  },
+  {
+   "kind": "effect",
+   "name": "Hunger",
+   "id": "hunger",
+   "category": "effect",
+   "text": "Hunger \u2014 potion effect: drains your food bar faster.",
+   "question": "What does the Hunger effect do?",
+   "answer": "It drains your food bar faster."
+  },
+  {
+   "kind": "effect",
+   "name": "Infested",
+   "id": "infested",
+   "category": "effect",
+   "text": "Infested \u2014 potion effect: sometimes spawns a silverfish when you take damage.",
+   "question": "What does the Infested effect do?",
+   "answer": "It sometimes spawns a silverfish when you take damage."
+  },
+  {
+   "kind": "effect",
+   "name": "Instant Health",
+   "id": "instant_health",
+   "category": "effect",
+   "text": "Instant Health \u2014 potion effect: restores health immediately, and hurts the undead.",
+   "question": "What does the Instant Health effect do?",
+   "answer": "It restores health immediately, and hurts the undead."
+  },
+  {
+   "kind": "effect",
+   "name": "Instant Damage",
+   "id": "instant_damage",
+   "category": "effect",
+   "text": "Instant Damage \u2014 potion effect: removes health immediately, and heals the undead.",
+   "question": "What does the Instant Damage effect do?",
+   "answer": "It removes health immediately, and heals the undead."
+  },
+  {
+   "kind": "effect",
+   "name": "Invisibility",
+   "id": "invisibility",
+   "category": "effect",
+   "text": "Invisibility \u2014 potion effect: hides your body, though armour still shows.",
+   "question": "What does the Invisibility effect do?",
+   "answer": "It hides your body, though armour still shows."
+  },
+  {
+   "kind": "effect",
+   "name": "Jump Boost",
+   "id": "jump_boost",
+   "category": "effect",
+   "text": "Jump Boost \u2014 potion effect: makes you jump higher and take less fall damage.",
+   "question": "What does the Jump Boost effect do?",
+   "answer": "It makes you jump higher and take less fall damage."
+  },
+  {
+   "kind": "effect",
+   "name": "Levitation",
+   "id": "levitation",
+   "category": "effect",
+   "text": "Levitation \u2014 potion effect: floats you upward and makes you fall slowly.",
+   "question": "What does the Levitation effect do?",
+   "answer": "It floats you upward and makes you fall slowly."
+  },
+  {
+   "kind": "effect",
+   "name": "Luck",
+   "id": "luck",
+   "category": "effect",
+   "text": "Luck \u2014 potion effect: improves loot rolls from fishing and chests.",
+   "question": "What does the Luck effect do?",
+   "answer": "It improves loot rolls from fishing and chests."
+  },
+  {
+   "kind": "effect",
+   "name": "Mining Fatigue",
+   "id": "mining_fatigue",
+   "category": "effect",
+   "text": "Mining Fatigue \u2014 potion effect: makes you mine far slower.",
+   "question": "What does the Mining Fatigue effect do?",
+   "answer": "It makes you mine far slower."
+  },
+  {
+   "kind": "effect",
+   "name": "Nausea",
+   "id": "nausea",
+   "category": "effect",
+   "text": "Nausea \u2014 potion effect: warps your screen and makes you wobble.",
+   "question": "What does the Nausea effect do?",
+   "answer": "It warps your screen and makes you wobble."
+  },
+  {
+   "kind": "effect",
+   "name": "Night Vision",
+   "id": "night_vision",
+   "category": "effect",
+   "text": "Night Vision \u2014 potion effect: lets you see in the dark.",
+   "question": "What does the Night Vision effect do?",
+   "answer": "It lets you see in the dark."
+  },
+  {
+   "kind": "effect",
+   "name": "Oozing",
+   "id": "oozing",
+   "category": "effect",
+   "text": "Oozing \u2014 potion effect: makes slimes spawn when you die.",
+   "question": "What does the Oozing effect do?",
+   "answer": "It makes slimes spawn when you die."
+  },
+  {
+   "kind": "effect",
+   "name": "Poison",
+   "id": "poison",
+   "category": "effect",
+   "text": "Poison \u2014 potion effect: drains health but never below half a heart.",
+   "question": "What does the Poison effect do?",
+   "answer": "It drains health but never below half a heart."
+  },
+  {
+   "kind": "effect",
+   "name": "Raid Omen",
+   "id": "raid_omen",
+   "category": "effect",
+   "text": "Raid Omen \u2014 potion effect: starts a raid when you enter a village.",
+   "question": "What does the Raid Omen effect do?",
+   "answer": "It starts a raid when you enter a village."
+  },
+  {
+   "kind": "effect",
+   "name": "Regeneration",
+   "id": "regeneration",
+   "category": "effect",
+   "text": "Regeneration \u2014 potion effect: restores health steadily over time.",
+   "question": "What does the Regeneration effect do?",
+   "answer": "It restores health steadily over time."
+  },
+  {
+   "kind": "effect",
+   "name": "Resistance",
+   "id": "resistance",
+   "category": "effect",
+   "text": "Resistance \u2014 potion effect: reduces all incoming damage.",
+   "question": "What does the Resistance effect do?",
+   "answer": "It reduces all incoming damage."
+  },
+  {
+   "kind": "effect",
+   "name": "Saturation",
+   "id": "saturation",
+   "category": "effect",
+   "text": "Saturation \u2014 potion effect: refills hunger and hidden saturation instantly.",
+   "question": "What does the Saturation effect do?",
+   "answer": "It refills hunger and hidden saturation instantly."
+  },
+  {
+   "kind": "effect",
+   "name": "Slow Falling",
+   "id": "slow_falling",
+   "category": "effect",
+   "text": "Slow Falling \u2014 potion effect: stops fall damage and slows your descent.",
+   "question": "What does the Slow Falling effect do?",
+   "answer": "It stops fall damage and slows your descent."
+  },
+  {
+   "kind": "effect",
+   "name": "Slowness",
+   "id": "slowness",
+   "category": "effect",
+   "text": "Slowness \u2014 potion effect: makes you walk and move slower.",
+   "question": "What does the Slowness effect do?",
+   "answer": "It makes you walk and move slower."
+  },
+  {
+   "kind": "effect",
+   "name": "Speed",
+   "id": "speed",
+   "category": "effect",
+   "text": "Speed \u2014 potion effect: makes you move faster.",
+   "question": "What does the Speed effect do?",
+   "answer": "It makes you move faster."
+  },
+  {
+   "kind": "effect",
+   "name": "Strength",
+   "id": "strength",
+   "category": "effect",
+   "text": "Strength \u2014 potion effect: increases your melee damage.",
+   "question": "What does the Strength effect do?",
+   "answer": "It increases your melee damage."
+  },
+  {
+   "kind": "effect",
+   "name": "Trial Omen",
+   "id": "trial_omen",
+   "category": "effect",
+   "text": "Trial Omen \u2014 potion effect: makes trial spawners nearby get stronger and drop better loot.",
+   "question": "What does the Trial Omen effect do?",
+   "answer": "It makes trial spawners nearby get stronger and drop better loot."
+  },
+  {
+   "kind": "effect",
+   "name": "Bad Luck",
+   "id": "unluck",
+   "category": "effect",
+   "text": "Bad Luck \u2014 potion effect: makes loot rolls worse, the opposite of luck.",
+   "question": "What does the Bad Luck effect do?",
+   "answer": "It makes loot rolls worse, the opposite of luck."
+  },
+  {
+   "kind": "effect",
+   "name": "Water Breathing",
+   "id": "water_breathing",
+   "category": "effect",
+   "text": "Water Breathing \u2014 potion effect: stops your air from running out underwater.",
+   "question": "What does the Water Breathing effect do?",
+   "answer": "It stops your air from running out underwater."
+  },
+  {
+   "kind": "effect",
+   "name": "Weakness",
+   "id": "weakness",
+   "category": "effect",
+   "text": "Weakness \u2014 potion effect: lowers your melee damage.",
+   "question": "What does the Weakness effect do?",
+   "answer": "It lowers your melee damage."
+  },
+  {
+   "kind": "effect",
+   "name": "Weaving",
+   "id": "weaving",
+   "category": "effect",
+   "text": "Weaving \u2014 potion effect: makes cobwebs spread where things die.",
+   "question": "What does the Weaving effect do?",
+   "answer": "It makes cobwebs spread where things die."
+  },
+  {
+   "kind": "effect",
+   "name": "Wind Charged",
+   "id": "wind_charged",
+   "category": "effect",
+   "text": "Wind Charged \u2014 potion effect: pops you into the air when you are hit, from a breeze.",
+   "question": "What does the Wind Charged effect do?",
+   "answer": "It pops you into the air when you are hit, from a breeze."
+  },
+  {
+   "kind": "effect",
+   "name": "Wither",
+   "id": "wither",
+   "category": "effect",
+   "text": "Wither \u2014 potion effect: drains health and can kill you.",
+   "question": "What does the Wither effect do?",
+   "answer": "It drains health and can kill you."
+  },
+  {
+   "kind": "structure",
+   "name": "Bamboo Jungle Abandoned Camp",
+   "id": "abandoned_camp_bamboo_jungle",
+   "category": "structure",
+   "text": "Bamboo Jungle Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Bamboo Jungle Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Birch Forest Abandoned Camp",
+   "id": "abandoned_camp_birch_forest",
+   "category": "structure",
+   "text": "Birch Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Birch Forest Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Cherry Grove Abandoned Camp",
+   "id": "abandoned_camp_cherry_grove",
+   "category": "structure",
+   "text": "Cherry Grove Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Cherry Grove Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Dappled Forest Abandoned Camp",
+   "id": "abandoned_camp_dappled_forest",
+   "category": "structure",
+   "text": "Dappled Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Dappled Forest Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Flower Forest Abandoned Camp",
+   "id": "abandoned_camp_flower_forest",
+   "category": "structure",
+   "text": "Flower Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Flower Forest Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Forest Abandoned Camp",
+   "id": "abandoned_camp_forest",
+   "category": "structure",
+   "text": "Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Forest Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Meadow Abandoned Camp",
+   "id": "abandoned_camp_meadow",
+   "category": "structure",
+   "text": "Meadow Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Meadow Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Old Growth Birch Forest Abandoned Camp",
+   "id": "abandoned_camp_old_growth_birch_forest",
+   "category": "structure",
+   "text": "Old Growth Birch Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Old Growth Birch Forest Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Old Growth Pine Taiga Abandoned Camp",
+   "id": "abandoned_camp_old_growth_pine_taiga",
+   "category": "structure",
+   "text": "Old Growth Pine Taiga Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Old Growth Pine Taiga Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Old Growth Spruce Taiga Abandoned Camp",
+   "id": "abandoned_camp_old_growth_spruce_taiga",
+   "category": "structure",
+   "text": "Old Growth Spruce Taiga Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Old Growth Spruce Taiga Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Pale Garden Abandoned Camp",
+   "id": "abandoned_camp_pale_garden",
+   "category": "structure",
+   "text": "Pale Garden Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Pale Garden Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Savanna Abandoned Camp",
+   "id": "abandoned_camp_savanna",
+   "category": "structure",
+   "text": "Savanna Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Savanna Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Snowy Taiga Abandoned Camp",
+   "id": "abandoned_camp_snowy_taiga",
+   "category": "structure",
+   "text": "Snowy Taiga Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Snowy Taiga Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Sparse Jungle Abandoned Camp",
+   "id": "abandoned_camp_sparse_jungle",
+   "category": "structure",
+   "text": "Sparse Jungle Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Sparse Jungle Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Swamp Abandoned Camp",
+   "id": "abandoned_camp_swamp",
+   "category": "structure",
+   "text": "Swamp Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Swamp Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Taiga Abandoned Camp",
+   "id": "abandoned_camp_taiga",
+   "category": "structure",
+   "text": "Taiga Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Taiga Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Windswept Forest Abandoned Camp",
+   "id": "abandoned_camp_windswept_forest",
+   "category": "structure",
+   "text": "Windswept Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Windswept Forest Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Wooded Badlands Abandoned Camp",
+   "id": "abandoned_camp_wooded_badlands",
+   "category": "structure",
+   "text": "Wooded Badlands Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot.",
+   "question": "What is a Wooded Badlands Abandoned Camp in Minecraft?",
+   "answer": "A structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+  },
+  {
+   "kind": "structure",
+   "name": "Ancient City",
+   "id": "ancient_city",
+   "category": "structure",
+   "text": "Ancient City \u2014 structure: a sculk city in the deep dark with loot and a warden beneath it.",
+   "question": "What is a Ancient City in Minecraft?",
+   "answer": "A structure: a sculk city in the deep dark with loot and a warden beneath it."
+  },
+  {
+   "kind": "structure",
+   "name": "Bastion Remnant",
+   "id": "bastion_remnant",
+   "category": "structure",
+   "text": "Bastion Remnant \u2014 structure: a piglin fortress in the Nether with gold and brutes.",
+   "question": "What is a Bastion Remnant in Minecraft?",
+   "answer": "A structure: a piglin fortress in the Nether with gold and brutes."
+  },
+  {
+   "kind": "structure",
+   "name": "Buried Treasure",
+   "id": "buried_treasure",
+   "category": "structure",
+   "text": "Buried Treasure \u2014 structure: a chest marked by a treasure map, buried in sand.",
+   "question": "What is a Buried Treasure in Minecraft?",
+   "answer": "A structure: a chest marked by a treasure map, buried in sand."
+  },
+  {
+   "kind": "structure",
+   "name": "Desert Pyramid",
+   "id": "desert_pyramid",
+   "category": "structure",
+   "text": "Desert Pyramid \u2014 structure: a sandstone pyramid with treasure and a TNT trap.",
+   "question": "What is a Desert Pyramid in Minecraft?",
+   "answer": "A structure: a sandstone pyramid with treasure and a TNT trap."
+  },
+  {
+   "kind": "structure",
+   "name": "End City",
+   "id": "end_city",
+   "category": "structure",
+   "text": "End City \u2014 structure: a floating End tower with elytra and shulker chests.",
+   "question": "What is a End City in Minecraft?",
+   "answer": "A structure: a floating End tower with elytra and shulker chests."
+  },
+  {
+   "kind": "structure",
+   "name": "Nether Fortress",
+   "id": "fortress",
+   "category": "structure",
+   "text": "Nether Fortress \u2014 structure: a Nether bridge structure full of blazes and wither skeletons.",
+   "question": "What is a Nether Fortress in Minecraft?",
+   "answer": "A structure: a Nether bridge structure full of blazes and wither skeletons."
+  },
+  {
+   "kind": "structure",
+   "name": "Igloo",
+   "id": "igloo",
+   "category": "structure",
+   "text": "Igloo \u2014 structure: a snow hut that hides a basement laboratory.",
+   "question": "What is a Igloo in Minecraft?",
+   "answer": "A structure: a snow hut that hides a basement laboratory."
+  },
+  {
+   "kind": "structure",
+   "name": "Jungle Pyramid",
+   "id": "jungle_pyramid",
+   "category": "structure",
+   "text": "Jungle Pyramid \u2014 structure: a desert pyramid with a hidden chamber and a TNT trap.",
+   "question": "What is a Jungle Pyramid in Minecraft?",
+   "answer": "A structure: a desert pyramid with a hidden chamber and a TNT trap."
+  },
+  {
+   "kind": "structure",
+   "name": "Woodland Mansion",
+   "id": "mansion",
+   "category": "structure",
+   "text": "Woodland Mansion \u2014 structure: a huge mansion of illagers, with an evoker and a secret room.",
+   "question": "What is a Woodland Mansion in Minecraft?",
+   "answer": "A structure: a huge mansion of illagers, with an evoker and a secret room."
+  },
+  {
+   "kind": "structure",
+   "name": "Mineshaft",
+   "id": "mineshaft",
+   "category": "structure",
+   "text": "Mineshaft \u2014 structure: an abandoned mine of rails, chests and cave spiders.",
+   "question": "What is a Mineshaft in Minecraft?",
+   "answer": "A structure: an abandoned mine of rails, chests and cave spiders."
+  },
+  {
+   "kind": "structure",
+   "name": "Badlands Mineshaft",
+   "id": "mineshaft_mesa",
+   "category": "structure",
+   "text": "Badlands Mineshaft \u2014 structure: an abandoned mine of rails, chests and cave spiders.",
+   "question": "What is a Badlands Mineshaft in Minecraft?",
+   "answer": "A structure: an abandoned mine of rails, chests and cave spiders."
+  },
+  {
+   "kind": "structure",
+   "name": "Ocean Monument",
+   "id": "monument",
+   "category": "structure",
+   "text": "Ocean Monument \u2014 structure: a prismarine monument guarded by guardians and an elder guardian.",
+   "question": "What is a Ocean Monument in Minecraft?",
+   "answer": "A structure: a prismarine monument guarded by guardians and an elder guardian."
+  },
+  {
+   "kind": "structure",
+   "name": "Nether Fossil",
+   "id": "nether_fossil",
+   "category": "structure",
+   "text": "Nether Fossil \u2014 structure: bones buried in sand or gravel, with coal in the skull.",
+   "question": "What is a Nether Fossil in Minecraft?",
+   "answer": "A structure: bones buried in sand or gravel, with coal in the skull."
+  },
+  {
+   "kind": "structure",
+   "name": "Warm Ocean Ruins",
+   "id": "ocean_ruin_warm",
+   "category": "structure",
+   "text": "Warm Ocean Ruins \u2014 structure: a sunken ruin with loot and buried chests.",
+   "question": "What is a Warm Ocean Ruins in Minecraft?",
+   "answer": "A structure: a sunken ruin with loot and buried chests."
+  },
+  {
+   "kind": "structure",
+   "name": "Cold Ocean Ruins",
+   "id": "ocean_ruin_cold",
+   "category": "structure",
+   "text": "Cold Ocean Ruins \u2014 structure: a sunken ruin with loot and buried chests.",
+   "question": "What is a Cold Ocean Ruins in Minecraft?",
+   "answer": "A structure: a sunken ruin with loot and buried chests."
+  },
+  {
+   "kind": "structure",
+   "name": "Pillager Outpost",
+   "id": "pillager_outpost",
+   "category": "structure",
+   "text": "Pillager Outpost \u2014 structure: a wooden tower where pillagers spawn and a captain waits.",
+   "question": "What is a Pillager Outpost in Minecraft?",
+   "answer": "A structure: a wooden tower where pillagers spawn and a captain waits."
+  },
+  {
+   "kind": "structure",
+   "name": "Ruined Portal",
+   "id": "ruined_portal",
+   "category": "structure",
+   "text": "Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel.",
+   "question": "What is a Ruined Portal in Minecraft?",
+   "answer": "A structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+  },
+  {
+   "kind": "structure",
+   "name": "Desert Ruined Portal",
+   "id": "ruined_portal_desert",
+   "category": "structure",
+   "text": "Desert Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel.",
+   "question": "What is a Desert Ruined Portal in Minecraft?",
+   "answer": "A structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+  },
+  {
+   "kind": "structure",
+   "name": "Jungle Ruined Portal",
+   "id": "ruined_portal_jungle",
+   "category": "structure",
+   "text": "Jungle Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel.",
+   "question": "What is a Jungle Ruined Portal in Minecraft?",
+   "answer": "A structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+  },
+  {
+   "kind": "structure",
+   "name": "Mountain Ruined Portal",
+   "id": "ruined_portal_mountain",
+   "category": "structure",
+   "text": "Mountain Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel.",
+   "question": "What is a Mountain Ruined Portal in Minecraft?",
+   "answer": "A structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+  },
+  {
+   "kind": "structure",
+   "name": "Ocean Ruined Portal",
+   "id": "ruined_portal_ocean",
+   "category": "structure",
+   "text": "Ocean Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel.",
+   "question": "What is a Ocean Ruined Portal in Minecraft?",
+   "answer": "A structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+  },
+  {
+   "kind": "structure",
+   "name": "Swamp Ruined Portal",
+   "id": "ruined_portal_swamp",
+   "category": "structure",
+   "text": "Swamp Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel.",
+   "question": "What is a Swamp Ruined Portal in Minecraft?",
+   "answer": "A structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+  },
+  {
+   "kind": "structure",
+   "name": "Shipwreck",
+   "id": "shipwreck",
+   "category": "structure",
+   "text": "Shipwreck \u2014 structure: a broken ship with loot chests and sometimes a treasure map.",
+   "question": "What is a Shipwreck in Minecraft?",
+   "answer": "A structure: a broken ship with loot chests and sometimes a treasure map."
+  },
+  {
+   "kind": "structure",
+   "name": "Beached Shipwreck",
+   "id": "shipwreck_beached",
+   "category": "structure",
+   "text": "Beached Shipwreck \u2014 structure: a broken ship with loot chests and sometimes a treasure map.",
+   "question": "What is a Beached Shipwreck in Minecraft?",
+   "answer": "A structure: a broken ship with loot chests and sometimes a treasure map."
+  },
+  {
+   "kind": "structure",
+   "name": "Stronghold",
+   "id": "stronghold",
+   "category": "structure",
+   "text": "Stronghold \u2014 structure: a stone fortress with an end portal and silverfish.",
+   "question": "What is a Stronghold in Minecraft?",
+   "answer": "A structure: a stone fortress with an end portal and silverfish."
+  },
+  {
+   "kind": "structure",
+   "name": "Swamp Hut",
+   "id": "swamp_hut",
+   "category": "structure",
+   "text": "Swamp Hut \u2014 structure: a swamp hut where a witch lives.",
+   "question": "What is a Swamp Hut in Minecraft?",
+   "answer": "A structure: a swamp hut where a witch lives."
+  },
+  {
+   "kind": "structure",
+   "name": "Trail Ruins",
+   "id": "trail_ruins",
+   "category": "structure",
+   "text": "Trail Ruins \u2014 structure: buried ruins with suspicious gravel and pottery sherds.",
+   "question": "What is a Trail Ruins in Minecraft?",
+   "answer": "A structure: buried ruins with suspicious gravel and pottery sherds."
+  },
+  {
+   "kind": "structure",
+   "name": "Trial Chambers",
+   "id": "trial_chambers",
+   "category": "structure",
+   "text": "Trial Chambers \u2014 structure: a copper chamber of trial spawners, vaults and breeze fights.",
+   "question": "What is a Trial Chambers in Minecraft?",
+   "answer": "A structure: a copper chamber of trial spawners, vaults and breeze fights."
+  },
+  {
+   "kind": "structure",
+   "name": "Plains Village",
+   "id": "village_plains",
+   "category": "structure",
+   "text": "Plains Village \u2014 structure: a village of villagers, farms and a bell for trading.",
+   "question": "What is a Plains Village in Minecraft?",
+   "answer": "A structure: a village of villagers, farms and a bell for trading."
+  },
+  {
+   "kind": "structure",
+   "name": "Snowy Village",
+   "id": "village_snowy",
+   "category": "structure",
+   "text": "Snowy Village \u2014 structure: a village of villagers, farms and a bell for trading.",
+   "question": "What is a Snowy Village in Minecraft?",
+   "answer": "A structure: a village of villagers, farms and a bell for trading."
+  },
+  {
+   "kind": "structure",
+   "name": "Savanna Village",
+   "id": "village_savanna",
+   "category": "structure",
+   "text": "Savanna Village \u2014 structure: a village of villagers, farms and a bell for trading.",
+   "question": "What is a Savanna Village in Minecraft?",
+   "answer": "A structure: a village of villagers, farms and a bell for trading."
+  },
+  {
+   "kind": "structure",
+   "name": "Desert Village",
+   "id": "village_desert",
+   "category": "structure",
+   "text": "Desert Village \u2014 structure: a village of villagers, farms and a bell for trading.",
+   "question": "What is a Desert Village in Minecraft?",
+   "answer": "A structure: a village of villagers, farms and a bell for trading."
+  },
+  {
+   "kind": "structure",
+   "name": "Taiga Village",
+   "id": "village_taiga",
+   "category": "structure",
+   "text": "Taiga Village \u2014 structure: a village of villagers, farms and a bell for trading.",
+   "question": "What is a Taiga Village in Minecraft?",
+   "answer": "A structure: a village of villagers, farms and a bell for trading."
+  },
+  {
+   "kind": "self",
+   "name": "companion",
+   "id": "companion",
+   "category": "utility",
+   "text": "companion \u2014 your own behaviour: a baby Happy Ghast who follows you as your companion.",
+   "question": "What is companion?",
+   "answer": "It is a baby Happy Ghast who follows you as your companion."
+  },
+  {
+   "kind": "self",
+   "name": "pip",
+   "id": "companion",
+   "category": "utility",
+   "text": "pip \u2014 your own behaviour: a baby Happy Ghast who follows you as your companion.",
+   "question": "What is pip?",
+   "answer": "It is a baby Happy Ghast who follows you as your companion."
+  },
+  {
+   "kind": "self",
+   "name": "mode follow",
+   "id": "mode",
+   "category": "mechanism",
+   "text": "mode follow \u2014 your own behaviour: you fly behind the player and stay close.",
+   "question": "What is mode follow?",
+   "answer": "It is you fly behind the player and stay close."
+  },
+  {
+   "kind": "self",
+   "name": "mode stay",
+   "id": "mode",
+   "category": "mechanism",
+   "text": "mode stay \u2014 your own behaviour: you hold your position and wait where you are left.",
+   "question": "What is mode stay?",
+   "answer": "It is you hold your position and wait where you are left."
+  },
+  {
+   "kind": "self",
+   "name": "mode wander",
+   "id": "mode",
+   "category": "mechanism",
+   "text": "mode wander \u2014 your own behaviour: you drift around a small area on your own.",
+   "question": "What is mode wander?",
+   "answer": "It is you drift around a small area on your own."
+  },
+  {
+   "kind": "self",
+   "name": "fetch",
+   "id": "ability",
+   "category": "support",
+   "text": "fetch \u2014 your own behaviour: you pick up nearby dropped items and bring them back to the player.",
+   "question": "What is fetch?",
+   "answer": "It is you pick up nearby dropped items and bring them back to the player."
+  },
+  {
+   "kind": "self",
+   "name": "light",
+   "id": "ability",
+   "category": "support",
+   "text": "light \u2014 your own behaviour: you glow and light up the area around the player.",
+   "question": "What is light?",
+   "answer": "It is you glow and light up the area around the player."
+  },
+  {
+   "kind": "self",
+   "name": "heal",
+   "id": "ability",
+   "category": "support",
+   "text": "heal \u2014 your own behaviour: you heal the player when their health drops low.",
+   "question": "What is heal?",
+   "answer": "It is you heal the player when their health drops low."
+  },
+  {
+   "kind": "self",
+   "name": "alarm",
+   "id": "ability",
+   "category": "support",
+   "text": "alarm \u2014 your own behaviour: you call out when hostile mobs come close.",
+   "question": "What is alarm?",
+   "answer": "It is you call out when hostile mobs come close."
+  },
+  {
+   "kind": "self",
+   "name": "soothe",
+   "id": "ability",
+   "category": "support",
+   "text": "soothe \u2014 your own behaviour: you calm the player after a scare.",
+   "question": "What is soothe?",
+   "answer": "It is you calm the player after a scare."
+  },
+  {
+   "kind": "self",
+   "name": "plague",
+   "id": "mechanism",
+   "category": "mechanism",
+   "text": "plague \u2014 your own behaviour: NobleVitality's sickness - it affects the player, never you.",
+   "question": "What is plague?",
+   "answer": "It is NobleVitality's sickness - it affects the player, never you."
+  },
+  {
+   "kind": "self",
+   "name": "trust",
+   "id": "mechanism",
+   "category": "mechanism",
+   "text": "trust \u2014 your own behaviour: how much the player has earned your better manners.",
+   "question": "What is trust?",
+   "answer": "It is how much the player has earned your better manners."
+  },
+  {
+   "kind": "self",
+   "name": "affection",
+   "id": "mechanism",
+   "category": "mechanism",
+   "text": "affection \u2014 your own behaviour: how fond of the player you are, which you deny.",
+   "question": "What is affection?",
+   "answer": "It is how fond of the player you are, which you deny."
+  },
+  {
+   "kind": "self",
+   "name": "stamina",
+   "id": "mechanism",
+   "category": "mechanism",
+   "text": "stamina \u2014 your own behaviour: the player's energy from NobleVitality; low stamina makes you worry.",
+   "question": "What is stamina?",
+   "answer": "It is the player's energy from NobleVitality; low stamina makes you worry."
+  }
+ ]
+}

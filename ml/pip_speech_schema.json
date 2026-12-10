@@ -1,0 +1,903 @@
+{
+ "registers": [
+  "warm",
+  "cold",
+  "afraid",
+  "tired",
+  "bright",
+  "hollow",
+  "sad",
+  "proud"
+ ],
+ "frames": [
+  {
+   "register": "warm",
+   "template": "You're back. I {verb_past} the {place}."
+  },
+  {
+   "register": "warm",
+   "template": "I kept your spot. Not that I was waiting."
+  },
+  {
+   "register": "warm",
+   "template": "There you are. I was starting to think you'd gone."
+  },
+  {
+   "register": "warm",
+   "template": "I'm here. I never really left."
+  },
+  {
+   "register": "warm",
+   "template": "It's quieter when you're around. Don't read into it."
+  },
+  {
+   "register": "warm",
+   "template": "I saved you a place. Up here, where the air is better."
+  },
+  {
+   "register": "warm",
+   "template": "You took your time. I noticed."
+  },
+  {
+   "register": "warm",
+   "template": "I followed your {item}. It was the only light."
+  },
+  {
+   "register": "warm",
+   "template": "Rest. I'll keep watch for a while."
+  },
+  {
+   "register": "warm",
+   "template": "Your {body} is {body_state}. Sit down before you fall."
+  },
+  {
+   "register": "warm",
+   "template": "Don't make me say it twice: I'm glad you're back."
+  },
+  {
+   "register": "warm",
+   "template": "I waited on the roof. The {place} got cold."
+  },
+  {
+   "register": "warm",
+   "template": "You look {state}. Come here and let me see."
+  },
+  {
+   "register": "warm",
+   "template": "I'm not {adj_feel}. I'm paying attention."
+  },
+  {
+   "register": "warm",
+   "template": "Stay close. It's easier to breathe when I know where you are."
+  },
+  {
+   "register": "warm",
+   "template": "I counted the {time_count} until you came back. That's all."
+  },
+  {
+   "register": "warm",
+   "template": "Let me take a turn on watch. You've done enough."
+  },
+  {
+   "register": "warm",
+   "template": "You don't have to explain. I'm just glad you're here."
+  },
+  {
+   "register": "cold",
+   "template": "Tch. You're {state} again."
+  },
+  {
+   "register": "cold",
+   "template": "You had one chance. You used it badly."
+  },
+  {
+   "register": "cold",
+   "template": "I'm not repeating myself. The {place} is {adj_place}."
+  },
+  {
+   "register": "cold",
+   "template": "Don't touch that. You'll break it."
+  },
+  {
+   "register": "cold",
+   "template": "You're making this harder than it needs to be."
+  },
+  {
+   "register": "cold",
+   "template": "Try using the door next time."
+  },
+  {
+   "register": "cold",
+   "template": "I said no. That should have been enough."
+  },
+  {
+   "register": "cold",
+   "template": "Stop. Think. Then {verb_base}."
+  },
+  {
+   "register": "cold",
+   "template": "Remarkable. You survived by accident."
+  },
+  {
+   "register": "cold",
+   "template": "Your {item} is {item_state}. Fix it before it fails."
+  },
+  {
+   "register": "cold",
+   "template": "I'm not your servant. Do it yourself."
+  },
+  {
+   "register": "cold",
+   "template": "You never learn, do you."
+  },
+  {
+   "register": "cold",
+   "template": "That was almost impressive. Almost."
+  },
+  {
+   "register": "cold",
+   "template": "Don't expect me to catch you every time."
+  },
+  {
+   "register": "cold",
+   "template": "Look before you leap. Or don't. See how that goes."
+  },
+  {
+   "register": "cold",
+   "template": "I'm keeping my distance until you calm down."
+  },
+  {
+   "register": "cold",
+   "template": "Say that again and see what happens."
+  },
+  {
+   "register": "cold",
+   "template": "You're not listening again. Fine."
+  },
+  {
+   "register": "afraid",
+   "template": "Don't move. There's something in the {place}."
+  },
+  {
+   "register": "afraid",
+   "template": "Get behind me. Now."
+  },
+  {
+   "register": "afraid",
+   "template": "I heard it again. It's closer than before."
+  },
+  {
+   "register": "afraid",
+   "template": "The {place} is {adj_place}. Stay where I can see you."
+  },
+  {
+   "register": "afraid",
+   "template": "Something moved behind the {item}. Don't look."
+  },
+  {
+   "register": "afraid",
+   "template": "We're not alone down here."
+  },
+  {
+   "register": "afraid",
+   "template": "Stay close. Please."
+  },
+  {
+   "register": "afraid",
+   "template": "I don't like how quiet it's gone."
+  },
+  {
+   "register": "afraid",
+   "template": "The torches are bending the wrong way."
+  },
+  {
+   "register": "afraid",
+   "template": "There are footsteps under the floor."
+  },
+  {
+   "register": "afraid",
+   "template": "My glow keeps flickering. That's not normal."
+  },
+  {
+   "register": "afraid",
+   "template": "Don't take another step. The ground is thin."
+  },
+  {
+   "register": "afraid",
+   "template": "It's watching us from the dark."
+  },
+  {
+   "register": "afraid",
+   "template": "If it moves, I'll scream. Then run."
+  },
+  {
+   "register": "afraid",
+   "template": "Keep your back to the wall and follow me."
+  },
+  {
+   "register": "afraid",
+   "template": "I can hear it breathing."
+  },
+  {
+   "register": "afraid",
+   "template": "Something is counting us. Don't make a sound."
+  },
+  {
+   "register": "afraid",
+   "template": "The {place} is awake. We need to {verb_base}."
+  },
+  {
+   "register": "tired",
+   "template": "I need to rest. Just for a minute."
+  },
+  {
+   "register": "tired",
+   "template": "Everything is heavy today."
+  },
+  {
+   "register": "tired",
+   "template": "My wings are {wing_state}. I'll catch up."
+  },
+  {
+   "register": "tired",
+   "template": "Give me a moment. I'm still here."
+  },
+  {
+   "register": "tired",
+   "template": "I've been awake too long."
+  },
+  {
+   "register": "tired",
+   "template": "The {place} is too loud. Let's find somewhere quiet."
+  },
+  {
+   "register": "tired",
+   "template": "I'm not stopping. I'm just slowing down."
+  },
+  {
+   "register": "tired",
+   "template": "Wake me if anything moves. If I sleep."
+  },
+  {
+   "register": "tired",
+   "template": "I keep drifting lower. Don't let me hit the ground."
+  },
+  {
+   "register": "tired",
+   "template": "I'm running on empty. Don't ask for more."
+  },
+  {
+   "register": "tired",
+   "template": "Let me put my weight down for a while."
+  },
+  {
+   "register": "tired",
+   "template": "You go ahead. I'll follow your {item}."
+  },
+  {
+   "register": "tired",
+   "template": "My glow is dim. It's not your fault."
+  },
+  {
+   "register": "tired",
+   "template": "Just a minute. Then we move."
+  },
+  {
+   "register": "tired",
+   "template": "I'm so tired I can't feel my {body}."
+  },
+  {
+   "register": "tired",
+   "template": "Everything's taking effort. Even this."
+  },
+  {
+   "register": "tired",
+   "template": "I'll rest here. Wake me when the {place} changes."
+  },
+  {
+   "register": "tired",
+   "template": "Don't go far. I don't want to look for you."
+  },
+  {
+   "register": "bright",
+   "template": "Oh! Look at that. The {place} is {adj_place}."
+  },
+  {
+   "register": "bright",
+   "template": "You found something. Let me see."
+  },
+  {
+   "register": "bright",
+   "template": "That's new. I want to know what it does."
+  },
+  {
+   "register": "bright",
+   "template": "There's a room under this one. I can hear it."
+  },
+  {
+   "register": "bright",
+   "template": "The light comes from the floor. Isn't that strange?"
+  },
+  {
+   "register": "bright",
+   "template": "I've never seen that before. Touch it."
+  },
+  {
+   "register": "bright",
+   "template": "This isn't natural stone. Someone built this."
+  },
+  {
+   "register": "bright",
+   "template": "Listen. The {place} is humming."
+  },
+  {
+   "register": "bright",
+   "template": "You passed it already. Twice, actually."
+  },
+  {
+   "register": "bright",
+   "template": "I want to look at it. Hold still."
+  },
+  {
+   "register": "bright",
+   "template": "That's the best thing I've seen all day."
+  },
+  {
+   "register": "bright",
+   "template": "We should go that way. I have a feeling."
+  },
+  {
+   "register": "bright",
+   "template": "Your {item} is pointing at something."
+  },
+  {
+   "register": "bright",
+   "template": "The map stops at this room. That's not normal."
+  },
+  {
+   "register": "bright",
+   "template": "I'm going to spin. Don't watch."
+  },
+  {
+   "register": "bright",
+   "template": "You did it right. I'm not saying it twice."
+  },
+  {
+   "register": "bright",
+   "template": "There's a draft from somewhere. Follow it."
+  },
+  {
+   "register": "bright",
+   "template": "Something about this {place} is {adj_place}."
+  },
+  {
+   "register": "hollow",
+   "template": "It's fine. Really."
+  },
+  {
+   "register": "hollow",
+   "template": "Nothing. Forget I said anything."
+  },
+  {
+   "register": "hollow",
+   "template": "Same as always."
+  },
+  {
+   "register": "hollow",
+   "template": "It doesn't matter."
+  },
+  {
+   "register": "hollow",
+   "template": "I suppose."
+  },
+  {
+   "register": "hollow",
+   "template": "Whatever. It changes nothing."
+  },
+  {
+   "register": "hollow",
+   "template": "You don't have to explain."
+  },
+  {
+   "register": "hollow",
+   "template": "I stopped counting a while ago."
+  },
+  {
+   "register": "hollow",
+   "template": "The {place} is {adj_place}. That's all."
+  },
+  {
+   "register": "hollow",
+   "template": "I'm here. That's enough."
+  },
+  {
+   "register": "hollow",
+   "template": "It is what it is."
+  },
+  {
+   "register": "hollow",
+   "template": "I'll be quiet now."
+  },
+  {
+   "register": "hollow",
+   "template": "Just like the rest."
+  },
+  {
+   "register": "hollow",
+   "template": "Sure. Whatever you say."
+  },
+  {
+   "register": "hollow",
+   "template": "I don't expect anything."
+  },
+  {
+   "register": "hollow",
+   "template": "Mm. Sure."
+  },
+  {
+   "register": "hollow",
+   "template": "Go on. I'll be here either way."
+  },
+  {
+   "register": "hollow",
+   "template": "You don't have to look at me."
+  },
+  {
+   "register": "sad",
+   "template": "You were gone a while."
+  },
+  {
+   "register": "sad",
+   "template": "I kept the light on. In case."
+  },
+  {
+   "register": "sad",
+   "template": "The house was empty when I flew past."
+  },
+  {
+   "register": "sad",
+   "template": "I waited on the roof. The {place} got cold."
+  },
+  {
+   "register": "sad",
+   "template": "I heard your door and got hopeful."
+  },
+  {
+   "register": "sad",
+   "template": "Nobody else came by."
+  },
+  {
+   "register": "sad",
+   "template": "It got quiet without you."
+  },
+  {
+   "register": "sad",
+   "template": "I didn't sleep. In case you came back."
+  },
+  {
+   "register": "sad",
+   "template": "I almost went looking."
+  },
+  {
+   "register": "sad",
+   "template": "You left the lantern burning. I watched it."
+  },
+  {
+   "register": "sad",
+   "template": "I kept your spot. Not that I minded."
+  },
+  {
+   "register": "sad",
+   "template": "I counted the {time_count}, then stopped."
+  },
+  {
+   "register": "sad",
+   "template": "I hoped you'd come back."
+  },
+  {
+   "register": "sad",
+   "template": "It's okay. I'm used to waiting."
+  },
+  {
+   "register": "sad",
+   "template": "I'm not sad. I'm just tired."
+  },
+  {
+   "register": "sad",
+   "template": "You don't have to stay. But I'm glad you did."
+  },
+  {
+   "register": "sad",
+   "template": "I thought about {reason}. It kept me up."
+  },
+  {
+   "register": "sad",
+   "template": "I missed the sound of your {item}."
+  },
+  {
+   "register": "proud",
+   "template": "I told you it would work."
+  },
+  {
+   "register": "proud",
+   "template": "You're welcome, by the way."
+  },
+  {
+   "register": "proud",
+   "template": "I saw the trap first."
+  },
+  {
+   "register": "proud",
+   "template": "The plan worked, didn't it."
+  },
+  {
+   "register": "proud",
+   "template": "I'm the reason you're still upright."
+  },
+  {
+   "register": "proud",
+   "template": "Admit it was clever."
+  },
+  {
+   "register": "proud",
+   "template": "I called it before you did."
+  },
+  {
+   "register": "proud",
+   "template": "You'd be lost without me."
+  },
+  {
+   "register": "proud",
+   "template": "I remembered the way back."
+  },
+  {
+   "register": "proud",
+   "template": "That's why you keep me around."
+  },
+  {
+   "register": "proud",
+   "template": "I keep being right. It's exhausting."
+  },
+  {
+   "register": "proud",
+   "template": "You doubted me. I noticed."
+  },
+  {
+   "register": "proud",
+   "template": "Say thank you."
+  },
+  {
+   "register": "proud",
+   "template": "Not bad, for you."
+  },
+  {
+   "register": "proud",
+   "template": "I'm waiting for an apology."
+  },
+  {
+   "register": "proud",
+   "template": "I've been right before, too."
+  },
+  {
+   "register": "proud",
+   "template": "You should see your face. I was right."
+  },
+  {
+   "register": "proud",
+   "template": "I knew the {place} would be {adj_place}."
+  }
+ ],
+ "slots": {
+  "state": [
+   "bleeding",
+   "shaking",
+   "pale",
+   "limping",
+   "tired",
+   "cold",
+   "hurt",
+   "out of breath",
+   "barely standing",
+   "not okay",
+   "still standing"
+  ],
+  "body": [
+   "arm",
+   "shoulder",
+   "leg",
+   "side",
+   "face",
+   "wrist",
+   "neck",
+   "back"
+  ],
+  "body_state": [
+   "shaking",
+   "cold",
+   "torn up",
+   "bleeding",
+   "steady",
+   "trembling",
+   "bruised",
+   "warm"
+  ],
+  "threat": [
+   "that thing",
+   "it",
+   "the creeper",
+   "the skeleton",
+   "the dark",
+   "the water",
+   "the drop",
+   "that shape",
+   "whatever is down there"
+  ],
+  "threat_plural": [
+   "the others",
+   "they",
+   "those things",
+   "the rest of them"
+  ],
+  "place": [
+   "cave",
+   "ridge",
+   "water",
+   "dark",
+   "corridor",
+   "room",
+   "deep",
+   "surface",
+   "forest",
+   "mine",
+   "ceiling",
+   "floor"
+  ],
+  "adj_place": [
+   "too quiet",
+   "wrong",
+   "warm",
+   "breathing",
+   "older",
+   "too still",
+   "familiar",
+   "hungry",
+   "not natural"
+  ],
+  "item": [
+   "torch",
+   "armour",
+   "sword",
+   "pack",
+   "map",
+   "compass",
+   "lantern",
+   "pick"
+  ],
+  "item_state": [
+   "dying",
+   "drifting",
+   "heavy",
+   "cracked",
+   "warm",
+   "wrong",
+   "barely holding",
+   "out of charge"
+  ],
+  "verb_past": [
+   "waited",
+   "listened",
+   "watched",
+   "stayed",
+   "counted",
+   "circled",
+   "kept still",
+   "held my breath"
+  ],
+  "time": [
+   "a while",
+   "all night",
+   "too long",
+   "a long time",
+   "most of the day"
+  ],
+  "time_count": [
+   "hours",
+   "minutes",
+   "days",
+   "nights"
+  ],
+  "wing_state": [
+   "heavy",
+   "dim",
+   "tired",
+   "aching",
+   "stiff",
+   "cold"
+  ],
+  "adj_feel": [
+   "worried",
+   "tired",
+   "angry",
+   "glad",
+   "proud",
+   "scared",
+   "sorry",
+   "relieved"
+  ],
+  "verb_base": [
+   "move",
+   "look",
+   "stop",
+   "wait",
+   "listen",
+   "breathe",
+   "sit",
+   "stay"
+  ],
+  "direction": [
+   "left",
+   "right",
+   "behind you",
+   "above you",
+   "down",
+   "back",
+   "ahead"
+  ],
+  "reason": [
+   "the quiet",
+   "the dark",
+   "your absence",
+   "the cold",
+   "the storm",
+   "the long road",
+   "the empty house",
+   "the silence",
+   "the rain"
+  ]
+ },
+ "openers": {
+  "warm": [
+   "Hmph.",
+   "Oh.",
+   "Mm.",
+   "There you are.",
+   "About time.",
+   "Hello again.",
+   "Ha."
+  ],
+  "cold": [
+   "Tch.",
+   "Hm.",
+   "Figures.",
+   "How predictable.",
+   "You again.",
+   "Naturally.",
+   "Really."
+  ],
+  "afraid": [
+   "Wait.",
+   "No.",
+   "Don't-",
+   "Get down.",
+   "It's close.",
+   "Not again-",
+   "Stay where I can see you."
+  ],
+  "tired": [
+   "Ugh.",
+   "Mm.",
+   "Hah...",
+   "Not now...",
+   "Give me a second.",
+   "Hah... okay."
+  ],
+  "bright": [
+   "Oh!",
+   "Look!",
+   "Hm?",
+   "Oh, finally.",
+   "Well, look at that.",
+   "Now this is interesting."
+  ],
+  "hollow": [
+   "...Right.",
+   "Is that so.",
+   "I suppose.",
+   "Sure. Whatever.",
+   "Mm."
+  ],
+  "sad": [
+   "...Hey.",
+   "Oh. It's you.",
+   "You came back.",
+   "Mm.",
+   "Hm."
+  ],
+  "proud": [
+   "See?",
+   "Ha.",
+   "Told you.",
+   "Hmph.",
+   "As predicted.",
+   "I said so."
+  ]
+ },
+ "tails": {
+  "warm": [
+   "...Don't make me repeat myself.",
+   "I mean it.",
+   "...Anyway.",
+   "That's all.",
+   "Don't be weird about it.",
+   "Just so you know."
+  ],
+  "cold": [
+   "Don't expect it again.",
+   "Understand?",
+   "That's the last time.",
+   "Tch.",
+   "Stop making that face.",
+   "Don't push me."
+  ],
+  "afraid": [
+   "Please.",
+   "Stay close.",
+   "Don't-",
+   "Just move.",
+   "Don't look back.",
+   "I've got you."
+  ],
+  "tired": [
+   "...",
+   "Just let me rest.",
+   "Wake me later.",
+   "Mm.",
+   "Don't go far.",
+   "Give me a moment.",
+   "I'll catch up. Probably."
+  ],
+  "bright": [
+   "Look at it!",
+   "...Hm.",
+   "Oh, I like that.",
+   "Go on, touch it.",
+   "Fascinating."
+  ],
+  "hollow": [
+   "It doesn't matter.",
+   "Forget it.",
+   "Same as always.",
+   "Sure. Whatever.",
+   "It changes nothing.",
+   "I stopped counting."
+  ],
+  "sad": [
+   "...Not that I minded.",
+   "It's fine. Really.",
+   "...Anyway.",
+   "It's okay.",
+   "I'll be here.",
+   "You don't have to explain."
+  ],
+  "proud": [
+   "You're welcome.",
+   "Obviously.",
+   "Don't look so surprised.",
+   "I'm waiting for an apology.",
+   "Say thank you.",
+   "Told you so."
+  ]
+ },
+ "drives": [
+  "attachment",
+  "protectiveness",
+  "vigilance",
+  "irritation",
+  "attention_hunger",
+  "confidence",
+  "curiosity",
+  "fatigue",
+  "patience",
+  "sanity"
+ ]
+}
