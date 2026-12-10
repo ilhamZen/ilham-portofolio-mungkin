@@ -33,6 +33,11 @@
   <sub><i>Integrasi penuh dengan sistem RPG & NobleVitality (Stamina & Kesehatan).</i></sub>
 </div>
 
+### Arsitektur NLP & Sistem Kepribadian (*Design-First AI*)
+* **Custom BPE Tokenizer (`16.000` Vocab):** Dilatih khusus pada korpus interaksi *in-game* dan percakapan kasual untuk efisiensi tokenisasi pada model ringan.
+* **592 Kondisi Kontekstual (*Mixable States*):** Menggabungkan fakta lingkungan secara berlapis (kedalaman Y-level, cuaca, status lapar, dan ancaman mob) untuk menghasilkan respons yang relevan tanpa terasa repetitif.
+* **10 Internal Drives & 8 Mood Registers:** Mengatur dinamika emosi *Pip* (*warm, cold, afraid, tired, bright, hollow, sad, proud*) menggunakan struktur komposisi *opener–frame–tail* yang terikat pada 6 aturan desain perilaku non-intrusif.
+
 ---
 
 ## Arsitektur Teknis
