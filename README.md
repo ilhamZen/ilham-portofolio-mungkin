@@ -69,6 +69,13 @@ Hasilnya adalah **Pip**—entitas pendamping melayang yang mampu membaca konteks
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
+<div align="center">
+  <img src="screenshots/pip_architecture.png" alt="Arsitektur AI Pip (100% Offline)" width="780"/>
+  <br>
+  <sub><i>Diagram alur arsitektur Dual-Brain AI beserta catatan jujur hasil pengujian lokal.</i></sub>
+</div>
+
+
 ### 1. Decision Brain (`12.500` Parameter MLP)
 Jaringan saraf ringan (`16 -> 132 -> 68 -> 22`) yang mengevaluasi kondisi pemain dan lingkungan untuk memilih **22 aksi otonom** (`HEAL_URGENT`, `WARN_DROWNING`, `COMBAT_SUPPORT`, `TACTICAL_RETREAT`, `FETCH_ITEM`, dll.).
 * **Evaluasi (`n = 72.000` skenario uji):** Akurasi hingga **86,09%** (`88,73%` kesesuaian *teacher model*), **89,22%** kecocokan aksi di lingkungan baru, serta **98,5% – 100%** presisi pada peringatan darurat (`WARN_DROWNING` & `HEAL_URGENT`).
