@@ -1,0 +1,67 @@
+Combat represents the act of fighting mobs and other players.
+
+
+== Mechanics ==
+Melee attack
+Attack damage
+Attack cooldown‌[JE  only]
+Attack range
+Attack knockback
+Hitbox margin
+Special attack
+Critical hit
+Sprint-knockback attack
+Sweep attack
+Crushing blow
+Smash attack
+Charge attack
+Ranged attack
+Projectile damage
+Charge time
+Inaccuracy
+Armor
+Armor points
+Armor toughness
+Knockback resistance
+Food
+Hunger
+Natural regeneration
+Starvation
+Saturation
+Saturation boost‌[JE  only]
+Eating
+Consumption time
+Exhaustion
+Energy-intensive actions
+
+
+== Combat system ==
+The combat system is different between Java Edition and Bedrock Edition, and is one of the biggest differences between the two editions.
+
+
+=== Differences between Java and Bedrock ===
+
+
+== History ==
+
+
+=== Java Edition ===
+
+
+=== Bedrock Edition ===
+
+
+== Issues ==
+Issues relating to "Combat" are maintained on the bug tracker. Issues should be reported and viewed there.
+
+
+== Gallery ==
+
+
+== Notes ==
+
+
+== References ==
+
+
+== Navigation ==

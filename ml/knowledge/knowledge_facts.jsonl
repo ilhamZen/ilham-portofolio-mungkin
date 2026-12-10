@@ -1,0 +1,602 @@
+{"text": "Allay is a passive mobs creature. it keeps to itself. It is about 0.35 blocks wide and 0.6 tall."}
+{"text": "Area Effect Cloud is a unknown creature. it keeps to itself. It is about 6.0 blocks wide and 0.5 tall."}
+{"text": "Armor Stand is a immobile creature. it keeps to itself. It is about 0.5 blocks wide and 1.975 tall."}
+{"text": "Arrow is a projectiles creature. it keeps to itself. It is about 0.5 blocks wide and 0.5 tall."}
+{"text": "Axolotl is a passive mobs creature. it is harmless unless provoked. It is about 0.75 blocks wide and 0.42 tall."}
+{"text": "Bat is a passive mobs creature. it keeps to itself. It is about 0.5 blocks wide and 0.9 tall."}
+{"text": "Bee is a passive mobs creature. it is harmless unless provoked. It is about 0.7 blocks wide and 0.6 tall."}
+{"text": "Blaze is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.8 tall."}
+{"text": "Boat is a vehicles creature. it keeps to itself. It is about 1.375 blocks wide and 0.5625 tall."}
+{"text": "Boat with Chest is a vehicles creature. it keeps to itself. It is about 1.375 blocks wide and 0.5625 tall."}
+{"text": "Cat is a passive mobs creature. it is harmless unless provoked. It is about 0.6 blocks wide and 0.7 tall."}
+{"text": "Cave Spider is a hostile mobs creature. it is dangerous and will attack. It is about 0.7 blocks wide and 0.5 tall."}
+{"text": "Chicken is a passive mobs creature. it is harmless unless provoked. It is about 0.4 blocks wide and 0.7 tall."}
+{"text": "Cod is a passive mobs creature. it keeps to itself. It is about 0.5 blocks wide and 0.3 tall."}
+{"text": "Cow is a passive mobs creature. it is harmless unless provoked. It is about 0.9 blocks wide and 1.4 tall."}
+{"text": "Creeper is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.7 tall."}
+{"text": "Dolphin is a passive mobs creature. it keeps to itself. It is about 0.9 blocks wide and 0.6 tall."}
+{"text": "Donkey is a passive mobs creature. it is harmless unless provoked. It is about 1.3964844 blocks wide and 1.5 tall."}
+{"text": "Dragon Fireball is a projectiles creature. it is dangerous and will attack. It is about 1.0 blocks wide and 1.0 tall."}
+{"text": "Drowned is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Elder Guardian is a hostile mobs creature. it is dangerous and will attack. It is about 1.9975 blocks wide and 1.9975 tall."}
+{"text": "End Crystal is a immobile creature. it keeps to itself. It is about 2.0 blocks wide and 2.0 tall."}
+{"text": "Ender Dragon is a hostile mobs creature. it is dangerous and will attack. It is about 16.0 blocks wide and 8.0 tall."}
+{"text": "Enderman is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 2.9 tall."}
+{"text": "Endermite is a hostile mobs creature. it keeps to itself. It is about 0.4 blocks wide and 0.3 tall."}
+{"text": "Evoker is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Evoker Fangs is a hostile mobs creature. it is dangerous and will attack. It is about 0.5 blocks wide and 0.8 tall."}
+{"text": "Experience Orb is a unknown creature. it keeps to itself. It is about 0.5 blocks wide and 0.5 tall."}
+{"text": "Eye of Ender is a unknown creature. it keeps to itself. It is about 0.25 blocks wide and 0.25 tall."}
+{"text": "Falling Block is a unknown creature. it keeps to itself. It is about 0.98 blocks wide and 0.98 tall."}
+{"text": "Firework Rocket is a projectiles creature. it keeps to itself. It is about 0.25 blocks wide and 0.25 tall."}
+{"text": "Fox is a passive mobs creature. it is harmless unless provoked. It is about 0.6 blocks wide and 0.7 tall."}
+{"text": "Frog is a passive mobs creature. it is harmless unless provoked. It is about 0.5 blocks wide and 0.5 tall."}
+{"text": "Ghast is a hostile mobs creature. it is dangerous and will attack. It is about 4.0 blocks wide and 4.0 tall."}
+{"text": "Giant is a hostile mobs creature. it keeps to itself. It is about 3.6 blocks wide and 12.0 tall."}
+{"text": "Glow Item Frame is a immobile creature. it keeps to itself. It is about 0.5 blocks wide and 0.5 tall."}
+{"text": "Glow Squid is a passive mobs creature. it keeps to itself. It is about 0.8 blocks wide and 0.8 tall."}
+{"text": "Goat is a passive mobs creature. it is harmless unless provoked. It is about 0.9 blocks wide and 1.3 tall."}
+{"text": "Guardian is a hostile mobs creature. it is dangerous and will attack. It is about 0.85 blocks wide and 0.85 tall."}
+{"text": "Hoglin is a hostile mobs creature. it is dangerous and will attack; it is harmless unless provoked. It is about 1.3964844 blocks wide and 1.4 tall."}
+{"text": "Horse is a passive mobs creature. it is harmless unless provoked. It is about 1.3964844 blocks wide and 1.6 tall."}
+{"text": "Husk is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Illusioner is a hostile mobs creature. it keeps to itself. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Iron Golem is a passive mobs creature. it keeps to itself. It is about 1.4 blocks wide and 2.7 tall."}
+{"text": "Item is a unknown creature. it keeps to itself. It is about 0.25 blocks wide and 0.25 tall."}
+{"text": "Item Frame is a immobile creature. it keeps to itself. It is about 0.5 blocks wide and 0.5 tall."}
+{"text": "Fireball is a projectiles creature. it keeps to itself. It is about 1.0 blocks wide and 1.0 tall."}
+{"text": "Leash Knot is a immobile creature. it keeps to itself. It is about 0.375 blocks wide and 0.5 tall."}
+{"text": "Lightning Bolt is a unknown creature. it keeps to itself. It is about 0.0 blocks wide and 0.0 tall."}
+{"text": "Llama is a passive mobs creature. it is harmless unless provoked. It is about 0.9 blocks wide and 1.87 tall."}
+{"text": "Llama Spit is a projectiles creature. it keeps to itself. It is about 0.25 blocks wide and 0.25 tall."}
+{"text": "Magma Cube is a hostile mobs creature. it is dangerous and will attack. It is about 2.04 blocks wide and 2.04 tall."}
+{"text": "Marker is a unknown creature. it keeps to itself. It is about 0.0 blocks wide and 0.0 tall."}
+{"text": "Minecart is a vehicles creature. it keeps to itself. It is about 0.98 blocks wide and 0.7 tall."}
+{"text": "Minecart with Chest is a vehicles creature. it keeps to itself. It is about 0.98 blocks wide and 0.7 tall."}
+{"text": "Minecart with Command Block is a vehicles creature. it keeps to itself. It is about 0.98 blocks wide and 0.7 tall."}
+{"text": "Minecart with Furnace is a vehicles creature. it keeps to itself. It is about 0.98 blocks wide and 0.7 tall."}
+{"text": "Minecart with Hopper is a vehicles creature. it keeps to itself. It is about 0.98 blocks wide and 0.7 tall."}
+{"text": "Minecart with Spawner is a vehicles creature. it keeps to itself. It is about 0.98 blocks wide and 0.7 tall."}
+{"text": "Minecart with TNT is a vehicles creature. it keeps to itself. It is about 0.98 blocks wide and 0.7 tall."}
+{"text": "Mule is a passive mobs creature. it is harmless unless provoked. It is about 1.3964844 blocks wide and 1.6 tall."}
+{"text": "Mooshroom is a passive mobs creature. it is harmless unless provoked. It is about 0.9 blocks wide and 1.4 tall."}
+{"text": "Ocelot is a passive mobs creature. it is harmless unless provoked. It is about 0.6 blocks wide and 0.7 tall."}
+{"text": "Painting is a immobile creature. it keeps to itself. It is about 0.5 blocks wide and 0.5 tall."}
+{"text": "Panda is a passive mobs creature. it is harmless unless provoked. It is about 1.3 blocks wide and 1.25 tall."}
+{"text": "Parrot is a passive mobs creature. it is harmless unless provoked. It is about 0.5 blocks wide and 0.9 tall."}
+{"text": "Phantom is a hostile mobs creature. it is dangerous and will attack. It is about 0.9 blocks wide and 0.5 tall."}
+{"text": "Pig is a passive mobs creature. it is harmless unless provoked. It is about 0.9 blocks wide and 0.9 tall."}
+{"text": "Piglin is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Piglin Brute is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Pillager is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Polar Bear is a passive mobs creature. it is harmless unless provoked. It is about 1.4 blocks wide and 1.4 tall."}
+{"text": "Primed TNT is a unknown creature. it keeps to itself. It is about 0.98 blocks wide and 0.98 tall."}
+{"text": "Pufferfish is a passive mobs creature. it keeps to itself. It is about 0.7 blocks wide and 0.7 tall."}
+{"text": "Rabbit is a passive mobs creature. it is harmless unless provoked. It is about 0.4 blocks wide and 0.5 tall."}
+{"text": "Ravager is a hostile mobs creature. it is dangerous and will attack. It is about 1.95 blocks wide and 2.2 tall."}
+{"text": "Salmon is a passive mobs creature. it keeps to itself. It is about 0.7 blocks wide and 0.4 tall."}
+{"text": "Sheep is a passive mobs creature. it is harmless unless provoked. It is about 0.9 blocks wide and 1.3 tall."}
+{"text": "Shulker is a hostile mobs creature. it is dangerous and will attack. It is about 1.0 blocks wide and 1.0 tall."}
+{"text": "Shulker Bullet is a projectiles creature. it is dangerous and will attack. It is about 0.3125 blocks wide and 0.3125 tall."}
+{"text": "Silverfish is a hostile mobs creature. it is dangerous and will attack. It is about 0.4 blocks wide and 0.3 tall."}
+{"text": "Skeleton is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.99 tall."}
+{"text": "Skeleton Horse is a hostile mobs creature. it is dangerous and will attack; it is harmless unless provoked. It is about 1.3964844 blocks wide and 1.6 tall."}
+{"text": "Slime is a hostile mobs creature. it is dangerous and will attack. It is about 2.04 blocks wide and 2.04 tall."}
+{"text": "Small Fireball is a projectiles creature. it keeps to itself. It is about 0.3125 blocks wide and 0.3125 tall."}
+{"text": "Snow Golem is a passive mobs creature. it keeps to itself. It is about 0.7 blocks wide and 1.9 tall."}
+{"text": "Snowball is a projectiles creature. it keeps to itself. It is about 0.25 blocks wide and 0.25 tall."}
+{"text": "Spectral Arrow is a projectiles creature. it keeps to itself. It is about 0.5 blocks wide and 0.5 tall."}
+{"text": "Spider is a hostile mobs creature. it is dangerous and will attack. It is about 1.4 blocks wide and 0.9 tall."}
+{"text": "Squid is a passive mobs creature. it keeps to itself. It is about 0.8 blocks wide and 0.8 tall."}
+{"text": "Stray is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.99 tall."}
+{"text": "Strider is a passive mobs creature. it is harmless unless provoked. It is about 0.9 blocks wide and 1.7 tall."}
+{"text": "Tadpole is a passive mobs creature. it keeps to itself. It is about 0.4 blocks wide and 0.3 tall."}
+{"text": "Thrown Egg is a projectiles creature. it keeps to itself. It is about 0.25 blocks wide and 0.25 tall."}
+{"text": "Thrown Ender Pearl is a projectiles creature. it keeps to itself. It is about 0.25 blocks wide and 0.25 tall."}
+{"text": "Thrown Bottle o' Enchanting is a projectiles creature. it keeps to itself. It is about 0.25 blocks wide and 0.25 tall."}
+{"text": "Potion is a projectiles creature. it keeps to itself. It is about 0.25 blocks wide and 0.25 tall."}
+{"text": "Trident is a projectiles creature. it keeps to itself. It is about 0.5 blocks wide and 0.5 tall."}
+{"text": "Trader Llama is a passive mobs creature. it is harmless unless provoked. It is about 0.9 blocks wide and 1.87 tall."}
+{"text": "Tropical Fish is a passive mobs creature. it keeps to itself. It is about 0.5 blocks wide and 0.4 tall."}
+{"text": "Turtle is a passive mobs creature. it is harmless unless provoked. It is about 1.2 blocks wide and 0.4 tall."}
+{"text": "Vex is a hostile mobs creature. it is dangerous and will attack. It is about 0.4 blocks wide and 0.8 tall."}
+{"text": "Villager is a passive mobs creature. it keeps to itself. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Vindicator is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Wandering Trader is a passive mobs creature. it keeps to itself. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Warden is a hostile mobs creature. it is dangerous and will attack. It is about 0.9 blocks wide and 2.9 tall."}
+{"text": "Witch is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Wither is a hostile mobs creature. it is dangerous and will attack. It is about 0.9 blocks wide and 3.5 tall."}
+{"text": "Wither Skeleton is a hostile mobs creature. it is dangerous and will attack. It is about 0.7 blocks wide and 2.4 tall."}
+{"text": "Wither Skull is a projectiles creature. it is dangerous and will attack. It is about 0.3125 blocks wide and 0.3125 tall."}
+{"text": "Wolf is a passive mobs creature. it is harmless unless provoked. It is about 0.6 blocks wide and 0.85 tall."}
+{"text": "Zoglin is a hostile mobs creature. it keeps to itself. It is about 1.3964844 blocks wide and 1.4 tall."}
+{"text": "Zombie is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Zombie Horse is a hostile mobs creature. it is dangerous and will attack; it is harmless unless provoked. It is about 1.3964844 blocks wide and 1.6 tall."}
+{"text": "Zombie Villager is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Zombified Piglin is a hostile mobs creature. it is dangerous and will attack. It is about 0.6 blocks wide and 1.95 tall."}
+{"text": "Player is a unknown creature. it keeps to itself. It is about 0.6 blocks wide and 1.8 tall."}
+{"text": "Fishing Bobber is a projectiles creature. it keeps to itself. It is about 0.25 blocks wide and 0.25 tall."}
+{"text": "Air breaks instantly in your hands."}
+{"text": "Stone is a firm block that takes a few hits."}
+{"text": "Granite is a firm block that takes a few hits."}
+{"text": "Polished Granite is a firm block that takes a few hits."}
+{"text": "Diorite is a firm block that takes a few hits."}
+{"text": "Polished Diorite is a firm block that takes a few hits."}
+{"text": "Andesite is a firm block that takes a few hits."}
+{"text": "Polished Andesite is a firm block that takes a few hits."}
+{"text": "Grass Block is soft and breaks quickly."}
+{"text": "Dirt is soft and breaks quickly."}
+{"text": "Coarse Dirt is soft and breaks quickly."}
+{"text": "Podzol is soft and breaks quickly."}
+{"text": "Cobblestone is a firm block that takes a few hits."}
+{"text": "Oak Planks is a firm block that takes a few hits."}
+{"text": "Spruce Planks is a firm block that takes a few hits."}
+{"text": "Birch Planks is a firm block that takes a few hits."}
+{"text": "Jungle Planks is a firm block that takes a few hits."}
+{"text": "Acacia Planks is a firm block that takes a few hits."}
+{"text": "Cherry Planks is a firm block that takes a few hits."}
+{"text": "Dark Oak Planks is a firm block that takes a few hits."}
+{"text": "Mangrove Planks is a firm block that takes a few hits."}
+{"text": "Bamboo Planks is a firm block that takes a few hits."}
+{"text": "Bamboo Mosaic is a firm block that takes a few hits."}
+{"text": "Oak Sapling breaks instantly in your hands."}
+{"text": "Spruce Sapling breaks instantly in your hands."}
+{"text": "Birch Sapling breaks instantly in your hands."}
+{"text": "Jungle Sapling breaks instantly in your hands."}
+{"text": "Acacia Sapling breaks instantly in your hands."}
+{"text": "Cherry Sapling breaks instantly in your hands."}
+{"text": "Dark Oak Sapling breaks instantly in your hands."}
+{"text": "Mangrove Propagule breaks instantly in your hands."}
+{"text": "Bedrock cannot be broken at all. It is beyond tools."}
+{"text": "Water is very hard and needs a strong tool."}
+{"text": "Lava is very hard and needs a strong tool."}
+{"text": "Lava glows and lights the space around it."}
+{"text": "Sand is soft and breaks quickly."}
+{"text": "Suspicious Sand is soft and breaks quickly."}
+{"text": "Red Sand is soft and breaks quickly."}
+{"text": "Gravel is soft and breaks quickly."}
+{"text": "Suspicious Gravel is soft and breaks quickly."}
+{"text": "Gold Ore is a firm block that takes a few hits."}
+{"text": "Deepslate Gold Ore is a firm block that takes a few hits."}
+{"text": "Iron Ore is a firm block that takes a few hits."}
+{"text": "Deepslate Iron Ore is a firm block that takes a few hits."}
+{"text": "Coal Ore is a firm block that takes a few hits."}
+{"text": "Deepslate Coal Ore is a firm block that takes a few hits."}
+{"text": "Nether Gold Ore is a firm block that takes a few hits."}
+{"text": "Oak Log is a firm block that takes a few hits."}
+{"text": "Spruce Log is a firm block that takes a few hits."}
+{"text": "Birch Log is a firm block that takes a few hits."}
+{"text": "Jungle Log is a firm block that takes a few hits."}
+{"text": "Acacia Log is a firm block that takes a few hits."}
+{"text": "Cherry Log is a firm block that takes a few hits."}
+{"text": "Dark Oak Log is a firm block that takes a few hits."}
+{"text": "Mangrove Log is a firm block that takes a few hits."}
+{"text": "Mangrove Roots is soft and breaks quickly."}
+{"text": "Muddy Mangrove Roots is soft and breaks quickly."}
+{"text": "Block of Bamboo is a firm block that takes a few hits."}
+{"text": "Stripped Spruce Log is a firm block that takes a few hits."}
+{"text": "Stripped Birch Log is a firm block that takes a few hits."}
+{"text": "Stripped Jungle Log is a firm block that takes a few hits."}
+{"text": "Stripped Acacia Log is a firm block that takes a few hits."}
+{"text": "Stripped Cherry Log is a firm block that takes a few hits."}
+{"text": "Stripped Dark Oak Log is a firm block that takes a few hits."}
+{"text": "Stripped Oak Log is a firm block that takes a few hits."}
+{"text": "Stripped Mangrove Log is a firm block that takes a few hits."}
+{"text": "Block of Stripped Bamboo is a firm block that takes a few hits."}
+{"text": "Oak Wood is a firm block that takes a few hits."}
+{"text": "Spruce Wood is a firm block that takes a few hits."}
+{"text": "Birch Wood is a firm block that takes a few hits."}
+{"text": "Jungle Wood is a firm block that takes a few hits."}
+{"text": "Acacia Wood is a firm block that takes a few hits."}
+{"text": "Cherry Wood is a firm block that takes a few hits."}
+{"text": "Dark Oak Wood is a firm block that takes a few hits."}
+{"text": "Mangrove Wood is a firm block that takes a few hits."}
+{"text": "Stripped Oak Wood is a firm block that takes a few hits."}
+{"text": "Stripped Spruce Wood is a firm block that takes a few hits."}
+{"text": "Stripped Birch Wood is a firm block that takes a few hits."}
+{"text": "Stripped Jungle Wood is a firm block that takes a few hits."}
+{"text": "Stripped Acacia Wood is a firm block that takes a few hits."}
+{"text": "Stripped Cherry Wood is a firm block that takes a few hits."}
+{"text": "Stripped Dark Oak Wood is a firm block that takes a few hits."}
+{"text": "Stripped Mangrove Wood is a firm block that takes a few hits."}
+{"text": "Oak Leaves is soft and breaks quickly."}
+{"text": "Spruce Leaves is soft and breaks quickly."}
+{"text": "Birch Leaves is soft and breaks quickly."}
+{"text": "Jungle Leaves is soft and breaks quickly."}
+{"text": "Acacia Leaves is soft and breaks quickly."}
+{"text": "Cherry Leaves is soft and breaks quickly."}
+{"text": "Dark Oak Leaves is soft and breaks quickly."}
+{"text": "Mangrove Leaves is soft and breaks quickly."}
+{"text": "Azalea Leaves is soft and breaks quickly."}
+{"text": "Flowering Azalea Leaves is soft and breaks quickly."}
+{"text": "Sponge is soft and breaks quickly."}
+{"text": "Wet Sponge is soft and breaks quickly."}
+{"text": "Glass is soft and breaks quickly."}
+{"text": "Lapis Lazuli Ore is a firm block that takes a few hits."}
+{"text": "Deepslate Lapis Lazuli Ore is a firm block that takes a few hits."}
+{"text": "Block of Lapis Lazuli is a firm block that takes a few hits."}
+{"text": "Dispenser is a firm block that takes a few hits."}
+{"text": "Sandstone is soft and breaks quickly."}
+{"text": "Chiseled Sandstone is soft and breaks quickly."}
+{"text": "Cut Sandstone is soft and breaks quickly."}
+{"text": "Note Block is soft and breaks quickly."}
+{"text": "White Bed is soft and breaks quickly."}
+{"text": "Orange Bed is soft and breaks quickly."}
+{"text": "Magenta Bed is soft and breaks quickly."}
+{"text": "Light Blue Bed is soft and breaks quickly."}
+{"text": "Yellow Bed is soft and breaks quickly."}
+{"text": "Lime Bed is soft and breaks quickly."}
+{"text": "Pink Bed is soft and breaks quickly."}
+{"text": "Gray Bed is soft and breaks quickly."}
+{"text": "Light Gray Bed is soft and breaks quickly."}
+{"text": "Cyan Bed is soft and breaks quickly."}
+{"text": "Purple Bed is soft and breaks quickly."}
+{"text": "Blue Bed is soft and breaks quickly."}
+{"text": "Brown Bed is soft and breaks quickly."}
+{"text": "Green Bed is soft and breaks quickly."}
+{"text": "Red Bed is soft and breaks quickly."}
+{"text": "Black Bed is soft and breaks quickly."}
+{"text": "Powered Rail is soft and breaks quickly."}
+{"text": "Detector Rail is soft and breaks quickly."}
+{"text": "Sticky Piston is a firm block that takes a few hits."}
+{"text": "Cobweb is a firm block that takes a few hits."}
+{"text": "Short Grass breaks instantly in your hands."}
+{"text": "Fern breaks instantly in your hands."}
+{"text": "Dead Bush breaks instantly in your hands."}
+{"text": "Seagrass breaks instantly in your hands."}
+{"text": "Tall Seagrass breaks instantly in your hands."}
+{"text": "Piston is a firm block that takes a few hits."}
+{"text": "Piston Head is a firm block that takes a few hits."}
+{"text": "White Wool is soft and breaks quickly."}
+{"text": "Orange Wool is soft and breaks quickly."}
+{"text": "Magenta Wool is soft and breaks quickly."}
+{"text": "Light Blue Wool is soft and breaks quickly."}
+{"text": "Yellow Wool is soft and breaks quickly."}
+{"text": "Lime Wool is soft and breaks quickly."}
+{"text": "Pink Wool is soft and breaks quickly."}
+{"text": "Gray Wool is soft and breaks quickly."}
+{"text": "Light Gray Wool is soft and breaks quickly."}
+{"text": "Cyan Wool is soft and breaks quickly."}
+{"text": "Purple Wool is soft and breaks quickly."}
+{"text": "Blue Wool is soft and breaks quickly."}
+{"text": "Brown Wool is soft and breaks quickly."}
+{"text": "Green Wool is soft and breaks quickly."}
+{"text": "Red Wool is soft and breaks quickly."}
+{"text": "Black Wool is soft and breaks quickly."}
+{"text": "Moving Piston cannot be broken at all. It is beyond tools."}
+{"text": "Dandelion breaks instantly in your hands."}
+{"text": "Torchflower breaks instantly in your hands."}
+{"text": "Poppy breaks instantly in your hands."}
+{"text": "Blue Orchid breaks instantly in your hands."}
+{"text": "Allium breaks instantly in your hands."}
+{"text": "Azure Bluet breaks instantly in your hands."}
+{"text": "Red Tulip breaks instantly in your hands."}
+{"text": "Orange Tulip breaks instantly in your hands."}
+{"text": "White Tulip breaks instantly in your hands."}
+{"text": "Pink Tulip breaks instantly in your hands."}
+{"text": "Oxeye Daisy breaks instantly in your hands."}
+{"text": "Cornflower breaks instantly in your hands."}
+{"text": "Wither Rose breaks instantly in your hands."}
+{"text": "Lily of the Valley breaks instantly in your hands."}
+{"text": "Brown Mushroom breaks instantly in your hands."}
+{"text": "Brown Mushroom glows and lights the space around it."}
+{"text": "Red Mushroom breaks instantly in your hands."}
+{"text": "Block of Gold is a firm block that takes a few hits."}
+{"text": "Block of Iron is very hard and needs a strong tool."}
+{"text": "Bricks is a firm block that takes a few hits."}
+{"text": "TNT breaks instantly in your hands."}
+{"text": "Bookshelf is a firm block that takes a few hits."}
+{"text": "Chiseled Bookshelf is a firm block that takes a few hits."}
+{"text": "Mossy Cobblestone is a firm block that takes a few hits."}
+{"text": "Obsidian is very hard and needs a strong tool."}
+{"text": "Torch breaks instantly in your hands."}
+{"text": "Torch glows and lights the space around it."}
+{"text": "Torch breaks instantly in your hands."}
+{"text": "Torch glows and lights the space around it."}
+{"text": "Fire breaks instantly in your hands."}
+{"text": "Fire glows and lights the space around it."}
+{"text": "Soul Fire breaks instantly in your hands."}
+{"text": "Soul Fire glows and lights the space around it."}
+{"text": "Monster Spawner is very hard and needs a strong tool."}
+{"text": "Oak Stairs is a firm block that takes a few hits."}
+{"text": "Chest is a firm block that takes a few hits."}
+{"text": "Redstone Wire breaks instantly in your hands."}
+{"text": "Diamond Ore is a firm block that takes a few hits."}
+{"text": "Deepslate Diamond Ore is a firm block that takes a few hits."}
+{"text": "Block of Diamond is very hard and needs a strong tool."}
+{"text": "Crafting Table is a firm block that takes a few hits."}
+{"text": "Wheat Crops breaks instantly in your hands."}
+{"text": "Farmland is soft and breaks quickly."}
+{"text": "Furnace is a firm block that takes a few hits."}
+{"text": "Oak Sign is a firm block that takes a few hits."}
+{"text": "Spruce Sign is a firm block that takes a few hits."}
+{"text": "Birch Sign is a firm block that takes a few hits."}
+{"text": "Acacia Sign is a firm block that takes a few hits."}
+{"text": "Cherry Sign is a firm block that takes a few hits."}
+{"text": "Jungle Sign is a firm block that takes a few hits."}
+{"text": "Dark Oak Sign is a firm block that takes a few hits."}
+{"text": "Mangrove Sign is a firm block that takes a few hits."}
+{"text": "Bamboo Sign is a firm block that takes a few hits."}
+{"text": "Oak Door is a firm block that takes a few hits."}
+{"text": "Ladder is soft and breaks quickly."}
+{"text": "Rail is soft and breaks quickly."}
+{"text": "Cobblestone Stairs is a firm block that takes a few hits."}
+{"text": "Oak Sign is a firm block that takes a few hits."}
+{"text": "Spruce Sign is a firm block that takes a few hits."}
+{"text": "Birch Sign is a firm block that takes a few hits."}
+{"text": "Acacia Sign is a firm block that takes a few hits."}
+{"text": "Cherry Sign is a firm block that takes a few hits."}
+{"text": "Jungle Sign is a firm block that takes a few hits."}
+{"text": "Dark Oak Sign is a firm block that takes a few hits."}
+{"text": "Mangrove Sign is a firm block that takes a few hits."}
+{"text": "Bamboo Sign is a firm block that takes a few hits."}
+{"text": "Oak Hanging Sign is a firm block that takes a few hits."}
+{"text": "Spruce Hanging Sign is a firm block that takes a few hits."}
+{"text": "Birch Hanging Sign is a firm block that takes a few hits."}
+{"text": "Acacia Hanging Sign is a firm block that takes a few hits."}
+{"text": "Cherry Hanging Sign is a firm block that takes a few hits."}
+{"text": "Jungle Hanging Sign is a firm block that takes a few hits."}
+{"text": "Dark Oak Hanging Sign is a firm block that takes a few hits."}
+{"text": "Crimson Hanging Sign is a firm block that takes a few hits."}
+{"text": "Warped Hanging Sign is a firm block that takes a few hits."}
+{"text": "Mangrove Hanging Sign is a firm block that takes a few hits."}
+{"text": "Bamboo Hanging Sign is a firm block that takes a few hits."}
+{"text": "Oak Hanging Sign is a firm block that takes a few hits."}
+{"text": "Spruce Hanging Sign is a firm block that takes a few hits."}
+{"text": "Birch Hanging Sign is a firm block that takes a few hits."}
+{"text": "Acacia Hanging Sign is a firm block that takes a few hits."}
+{"text": "Cherry Hanging Sign is a firm block that takes a few hits."}
+{"text": "Jungle Hanging Sign is a firm block that takes a few hits."}
+{"text": "Dark Oak Hanging Sign is a firm block that takes a few hits."}
+{"text": "Mangrove Hanging Sign is a firm block that takes a few hits."}
+{"text": "Crimson Hanging Sign is a firm block that takes a few hits."}
+{"text": "Warped Hanging Sign is a firm block that takes a few hits."}
+{"text": "Bamboo Hanging Sign is a firm block that takes a few hits."}
+{"text": "Lever is soft and breaks quickly."}
+{"text": "Stone Pressure Plate is soft and breaks quickly."}
+{"text": "Iron Door is very hard and needs a strong tool."}
+{"text": "Oak Pressure Plate is soft and breaks quickly."}
+{"text": "Spruce Pressure Plate is soft and breaks quickly."}
+{"text": "Birch Pressure Plate is soft and breaks quickly."}
+{"text": "Jungle Pressure Plate is soft and breaks quickly."}
+{"text": "Acacia Pressure Plate is soft and breaks quickly."}
+{"text": "Cherry Pressure Plate is soft and breaks quickly."}
+{"text": "Dark Oak Pressure Plate is soft and breaks quickly."}
+{"text": "Mangrove Pressure Plate is soft and breaks quickly."}
+{"text": "Bamboo Pressure Plate is soft and breaks quickly."}
+{"text": "Redstone Ore is a firm block that takes a few hits."}
+{"text": "Deepslate Redstone Ore is a firm block that takes a few hits."}
+{"text": "Redstone Torch breaks instantly in your hands."}
+{"text": "Redstone Torch glows and lights the space around it."}
+{"text": "Redstone Torch breaks instantly in your hands."}
+{"text": "Redstone Torch glows and lights the space around it."}
+{"text": "Stone Button is soft and breaks quickly."}
+{"text": "Snow is soft and breaks quickly."}
+{"text": "Ice is soft and breaks quickly."}
+{"text": "Snow Block is soft and breaks quickly."}
+{"text": "Cactus is soft and breaks quickly."}
+{"text": "Clay is soft and breaks quickly."}
+{"text": "Sugar Cane breaks instantly in your hands."}
+{"text": "Jukebox is a firm block that takes a few hits."}
+{"text": "Oak Fence is a firm block that takes a few hits."}
+{"text": "Netherrack is soft and breaks quickly."}
+{"text": "Soul Sand is soft and breaks quickly."}
+{"text": "Soul Soil is soft and breaks quickly."}
+{"text": "Basalt is a firm block that takes a few hits."}
+{"text": "Polished Basalt is a firm block that takes a few hits."}
+{"text": "Soul Torch breaks instantly in your hands."}
+{"text": "Soul Torch glows and lights the space around it."}
+{"text": "Soul Torch breaks instantly in your hands."}
+{"text": "Soul Torch glows and lights the space around it."}
+{"text": "Glowstone is soft and breaks quickly."}
+{"text": "Glowstone glows and lights the space around it."}
+{"text": "Nether Portal cannot be broken at all. It is beyond tools."}
+{"text": "Nether Portal glows and lights the space around it."}
+{"text": "Carved Pumpkin is a firm block that takes a few hits."}
+{"text": "Jack o'Lantern is a firm block that takes a few hits."}
+{"text": "Jack o'Lantern glows and lights the space around it."}
+{"text": "Cake is soft and breaks quickly."}
+{"text": "Redstone Repeater breaks instantly in your hands."}
+{"text": "White Stained Glass is soft and breaks quickly."}
+{"text": "Orange Stained Glass is soft and breaks quickly."}
+{"text": "Magenta Stained Glass is soft and breaks quickly."}
+{"text": "Light Blue Stained Glass is soft and breaks quickly."}
+{"text": "Yellow Stained Glass is soft and breaks quickly."}
+{"text": "Lime Stained Glass is soft and breaks quickly."}
+{"text": "Pink Stained Glass is soft and breaks quickly."}
+{"text": "Gray Stained Glass is soft and breaks quickly."}
+{"text": "Light Gray Stained Glass is soft and breaks quickly."}
+{"text": "Cyan Stained Glass is soft and breaks quickly."}
+{"text": "Purple Stained Glass is soft and breaks quickly."}
+{"text": "Blue Stained Glass is soft and breaks quickly."}
+{"text": "Brown Stained Glass is soft and breaks quickly."}
+{"text": "Green Stained Glass is soft and breaks quickly."}
+{"text": "Red Stained Glass is soft and breaks quickly."}
+{"text": "Black Stained Glass is soft and breaks quickly."}
+{"text": "Oak Trapdoor is a firm block that takes a few hits."}
+{"text": "Spruce Trapdoor is a firm block that takes a few hits."}
+{"text": "Birch Trapdoor is a firm block that takes a few hits."}
+{"text": "Jungle Trapdoor is a firm block that takes a few hits."}
+{"text": "Acacia Trapdoor is a firm block that takes a few hits."}
+{"text": "Cherry Trapdoor is a firm block that takes a few hits."}
+{"text": "Dark Oak Trapdoor is a firm block that takes a few hits."}
+{"text": "Mangrove Trapdoor is a firm block that takes a few hits."}
+{"text": "Bamboo Trapdoor is a firm block that takes a few hits."}
+{"text": "Stone Bricks is a firm block that takes a few hits."}
+{"text": "Mossy Stone Bricks is a firm block that takes a few hits."}
+{"text": "Cracked Stone Bricks is a firm block that takes a few hits."}
+{"text": "Chiseled Stone Bricks is a firm block that takes a few hits."}
+{"text": "Packed Mud is a firm block that takes a few hits."}
+{"text": "Mud Bricks is a firm block that takes a few hits."}
+{"text": "Infested Stone is soft and breaks quickly."}
+{"text": "Infested Cobblestone is a firm block that takes a few hits."}
+{"text": "Infested Stone Bricks is soft and breaks quickly."}
+{"text": "Infested Mossy Stone Bricks is soft and breaks quickly."}
+{"text": "Infested Cracked Stone Bricks is soft and breaks quickly."}
+{"text": "Infested Chiseled Stone Bricks is soft and breaks quickly."}
+{"text": "Brown Mushroom Block is soft and breaks quickly."}
+{"text": "Red Mushroom Block is soft and breaks quickly."}
+{"text": "Mushroom Stem is soft and breaks quickly."}
+{"text": "Iron Bars is very hard and needs a strong tool."}
+{"text": "Chain is very hard and needs a strong tool."}
+{"text": "Glass Pane is soft and breaks quickly."}
+{"text": "Pumpkin is a firm block that takes a few hits."}
+{"text": "Melon is a firm block that takes a few hits."}
+{"text": "Attached Pumpkin Stem breaks instantly in your hands."}
+{"text": "Attached Melon Stem breaks instantly in your hands."}
+{"text": "Pumpkin Stem breaks instantly in your hands."}
+{"text": "Melon Stem breaks instantly in your hands."}
+{"text": "Vines is soft and breaks quickly."}
+{"text": "Glow Lichen is soft and breaks quickly."}
+{"text": "Oak Fence Gate is a firm block that takes a few hits."}
+{"text": "Brick Stairs is a firm block that takes a few hits."}
+{"text": "Stone Brick Stairs is a firm block that takes a few hits."}
+{"text": "Mud Brick Stairs is a firm block that takes a few hits."}
+{"text": "Mycelium is soft and breaks quickly."}
+{"text": "Lily Pad breaks instantly in your hands."}
+{"text": "Nether Bricks is a firm block that takes a few hits."}
+{"text": "Nether Brick Fence is a firm block that takes a few hits."}
+{"text": "Nether Brick Stairs is a firm block that takes a few hits."}
+{"text": "Nether Wart breaks instantly in your hands."}
+{"text": "Enchanting Table is very hard and needs a strong tool."}
+{"text": "Enchanting Table glows and lights the space around it."}
+{"text": "Brewing Stand is soft and breaks quickly."}
+{"text": "Brewing Stand glows and lights the space around it."}
+{"text": "Cauldron is a firm block that takes a few hits."}
+{"text": "Water Cauldron is a firm block that takes a few hits."}
+{"text": "Lava Cauldron is a firm block that takes a few hits."}
+{"text": "Lava Cauldron glows and lights the space around it."}
+{"text": "Powder Snow Cauldron is a firm block that takes a few hits."}
+{"text": "End Portal cannot be broken at all. It is beyond tools."}
+{"text": "End Portal glows and lights the space around it."}
+{"text": "End Portal Frame cannot be broken at all. It is beyond tools."}
+{"text": "End Portal Frame glows and lights the space around it."}
+{"text": "End Stone is a firm block that takes a few hits."}
+{"text": "Dragon Egg is a firm block that takes a few hits."}
+{"text": "Dragon Egg glows and lights the space around it."}
+{"text": "Redstone Lamp is soft and breaks quickly."}
+{"text": "Cocoa is soft and breaks quickly."}
+{"text": "Sandstone Stairs is soft and breaks quickly."}
+{"text": "Emerald Ore is a firm block that takes a few hits."}
+{"text": "Deepslate Emerald Ore is a firm block that takes a few hits."}
+{"text": "Ender Chest is very hard and needs a strong tool."}
+{"text": "Ender Chest glows and lights the space around it."}
+{"text": "Tripwire Hook breaks instantly in your hands."}
+{"text": "Tripwire breaks instantly in your hands."}
+{"text": "Block of Emerald is very hard and needs a strong tool."}
+{"text": "Spruce Stairs is a firm block that takes a few hits."}
+{"text": "Birch Stairs is a firm block that takes a few hits."}
+{"text": "Jungle Stairs is a firm block that takes a few hits."}
+{"text": "Command Block cannot be broken at all. It is beyond tools."}
+{"text": "Beacon is a firm block that takes a few hits."}
+{"text": "Beacon glows and lights the space around it."}
+{"text": "Cobblestone Wall is a firm block that takes a few hits."}
+{"text": "Mossy Cobblestone Wall is a firm block that takes a few hits."}
+{"text": "Flower Pot breaks instantly in your hands."}
+{"text": "Potted Torchflower breaks instantly in your hands."}
+{"text": "Potted Oak Sapling breaks instantly in your hands."}
+{"text": "Potted Spruce Sapling breaks instantly in your hands."}
+{"text": "Potted Birch Sapling breaks instantly in your hands."}
+{"text": "Potted Jungle Sapling breaks instantly in your hands."}
+{"text": "Potted Acacia Sapling breaks instantly in your hands."}
+{"text": "Potted Cherry Sapling breaks instantly in your hands."}
+{"text": "Potted Dark Oak Sapling breaks instantly in your hands."}
+{"text": "Potted Mangrove Propagule breaks instantly in your hands."}
+{"text": "Potted Fern breaks instantly in your hands."}
+{"text": "Potted Dandelion breaks instantly in your hands."}
+{"text": "Potted Poppy breaks instantly in your hands."}
+{"text": "Potted Blue Orchid breaks instantly in your hands."}
+{"text": "Potted Allium breaks instantly in your hands."}
+{"text": "Potted Azure Bluet breaks instantly in your hands."}
+{"text": "Potted Red Tulip breaks instantly in your hands."}
+{"text": "Potted Orange Tulip breaks instantly in your hands."}
+{"text": "Potted White Tulip breaks instantly in your hands."}
+{"text": "Potted Pink Tulip breaks instantly in your hands."}
+{"text": "Potted Oxeye Daisy breaks instantly in your hands."}
+{"text": "Potted Cornflower breaks instantly in your hands."}
+{"text": "Potted Lily of the Valley breaks instantly in your hands."}
+{"text": "Potted Wither Rose breaks instantly in your hands."}
+{"text": "Potted Red Mushroom breaks instantly in your hands."}
+{"text": "Potted Brown Mushroom breaks instantly in your hands."}
+{"text": "Potted Dead Bush breaks instantly in your hands."}
+{"text": "Potted Cactus breaks instantly in your hands."}
+{"text": "Carrots breaks instantly in your hands."}
+{"text": "Potatoes breaks instantly in your hands."}
+{"text": "Oak Button is soft and breaks quickly."}
+{"text": "Spruce Button is soft and breaks quickly."}
+{"text": "Birch Button is soft and breaks quickly."}
+{"text": "Jungle Button is soft and breaks quickly."}
+{"text": "Acacia Button is soft and breaks quickly."}
+{"text": "Cherry Button is soft and breaks quickly."}
+{"text": "Dark Oak Button is soft and breaks quickly."}
+{"text": "Mangrove Button is soft and breaks quickly."}
+{"text": "Bamboo Button is soft and breaks quickly."}
+{"text": "Skeleton Skull is a firm block that takes a few hits."}
+{"text": "Skeleton Skull is a firm block that takes a few hits."}
+{"text": "Wither Skeleton Skull is a firm block that takes a few hits."}
+{"text": "Wither Skeleton Skull is a firm block that takes a few hits."}
+{"text": "Zombie Head is a firm block that takes a few hits."}
+{"text": "Zombie Head is a firm block that takes a few hits."}
+{"text": "The Void is a overworld biome, it is mild there."}
+{"text": "Plains is a overworld biome, it is mild there."}
+{"text": "Sunflower Plains is a overworld biome, it is mild there."}
+{"text": "Snowy Plains is a overworld biome, it is freezing there."}
+{"text": "Ice Spikes is a overworld biome, it is freezing there."}
+{"text": "Desert is a overworld biome, it is sweltering there, nothing grows easily."}
+{"text": "Swamp is a overworld biome, it is mild there."}
+{"text": "Mangrove Swamp is a overworld biome, it is mild there."}
+{"text": "Forest is a overworld biome, it is mild there."}
+{"text": "Flower Forest is a overworld biome, it is mild there."}
+{"text": "Birch Forest is a overworld biome, it is mild there."}
+{"text": "Dark Forest is a overworld biome, it is mild there."}
+{"text": "Old Growth Birch Forest is a overworld biome, it is mild there."}
+{"text": "Old Growth Pine Taiga is a overworld biome, it is cool there."}
+{"text": "Old Growth Spruce Taiga is a overworld biome, it is cool there."}
+{"text": "Taiga is a overworld biome, it is cool there."}
+{"text": "Snowy Taiga is a overworld biome, it is freezing there."}
+{"text": "Savanna is a overworld biome, it is sweltering there, nothing grows easily."}
+{"text": "Savanna Plateau is a overworld biome, it is sweltering there, nothing grows easily."}
+{"text": "Windswept Hills is a overworld biome, it is cool there."}
+{"text": "Windswept Gravelly Hills is a overworld biome, it is cool there."}
+{"text": "Windswept Forest is a overworld biome, it is cool there."}
+{"text": "Windswept Savanna is a overworld biome, it is sweltering there, nothing grows easily."}
+{"text": "Jungle is a overworld biome, it is mild there."}
+{"text": "Sparse Jungle is a overworld biome, it is mild there."}
+{"text": "Bamboo Jungle is a overworld biome, it is mild there."}
+{"text": "Badlands is a overworld biome, it is sweltering there, nothing grows easily."}
+{"text": "Eroded Badlands is a overworld biome, it is sweltering there, nothing grows easily."}
+{"text": "Wooded Badlands is a overworld biome, it is sweltering there, nothing grows easily."}
+{"text": "Meadow is a overworld biome, it is mild there."}
+{"text": "Grove is a overworld biome, it is freezing there."}
+{"text": "Snowy Slopes is a overworld biome, it is freezing there."}
+{"text": "Frozen Peaks is a overworld biome, it is freezing there."}
+{"text": "Jagged Peaks is a overworld biome, it is freezing there."}
+{"text": "Stony Peaks is a overworld biome, it is mild there."}
+{"text": "River is a overworld biome, it is mild there."}
+{"text": "Frozen River is a overworld biome, it is freezing there."}
+{"text": "Beach is a overworld biome, it is mild there."}
+{"text": "Snowy Beach is a overworld biome, it is freezing there."}
+{"text": "Stony Shore is a overworld biome, it is cool there."}
+{"text": "Warm Ocean is a overworld biome, it is mild there."}
+{"text": "Lukewarm Ocean is a overworld biome, it is mild there."}
+{"text": "Deep Lukewarm Ocean is a overworld biome, it is mild there."}
+{"text": "Ocean is a overworld biome, it is mild there."}
+{"text": "Deep Ocean is a overworld biome, it is mild there."}
+{"text": "Cold Ocean is a overworld biome, it is mild there."}
+{"text": "Deep Cold Ocean is a overworld biome, it is mild there."}
+{"text": "Frozen Ocean is a overworld biome, it is freezing there."}
+{"text": "Deep Frozen Ocean is a overworld biome, it is mild there."}
+{"text": "Mushroom Fields is a overworld biome, it is mild there."}
+{"text": "Dripstone Caves is a overworld biome, it is mild there."}
+{"text": "Lush Caves is a overworld biome, it is mild there."}
+{"text": "Deep Dark is a overworld biome, it is mild there."}
+{"text": "Nether Wastes is a nether biome, it is sweltering there, nothing grows easily."}
+{"text": "Warped Forest is a nether biome, it is sweltering there, nothing grows easily."}
+{"text": "Crimson Forest is a nether biome, it is sweltering there, nothing grows easily."}
+{"text": "Soul Sand Valley is a nether biome, it is sweltering there, nothing grows easily."}
+{"text": "Basalt Deltas is a nether biome, it is sweltering there, nothing grows easily."}
+{"text": "The End is a end biome, it is mild there."}
+{"text": "End Highlands is a end biome, it is mild there."}
+{"text": "End Midlands is a end biome, it is mild there."}
+{"text": "Small End Islands is a end biome, it is mild there."}
+{"text": "End Barrens is a end biome, it is mild there."}

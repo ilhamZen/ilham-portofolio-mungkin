@@ -1,0 +1,1333 @@
+{"id": "air", "display": "Air", "stack_size": 64}
+{"id": "stone", "display": "Stone", "stack_size": 64}
+{"id": "granite", "display": "Granite", "stack_size": 64}
+{"id": "polished_granite", "display": "Polished Granite", "stack_size": 64}
+{"id": "diorite", "display": "Diorite", "stack_size": 64}
+{"id": "polished_diorite", "display": "Polished Diorite", "stack_size": 64}
+{"id": "andesite", "display": "Andesite", "stack_size": 64}
+{"id": "polished_andesite", "display": "Polished Andesite", "stack_size": 64}
+{"id": "deepslate", "display": "Deepslate", "stack_size": 64}
+{"id": "cobbled_deepslate", "display": "Cobbled Deepslate", "stack_size": 64}
+{"id": "polished_deepslate", "display": "Polished Deepslate", "stack_size": 64}
+{"id": "calcite", "display": "Calcite", "stack_size": 64}
+{"id": "tuff", "display": "Tuff", "stack_size": 64}
+{"id": "tuff_slab", "display": "Tuff Slab", "stack_size": 64}
+{"id": "tuff_stairs", "display": "Tuff Stairs", "stack_size": 64}
+{"id": "tuff_wall", "display": "Tuff Wall", "stack_size": 64}
+{"id": "chiseled_tuff", "display": "Chiseled Tuff", "stack_size": 64}
+{"id": "polished_tuff", "display": "Polished Tuff", "stack_size": 64}
+{"id": "polished_tuff_slab", "display": "Polished Tuff Slab", "stack_size": 64}
+{"id": "polished_tuff_stairs", "display": "Polished Tuff Stairs", "stack_size": 64}
+{"id": "polished_tuff_wall", "display": "Polished Tuff Wall", "stack_size": 64}
+{"id": "tuff_bricks", "display": "Tuff Bricks", "stack_size": 64}
+{"id": "tuff_brick_slab", "display": "Tuff Brick Slab", "stack_size": 64}
+{"id": "tuff_brick_stairs", "display": "Tuff Brick Stairs", "stack_size": 64}
+{"id": "tuff_brick_wall", "display": "Tuff Brick Wall", "stack_size": 64}
+{"id": "chiseled_tuff_bricks", "display": "Chiseled Tuff Bricks", "stack_size": 64}
+{"id": "dripstone_block", "display": "Dripstone Block", "stack_size": 64}
+{"id": "grass_block", "display": "Grass Block", "stack_size": 64}
+{"id": "dirt", "display": "Dirt", "stack_size": 64}
+{"id": "coarse_dirt", "display": "Coarse Dirt", "stack_size": 64}
+{"id": "podzol", "display": "Podzol", "stack_size": 64}
+{"id": "rooted_dirt", "display": "Rooted Dirt", "stack_size": 64}
+{"id": "mud", "display": "Mud", "stack_size": 64}
+{"id": "crimson_nylium", "display": "Crimson Nylium", "stack_size": 64}
+{"id": "warped_nylium", "display": "Warped Nylium", "stack_size": 64}
+{"id": "cobblestone", "display": "Cobblestone", "stack_size": 64}
+{"id": "oak_planks", "display": "Oak Planks", "stack_size": 64}
+{"id": "spruce_planks", "display": "Spruce Planks", "stack_size": 64}
+{"id": "birch_planks", "display": "Birch Planks", "stack_size": 64}
+{"id": "jungle_planks", "display": "Jungle Planks", "stack_size": 64}
+{"id": "acacia_planks", "display": "Acacia Planks", "stack_size": 64}
+{"id": "cherry_planks", "display": "Cherry Planks", "stack_size": 64}
+{"id": "dark_oak_planks", "display": "Dark Oak Planks", "stack_size": 64}
+{"id": "mangrove_planks", "display": "Mangrove Planks", "stack_size": 64}
+{"id": "bamboo_planks", "display": "Bamboo Planks", "stack_size": 64}
+{"id": "crimson_planks", "display": "Crimson Planks", "stack_size": 64}
+{"id": "warped_planks", "display": "Warped Planks", "stack_size": 64}
+{"id": "bamboo_mosaic", "display": "Bamboo Mosaic", "stack_size": 64}
+{"id": "oak_sapling", "display": "Oak Sapling", "stack_size": 64}
+{"id": "spruce_sapling", "display": "Spruce Sapling", "stack_size": 64}
+{"id": "birch_sapling", "display": "Birch Sapling", "stack_size": 64}
+{"id": "jungle_sapling", "display": "Jungle Sapling", "stack_size": 64}
+{"id": "acacia_sapling", "display": "Acacia Sapling", "stack_size": 64}
+{"id": "cherry_sapling", "display": "Cherry Sapling", "stack_size": 64}
+{"id": "dark_oak_sapling", "display": "Dark Oak Sapling", "stack_size": 64}
+{"id": "mangrove_propagule", "display": "Mangrove Propagule", "stack_size": 64}
+{"id": "bedrock", "display": "Bedrock", "stack_size": 64}
+{"id": "sand", "display": "Sand", "stack_size": 64}
+{"id": "suspicious_sand", "display": "Suspicious Sand", "stack_size": 64}
+{"id": "suspicious_gravel", "display": "Suspicious Gravel", "stack_size": 64}
+{"id": "red_sand", "display": "Red Sand", "stack_size": 64}
+{"id": "gravel", "display": "Gravel", "stack_size": 64}
+{"id": "coal_ore", "display": "Coal Ore", "stack_size": 64}
+{"id": "deepslate_coal_ore", "display": "Deepslate Coal Ore", "stack_size": 64}
+{"id": "iron_ore", "display": "Iron Ore", "stack_size": 64}
+{"id": "deepslate_iron_ore", "display": "Deepslate Iron Ore", "stack_size": 64}
+{"id": "copper_ore", "display": "Copper Ore", "stack_size": 64}
+{"id": "deepslate_copper_ore", "display": "Deepslate Copper Ore", "stack_size": 64}
+{"id": "gold_ore", "display": "Gold Ore", "stack_size": 64}
+{"id": "deepslate_gold_ore", "display": "Deepslate Gold Ore", "stack_size": 64}
+{"id": "redstone_ore", "display": "Redstone Ore", "stack_size": 64}
+{"id": "deepslate_redstone_ore", "display": "Deepslate Redstone Ore", "stack_size": 64}
+{"id": "emerald_ore", "display": "Emerald Ore", "stack_size": 64}
+{"id": "deepslate_emerald_ore", "display": "Deepslate Emerald Ore", "stack_size": 64}
+{"id": "lapis_ore", "display": "Lapis Lazuli Ore", "stack_size": 64}
+{"id": "deepslate_lapis_ore", "display": "Deepslate Lapis Lazuli Ore", "stack_size": 64}
+{"id": "diamond_ore", "display": "Diamond Ore", "stack_size": 64}
+{"id": "deepslate_diamond_ore", "display": "Deepslate Diamond Ore", "stack_size": 64}
+{"id": "nether_gold_ore", "display": "Nether Gold Ore", "stack_size": 64}
+{"id": "nether_quartz_ore", "display": "Nether Quartz Ore", "stack_size": 64}
+{"id": "ancient_debris", "display": "Ancient Debris", "stack_size": 64}
+{"id": "coal_block", "display": "Block of Coal", "stack_size": 64}
+{"id": "raw_iron_block", "display": "Block of Raw Iron", "stack_size": 64}
+{"id": "raw_copper_block", "display": "Block of Raw Copper", "stack_size": 64}
+{"id": "raw_gold_block", "display": "Block of Raw Gold", "stack_size": 64}
+{"id": "heavy_core", "display": "Heavy Core", "stack_size": 64}
+{"id": "amethyst_block", "display": "Block of Amethyst", "stack_size": 64}
+{"id": "budding_amethyst", "display": "Budding Amethyst", "stack_size": 64}
+{"id": "iron_block", "display": "Block of Iron", "stack_size": 64}
+{"id": "copper_block", "display": "Block of Copper", "stack_size": 64}
+{"id": "gold_block", "display": "Block of Gold", "stack_size": 64}
+{"id": "diamond_block", "display": "Block of Diamond", "stack_size": 64}
+{"id": "netherite_block", "display": "Block of Netherite", "stack_size": 64}
+{"id": "exposed_copper", "display": "Exposed Copper", "stack_size": 64}
+{"id": "weathered_copper", "display": "Weathered Copper", "stack_size": 64}
+{"id": "oxidized_copper", "display": "Oxidized Copper", "stack_size": 64}
+{"id": "chiseled_copper", "display": "Chiseled Copper", "stack_size": 64}
+{"id": "exposed_chiseled_copper", "display": "Exposed Chiseled Copper", "stack_size": 64}
+{"id": "weathered_chiseled_copper", "display": "Weathered Chiseled Copper", "stack_size": 64}
+{"id": "oxidized_chiseled_copper", "display": "Oxidized Chiseled Copper", "stack_size": 64}
+{"id": "cut_copper", "display": "Cut Copper", "stack_size": 64}
+{"id": "exposed_cut_copper", "display": "Exposed Cut Copper", "stack_size": 64}
+{"id": "weathered_cut_copper", "display": "Weathered Cut Copper", "stack_size": 64}
+{"id": "oxidized_cut_copper", "display": "Oxidized Cut Copper", "stack_size": 64}
+{"id": "cut_copper_stairs", "display": "Cut Copper Stairs", "stack_size": 64}
+{"id": "exposed_cut_copper_stairs", "display": "Exposed Cut Copper Stairs", "stack_size": 64}
+{"id": "weathered_cut_copper_stairs", "display": "Weathered Cut Copper Stairs", "stack_size": 64}
+{"id": "oxidized_cut_copper_stairs", "display": "Oxidized Cut Copper Stairs", "stack_size": 64}
+{"id": "cut_copper_slab", "display": "Cut Copper Slab", "stack_size": 64}
+{"id": "exposed_cut_copper_slab", "display": "Exposed Cut Copper Slab", "stack_size": 64}
+{"id": "weathered_cut_copper_slab", "display": "Weathered Cut Copper Slab", "stack_size": 64}
+{"id": "oxidized_cut_copper_slab", "display": "Oxidized Cut Copper Slab", "stack_size": 64}
+{"id": "waxed_copper_block", "display": "Waxed Block of Copper", "stack_size": 64}
+{"id": "waxed_exposed_copper", "display": "Waxed Exposed Copper", "stack_size": 64}
+{"id": "waxed_weathered_copper", "display": "Waxed Weathered Copper", "stack_size": 64}
+{"id": "waxed_oxidized_copper", "display": "Waxed Oxidized Copper", "stack_size": 64}
+{"id": "waxed_chiseled_copper", "display": "Waxed Chiseled Copper", "stack_size": 64}
+{"id": "waxed_exposed_chiseled_copper", "display": "Waxed Exposed Chiseled Copper", "stack_size": 64}
+{"id": "waxed_weathered_chiseled_copper", "display": "Waxed Weathered Chiseled Copper", "stack_size": 64}
+{"id": "waxed_oxidized_chiseled_copper", "display": "Waxed Oxidized Chiseled Copper", "stack_size": 64}
+{"id": "waxed_cut_copper", "display": "Waxed Cut Copper", "stack_size": 64}
+{"id": "waxed_exposed_cut_copper", "display": "Waxed Exposed Cut Copper", "stack_size": 64}
+{"id": "waxed_weathered_cut_copper", "display": "Waxed Weathered Cut Copper", "stack_size": 64}
+{"id": "waxed_oxidized_cut_copper", "display": "Waxed Oxidized Cut Copper", "stack_size": 64}
+{"id": "waxed_cut_copper_stairs", "display": "Waxed Cut Copper Stairs", "stack_size": 64}
+{"id": "waxed_exposed_cut_copper_stairs", "display": "Waxed Exposed Cut Copper Stairs", "stack_size": 64}
+{"id": "waxed_weathered_cut_copper_stairs", "display": "Waxed Weathered Cut Copper Stairs", "stack_size": 64}
+{"id": "waxed_oxidized_cut_copper_stairs", "display": "Waxed Oxidized Cut Copper Stairs", "stack_size": 64}
+{"id": "waxed_cut_copper_slab", "display": "Waxed Cut Copper Slab", "stack_size": 64}
+{"id": "waxed_exposed_cut_copper_slab", "display": "Waxed Exposed Cut Copper Slab", "stack_size": 64}
+{"id": "waxed_weathered_cut_copper_slab", "display": "Waxed Weathered Cut Copper Slab", "stack_size": 64}
+{"id": "waxed_oxidized_cut_copper_slab", "display": "Waxed Oxidized Cut Copper Slab", "stack_size": 64}
+{"id": "oak_log", "display": "Oak Log", "stack_size": 64}
+{"id": "spruce_log", "display": "Spruce Log", "stack_size": 64}
+{"id": "birch_log", "display": "Birch Log", "stack_size": 64}
+{"id": "jungle_log", "display": "Jungle Log", "stack_size": 64}
+{"id": "acacia_log", "display": "Acacia Log", "stack_size": 64}
+{"id": "cherry_log", "display": "Cherry Log", "stack_size": 64}
+{"id": "dark_oak_log", "display": "Dark Oak Log", "stack_size": 64}
+{"id": "mangrove_log", "display": "Mangrove Log", "stack_size": 64}
+{"id": "mangrove_roots", "display": "Mangrove Roots", "stack_size": 64}
+{"id": "muddy_mangrove_roots", "display": "Muddy Mangrove Roots", "stack_size": 64}
+{"id": "crimson_stem", "display": "Crimson Stem", "stack_size": 64}
+{"id": "warped_stem", "display": "Warped Stem", "stack_size": 64}
+{"id": "bamboo_block", "display": "Block of Bamboo", "stack_size": 64}
+{"id": "stripped_oak_log", "display": "Stripped Oak Log", "stack_size": 64}
+{"id": "stripped_spruce_log", "display": "Stripped Spruce Log", "stack_size": 64}
+{"id": "stripped_birch_log", "display": "Stripped Birch Log", "stack_size": 64}
+{"id": "stripped_jungle_log", "display": "Stripped Jungle Log", "stack_size": 64}
+{"id": "stripped_acacia_log", "display": "Stripped Acacia Log", "stack_size": 64}
+{"id": "stripped_cherry_log", "display": "Stripped Cherry Log", "stack_size": 64}
+{"id": "stripped_dark_oak_log", "display": "Stripped Dark Oak Log", "stack_size": 64}
+{"id": "stripped_mangrove_log", "display": "Stripped Mangrove Log", "stack_size": 64}
+{"id": "stripped_crimson_stem", "display": "Stripped Crimson Stem", "stack_size": 64}
+{"id": "stripped_warped_stem", "display": "Stripped Warped Stem", "stack_size": 64}
+{"id": "stripped_oak_wood", "display": "Stripped Oak Wood", "stack_size": 64}
+{"id": "stripped_spruce_wood", "display": "Stripped Spruce Wood", "stack_size": 64}
+{"id": "stripped_birch_wood", "display": "Stripped Birch Wood", "stack_size": 64}
+{"id": "stripped_jungle_wood", "display": "Stripped Jungle Wood", "stack_size": 64}
+{"id": "stripped_acacia_wood", "display": "Stripped Acacia Wood", "stack_size": 64}
+{"id": "stripped_cherry_wood", "display": "Stripped Cherry Wood", "stack_size": 64}
+{"id": "stripped_dark_oak_wood", "display": "Stripped Dark Oak Wood", "stack_size": 64}
+{"id": "stripped_mangrove_wood", "display": "Stripped Mangrove Wood", "stack_size": 64}
+{"id": "stripped_crimson_hyphae", "display": "Stripped Crimson Hyphae", "stack_size": 64}
+{"id": "stripped_warped_hyphae", "display": "Stripped Warped Hyphae", "stack_size": 64}
+{"id": "stripped_bamboo_block", "display": "Block of Stripped Bamboo", "stack_size": 64}
+{"id": "oak_wood", "display": "Oak Wood", "stack_size": 64}
+{"id": "spruce_wood", "display": "Spruce Wood", "stack_size": 64}
+{"id": "birch_wood", "display": "Birch Wood", "stack_size": 64}
+{"id": "jungle_wood", "display": "Jungle Wood", "stack_size": 64}
+{"id": "acacia_wood", "display": "Acacia Wood", "stack_size": 64}
+{"id": "cherry_wood", "display": "Cherry Wood", "stack_size": 64}
+{"id": "dark_oak_wood", "display": "Dark Oak Wood", "stack_size": 64}
+{"id": "mangrove_wood", "display": "Mangrove Wood", "stack_size": 64}
+{"id": "crimson_hyphae", "display": "Crimson Hyphae", "stack_size": 64}
+{"id": "warped_hyphae", "display": "Warped Hyphae", "stack_size": 64}
+{"id": "oak_leaves", "display": "Oak Leaves", "stack_size": 64}
+{"id": "spruce_leaves", "display": "Spruce Leaves", "stack_size": 64}
+{"id": "birch_leaves", "display": "Birch Leaves", "stack_size": 64}
+{"id": "jungle_leaves", "display": "Jungle Leaves", "stack_size": 64}
+{"id": "acacia_leaves", "display": "Acacia Leaves", "stack_size": 64}
+{"id": "cherry_leaves", "display": "Cherry Leaves", "stack_size": 64}
+{"id": "dark_oak_leaves", "display": "Dark Oak Leaves", "stack_size": 64}
+{"id": "mangrove_leaves", "display": "Mangrove Leaves", "stack_size": 64}
+{"id": "azalea_leaves", "display": "Azalea Leaves", "stack_size": 64}
+{"id": "flowering_azalea_leaves", "display": "Flowering Azalea Leaves", "stack_size": 64}
+{"id": "sponge", "display": "Sponge", "stack_size": 64}
+{"id": "wet_sponge", "display": "Wet Sponge", "stack_size": 64}
+{"id": "glass", "display": "Glass", "stack_size": 64}
+{"id": "tinted_glass", "display": "Tinted Glass", "stack_size": 64}
+{"id": "lapis_block", "display": "Block of Lapis Lazuli", "stack_size": 64}
+{"id": "sandstone", "display": "Sandstone", "stack_size": 64}
+{"id": "chiseled_sandstone", "display": "Chiseled Sandstone", "stack_size": 64}
+{"id": "cut_sandstone", "display": "Cut Sandstone", "stack_size": 64}
+{"id": "cobweb", "display": "Cobweb", "stack_size": 64}
+{"id": "short_grass", "display": "Short Grass", "stack_size": 64}
+{"id": "fern", "display": "Fern", "stack_size": 64}
+{"id": "azalea", "display": "Azalea", "stack_size": 64}
+{"id": "flowering_azalea", "display": "Flowering Azalea", "stack_size": 64}
+{"id": "dead_bush", "display": "Dead Bush", "stack_size": 64}
+{"id": "seagrass", "display": "Seagrass", "stack_size": 64}
+{"id": "sea_pickle", "display": "Sea Pickle", "stack_size": 64}
+{"id": "white_wool", "display": "White Wool", "stack_size": 64}
+{"id": "orange_wool", "display": "Orange Wool", "stack_size": 64}
+{"id": "magenta_wool", "display": "Magenta Wool", "stack_size": 64}
+{"id": "light_blue_wool", "display": "Light Blue Wool", "stack_size": 64}
+{"id": "yellow_wool", "display": "Yellow Wool", "stack_size": 64}
+{"id": "lime_wool", "display": "Lime Wool", "stack_size": 64}
+{"id": "pink_wool", "display": "Pink Wool", "stack_size": 64}
+{"id": "gray_wool", "display": "Gray Wool", "stack_size": 64}
+{"id": "light_gray_wool", "display": "Light Gray Wool", "stack_size": 64}
+{"id": "cyan_wool", "display": "Cyan Wool", "stack_size": 64}
+{"id": "purple_wool", "display": "Purple Wool", "stack_size": 64}
+{"id": "blue_wool", "display": "Blue Wool", "stack_size": 64}
+{"id": "brown_wool", "display": "Brown Wool", "stack_size": 64}
+{"id": "green_wool", "display": "Green Wool", "stack_size": 64}
+{"id": "red_wool", "display": "Red Wool", "stack_size": 64}
+{"id": "black_wool", "display": "Black Wool", "stack_size": 64}
+{"id": "dandelion", "display": "Dandelion", "stack_size": 64}
+{"id": "poppy", "display": "Poppy", "stack_size": 64}
+{"id": "blue_orchid", "display": "Blue Orchid", "stack_size": 64}
+{"id": "allium", "display": "Allium", "stack_size": 64}
+{"id": "azure_bluet", "display": "Azure Bluet", "stack_size": 64}
+{"id": "red_tulip", "display": "Red Tulip", "stack_size": 64}
+{"id": "orange_tulip", "display": "Orange Tulip", "stack_size": 64}
+{"id": "white_tulip", "display": "White Tulip", "stack_size": 64}
+{"id": "pink_tulip", "display": "Pink Tulip", "stack_size": 64}
+{"id": "oxeye_daisy", "display": "Oxeye Daisy", "stack_size": 64}
+{"id": "cornflower", "display": "Cornflower", "stack_size": 64}
+{"id": "lily_of_the_valley", "display": "Lily of the Valley", "stack_size": 64}
+{"id": "wither_rose", "display": "Wither Rose", "stack_size": 64}
+{"id": "torchflower", "display": "Torchflower", "stack_size": 64}
+{"id": "pitcher_plant", "display": "Pitcher Plant", "stack_size": 64}
+{"id": "spore_blossom", "display": "Spore Blossom", "stack_size": 64}
+{"id": "brown_mushroom", "display": "Brown Mushroom", "stack_size": 64}
+{"id": "red_mushroom", "display": "Red Mushroom", "stack_size": 64}
+{"id": "crimson_fungus", "display": "Crimson Fungus", "stack_size": 64}
+{"id": "warped_fungus", "display": "Warped Fungus", "stack_size": 64}
+{"id": "crimson_roots", "display": "Crimson Roots", "stack_size": 64}
+{"id": "warped_roots", "display": "Warped Roots", "stack_size": 64}
+{"id": "nether_sprouts", "display": "Nether Sprouts", "stack_size": 64}
+{"id": "weeping_vines", "display": "Weeping Vines", "stack_size": 64}
+{"id": "twisting_vines", "display": "Twisting Vines", "stack_size": 64}
+{"id": "sugar_cane", "display": "Sugar Cane", "stack_size": 64}
+{"id": "kelp", "display": "Kelp", "stack_size": 64}
+{"id": "moss_carpet", "display": "Moss Carpet", "stack_size": 64}
+{"id": "pink_petals", "display": "Pink Petals", "stack_size": 64}
+{"id": "moss_block", "display": "Moss Block", "stack_size": 64}
+{"id": "hanging_roots", "display": "Hanging Roots", "stack_size": 64}
+{"id": "big_dripleaf", "display": "Big Dripleaf", "stack_size": 64}
+{"id": "small_dripleaf", "display": "Small Dripleaf", "stack_size": 64}
+{"id": "bamboo", "display": "Bamboo", "stack_size": 64}
+{"id": "oak_slab", "display": "Oak Slab", "stack_size": 64}
+{"id": "spruce_slab", "display": "Spruce Slab", "stack_size": 64}
+{"id": "birch_slab", "display": "Birch Slab", "stack_size": 64}
+{"id": "jungle_slab", "display": "Jungle Slab", "stack_size": 64}
+{"id": "acacia_slab", "display": "Acacia Slab", "stack_size": 64}
+{"id": "cherry_slab", "display": "Cherry Slab", "stack_size": 64}
+{"id": "dark_oak_slab", "display": "Dark Oak Slab", "stack_size": 64}
+{"id": "mangrove_slab", "display": "Mangrove Slab", "stack_size": 64}
+{"id": "bamboo_slab", "display": "Bamboo Slab", "stack_size": 64}
+{"id": "bamboo_mosaic_slab", "display": "Bamboo Mosaic Slab", "stack_size": 64}
+{"id": "crimson_slab", "display": "Crimson Slab", "stack_size": 64}
+{"id": "warped_slab", "display": "Warped Slab", "stack_size": 64}
+{"id": "stone_slab", "display": "Stone Slab", "stack_size": 64}
+{"id": "smooth_stone_slab", "display": "Smooth Stone Slab", "stack_size": 64}
+{"id": "sandstone_slab", "display": "Sandstone Slab", "stack_size": 64}
+{"id": "cut_sandstone_slab", "display": "Cut Sandstone Slab", "stack_size": 64}
+{"id": "petrified_oak_slab", "display": "Petrified Oak Slab", "stack_size": 64}
+{"id": "cobblestone_slab", "display": "Cobblestone Slab", "stack_size": 64}
+{"id": "brick_slab", "display": "Brick Slab", "stack_size": 64}
+{"id": "stone_brick_slab", "display": "Stone Brick Slab", "stack_size": 64}
+{"id": "mud_brick_slab", "display": "Mud Brick Slab", "stack_size": 64}
+{"id": "nether_brick_slab", "display": "Nether Brick Slab", "stack_size": 64}
+{"id": "quartz_slab", "display": "Quartz Slab", "stack_size": 64}
+{"id": "red_sandstone_slab", "display": "Red Sandstone Slab", "stack_size": 64}
+{"id": "cut_red_sandstone_slab", "display": "Cut Red Sandstone Slab", "stack_size": 64}
+{"id": "purpur_slab", "display": "Purpur Slab", "stack_size": 64}
+{"id": "prismarine_slab", "display": "Prismarine Slab", "stack_size": 64}
+{"id": "prismarine_brick_slab", "display": "Prismarine Brick Slab", "stack_size": 64}
+{"id": "dark_prismarine_slab", "display": "Dark Prismarine Slab", "stack_size": 64}
+{"id": "smooth_quartz", "display": "Smooth Quartz Block", "stack_size": 64}
+{"id": "smooth_red_sandstone", "display": "Smooth Red Sandstone", "stack_size": 64}
+{"id": "smooth_sandstone", "display": "Smooth Sandstone", "stack_size": 64}
+{"id": "smooth_stone", "display": "Smooth Stone", "stack_size": 64}
+{"id": "bricks", "display": "Bricks", "stack_size": 64}
+{"id": "bookshelf", "display": "Bookshelf", "stack_size": 64}
+{"id": "chiseled_bookshelf", "display": "Chiseled Bookshelf", "stack_size": 64}
+{"id": "decorated_pot", "display": "Decorated Pot", "stack_size": 64}
+{"id": "mossy_cobblestone", "display": "Mossy Cobblestone", "stack_size": 64}
+{"id": "obsidian", "display": "Obsidian", "stack_size": 64}
+{"id": "torch", "display": "Torch", "stack_size": 64}
+{"id": "end_rod", "display": "End Rod", "stack_size": 64}
+{"id": "chorus_plant", "display": "Chorus Plant", "stack_size": 64}
+{"id": "chorus_flower", "display": "Chorus Flower", "stack_size": 64}
+{"id": "purpur_block", "display": "Purpur Block", "stack_size": 64}
+{"id": "purpur_pillar", "display": "Purpur Pillar", "stack_size": 64}
+{"id": "purpur_stairs", "display": "Purpur Stairs", "stack_size": 64}
+{"id": "spawner", "display": "Monster Spawner", "stack_size": 64}
+{"id": "chest", "display": "Chest", "stack_size": 64}
+{"id": "crafting_table", "display": "Crafting Table", "stack_size": 64}
+{"id": "farmland", "display": "Farmland", "stack_size": 64}
+{"id": "furnace", "display": "Furnace", "stack_size": 64}
+{"id": "ladder", "display": "Ladder", "stack_size": 64}
+{"id": "cobblestone_stairs", "display": "Cobblestone Stairs", "stack_size": 64}
+{"id": "snow", "display": "Snow", "stack_size": 64}
+{"id": "ice", "display": "Ice", "stack_size": 64}
+{"id": "snow_block", "display": "Snow Block", "stack_size": 64}
+{"id": "cactus", "display": "Cactus", "stack_size": 64}
+{"id": "clay", "display": "Clay", "stack_size": 64}
+{"id": "jukebox", "display": "Jukebox", "stack_size": 64}
+{"id": "oak_fence", "display": "Oak Fence", "stack_size": 64}
+{"id": "spruce_fence", "display": "Spruce Fence", "stack_size": 64}
+{"id": "birch_fence", "display": "Birch Fence", "stack_size": 64}
+{"id": "jungle_fence", "display": "Jungle Fence", "stack_size": 64}
+{"id": "acacia_fence", "display": "Acacia Fence", "stack_size": 64}
+{"id": "cherry_fence", "display": "Cherry Fence", "stack_size": 64}
+{"id": "dark_oak_fence", "display": "Dark Oak Fence", "stack_size": 64}
+{"id": "mangrove_fence", "display": "Mangrove Fence", "stack_size": 64}
+{"id": "bamboo_fence", "display": "Bamboo Fence", "stack_size": 64}
+{"id": "crimson_fence", "display": "Crimson Fence", "stack_size": 64}
+{"id": "warped_fence", "display": "Warped Fence", "stack_size": 64}
+{"id": "pumpkin", "display": "Pumpkin", "stack_size": 64}
+{"id": "carved_pumpkin", "display": "Carved Pumpkin", "stack_size": 64}
+{"id": "jack_o_lantern", "display": "Jack o'Lantern", "stack_size": 64}
+{"id": "netherrack", "display": "Netherrack", "stack_size": 64}
+{"id": "soul_sand", "display": "Soul Sand", "stack_size": 64}
+{"id": "soul_soil", "display": "Soul Soil", "stack_size": 64}
+{"id": "basalt", "display": "Basalt", "stack_size": 64}
+{"id": "polished_basalt", "display": "Polished Basalt", "stack_size": 64}
+{"id": "smooth_basalt", "display": "Smooth Basalt", "stack_size": 64}
+{"id": "soul_torch", "display": "Soul Torch", "stack_size": 64}
+{"id": "glowstone", "display": "Glowstone", "stack_size": 64}
+{"id": "infested_stone", "display": "Infested Stone", "stack_size": 64}
+{"id": "infested_cobblestone", "display": "Infested Cobblestone", "stack_size": 64}
+{"id": "infested_stone_bricks", "display": "Infested Stone Bricks", "stack_size": 64}
+{"id": "infested_mossy_stone_bricks", "display": "Infested Mossy Stone Bricks", "stack_size": 64}
+{"id": "infested_cracked_stone_bricks", "display": "Infested Cracked Stone Bricks", "stack_size": 64}
+{"id": "infested_chiseled_stone_bricks", "display": "Infested Chiseled Stone Bricks", "stack_size": 64}
+{"id": "infested_deepslate", "display": "Infested Deepslate", "stack_size": 64}
+{"id": "stone_bricks", "display": "Stone Bricks", "stack_size": 64}
+{"id": "mossy_stone_bricks", "display": "Mossy Stone Bricks", "stack_size": 64}
+{"id": "cracked_stone_bricks", "display": "Cracked Stone Bricks", "stack_size": 64}
+{"id": "chiseled_stone_bricks", "display": "Chiseled Stone Bricks", "stack_size": 64}
+{"id": "packed_mud", "display": "Packed Mud", "stack_size": 64}
+{"id": "mud_bricks", "display": "Mud Bricks", "stack_size": 64}
+{"id": "deepslate_bricks", "display": "Deepslate Bricks", "stack_size": 64}
+{"id": "cracked_deepslate_bricks", "display": "Cracked Deepslate Bricks", "stack_size": 64}
+{"id": "deepslate_tiles", "display": "Deepslate Tiles", "stack_size": 64}
+{"id": "cracked_deepslate_tiles", "display": "Cracked Deepslate Tiles", "stack_size": 64}
+{"id": "chiseled_deepslate", "display": "Chiseled Deepslate", "stack_size": 64}
+{"id": "reinforced_deepslate", "display": "Reinforced Deepslate", "stack_size": 64}
+{"id": "brown_mushroom_block", "display": "Brown Mushroom Block", "stack_size": 64}
+{"id": "red_mushroom_block", "display": "Red Mushroom Block", "stack_size": 64}
+{"id": "mushroom_stem", "display": "Mushroom Stem", "stack_size": 64}
+{"id": "iron_bars", "display": "Iron Bars", "stack_size": 64}
+{"id": "chain", "display": "Chain", "stack_size": 64}
+{"id": "glass_pane", "display": "Glass Pane", "stack_size": 64}
+{"id": "melon", "display": "Melon", "stack_size": 64}
+{"id": "vine", "display": "Vines", "stack_size": 64}
+{"id": "glow_lichen", "display": "Glow Lichen", "stack_size": 64}
+{"id": "brick_stairs", "display": "Brick Stairs", "stack_size": 64}
+{"id": "stone_brick_stairs", "display": "Stone Brick Stairs", "stack_size": 64}
+{"id": "mud_brick_stairs", "display": "Mud Brick Stairs", "stack_size": 64}
+{"id": "mycelium", "display": "Mycelium", "stack_size": 64}
+{"id": "lily_pad", "display": "Lily Pad", "stack_size": 64}
+{"id": "nether_bricks", "display": "Nether Bricks", "stack_size": 64}
+{"id": "cracked_nether_bricks", "display": "Cracked Nether Bricks", "stack_size": 64}
+{"id": "chiseled_nether_bricks", "display": "Chiseled Nether Bricks", "stack_size": 64}
+{"id": "nether_brick_fence", "display": "Nether Brick Fence", "stack_size": 64}
+{"id": "nether_brick_stairs", "display": "Nether Brick Stairs", "stack_size": 64}
+{"id": "sculk", "display": "Sculk", "stack_size": 64}
+{"id": "sculk_vein", "display": "Sculk Vein", "stack_size": 64}
+{"id": "sculk_catalyst", "display": "Sculk Catalyst", "stack_size": 64}
+{"id": "sculk_shrieker", "display": "Sculk Shrieker", "stack_size": 64}
+{"id": "enchanting_table", "display": "Enchanting Table", "stack_size": 64}
+{"id": "end_portal_frame", "display": "End Portal Frame", "stack_size": 64}
+{"id": "end_stone", "display": "End Stone", "stack_size": 64}
+{"id": "end_stone_bricks", "display": "End Stone Bricks", "stack_size": 64}
+{"id": "dragon_egg", "display": "Dragon Egg", "stack_size": 64}
+{"id": "sandstone_stairs", "display": "Sandstone Stairs", "stack_size": 64}
+{"id": "ender_chest", "display": "Ender Chest", "stack_size": 64}
+{"id": "emerald_block", "display": "Block of Emerald", "stack_size": 64}
+{"id": "oak_stairs", "display": "Oak Stairs", "stack_size": 64}
+{"id": "spruce_stairs", "display": "Spruce Stairs", "stack_size": 64}
+{"id": "birch_stairs", "display": "Birch Stairs", "stack_size": 64}
+{"id": "jungle_stairs", "display": "Jungle Stairs", "stack_size": 64}
+{"id": "acacia_stairs", "display": "Acacia Stairs", "stack_size": 64}
+{"id": "cherry_stairs", "display": "Cherry Stairs", "stack_size": 64}
+{"id": "dark_oak_stairs", "display": "Dark Oak Stairs", "stack_size": 64}
+{"id": "mangrove_stairs", "display": "Mangrove Stairs", "stack_size": 64}
+{"id": "bamboo_stairs", "display": "Bamboo Stairs", "stack_size": 64}
+{"id": "bamboo_mosaic_stairs", "display": "Bamboo Mosaic Stairs", "stack_size": 64}
+{"id": "crimson_stairs", "display": "Crimson Stairs", "stack_size": 64}
+{"id": "warped_stairs", "display": "Warped Stairs", "stack_size": 64}
+{"id": "command_block", "display": "Command Block", "stack_size": 64}
+{"id": "beacon", "display": "Beacon", "stack_size": 64}
+{"id": "cobblestone_wall", "display": "Cobblestone Wall", "stack_size": 64}
+{"id": "mossy_cobblestone_wall", "display": "Mossy Cobblestone Wall", "stack_size": 64}
+{"id": "brick_wall", "display": "Brick Wall", "stack_size": 64}
+{"id": "prismarine_wall", "display": "Prismarine Wall", "stack_size": 64}
+{"id": "red_sandstone_wall", "display": "Red Sandstone Wall", "stack_size": 64}
+{"id": "mossy_stone_brick_wall", "display": "Mossy Stone Brick Wall", "stack_size": 64}
+{"id": "granite_wall", "display": "Granite Wall", "stack_size": 64}
+{"id": "stone_brick_wall", "display": "Stone Brick Wall", "stack_size": 64}
+{"id": "mud_brick_wall", "display": "Mud Brick Wall", "stack_size": 64}
+{"id": "nether_brick_wall", "display": "Nether Brick Wall", "stack_size": 64}
+{"id": "andesite_wall", "display": "Andesite Wall", "stack_size": 64}
+{"id": "red_nether_brick_wall", "display": "Red Nether Brick Wall", "stack_size": 64}
+{"id": "sandstone_wall", "display": "Sandstone Wall", "stack_size": 64}
+{"id": "end_stone_brick_wall", "display": "End Stone Brick Wall", "stack_size": 64}
+{"id": "diorite_wall", "display": "Diorite Wall", "stack_size": 64}
+{"id": "blackstone_wall", "display": "Blackstone Wall", "stack_size": 64}
+{"id": "polished_blackstone_wall", "display": "Polished Blackstone Wall", "stack_size": 64}
+{"id": "polished_blackstone_brick_wall", "display": "Polished Blackstone Brick Wall", "stack_size": 64}
+{"id": "cobbled_deepslate_wall", "display": "Cobbled Deepslate Wall", "stack_size": 64}
+{"id": "polished_deepslate_wall", "display": "Polished Deepslate Wall", "stack_size": 64}
+{"id": "deepslate_brick_wall", "display": "Deepslate Brick Wall", "stack_size": 64}
+{"id": "deepslate_tile_wall", "display": "Deepslate Tile Wall", "stack_size": 64}
+{"id": "anvil", "display": "Anvil", "stack_size": 64}
+{"id": "chipped_anvil", "display": "Chipped Anvil", "stack_size": 64}
+{"id": "damaged_anvil", "display": "Damaged Anvil", "stack_size": 64}
+{"id": "chiseled_quartz_block", "display": "Chiseled Quartz Block", "stack_size": 64}
+{"id": "quartz_block", "display": "Block of Quartz", "stack_size": 64}
+{"id": "quartz_bricks", "display": "Quartz Bricks", "stack_size": 64}
+{"id": "quartz_pillar", "display": "Quartz Pillar", "stack_size": 64}
+{"id": "quartz_stairs", "display": "Quartz Stairs", "stack_size": 64}
+{"id": "white_terracotta", "display": "White Terracotta", "stack_size": 64}
+{"id": "orange_terracotta", "display": "Orange Terracotta", "stack_size": 64}
+{"id": "magenta_terracotta", "display": "Magenta Terracotta", "stack_size": 64}
+{"id": "light_blue_terracotta", "display": "Light Blue Terracotta", "stack_size": 64}
+{"id": "yellow_terracotta", "display": "Yellow Terracotta", "stack_size": 64}
+{"id": "lime_terracotta", "display": "Lime Terracotta", "stack_size": 64}
+{"id": "pink_terracotta", "display": "Pink Terracotta", "stack_size": 64}
+{"id": "gray_terracotta", "display": "Gray Terracotta", "stack_size": 64}
+{"id": "light_gray_terracotta", "display": "Light Gray Terracotta", "stack_size": 64}
+{"id": "cyan_terracotta", "display": "Cyan Terracotta", "stack_size": 64}
+{"id": "purple_terracotta", "display": "Purple Terracotta", "stack_size": 64}
+{"id": "blue_terracotta", "display": "Blue Terracotta", "stack_size": 64}
+{"id": "brown_terracotta", "display": "Brown Terracotta", "stack_size": 64}
+{"id": "green_terracotta", "display": "Green Terracotta", "stack_size": 64}
+{"id": "red_terracotta", "display": "Red Terracotta", "stack_size": 64}
+{"id": "black_terracotta", "display": "Black Terracotta", "stack_size": 64}
+{"id": "barrier", "display": "Barrier", "stack_size": 64}
+{"id": "light", "display": "Light", "stack_size": 64}
+{"id": "hay_block", "display": "Hay Bale", "stack_size": 64}
+{"id": "white_carpet", "display": "White Carpet", "stack_size": 64}
+{"id": "orange_carpet", "display": "Orange Carpet", "stack_size": 64}
+{"id": "magenta_carpet", "display": "Magenta Carpet", "stack_size": 64}
+{"id": "light_blue_carpet", "display": "Light Blue Carpet", "stack_size": 64}
+{"id": "yellow_carpet", "display": "Yellow Carpet", "stack_size": 64}
+{"id": "lime_carpet", "display": "Lime Carpet", "stack_size": 64}
+{"id": "pink_carpet", "display": "Pink Carpet", "stack_size": 64}
+{"id": "gray_carpet", "display": "Gray Carpet", "stack_size": 64}
+{"id": "light_gray_carpet", "display": "Light Gray Carpet", "stack_size": 64}
+{"id": "cyan_carpet", "display": "Cyan Carpet", "stack_size": 64}
+{"id": "purple_carpet", "display": "Purple Carpet", "stack_size": 64}
+{"id": "blue_carpet", "display": "Blue Carpet", "stack_size": 64}
+{"id": "brown_carpet", "display": "Brown Carpet", "stack_size": 64}
+{"id": "green_carpet", "display": "Green Carpet", "stack_size": 64}
+{"id": "red_carpet", "display": "Red Carpet", "stack_size": 64}
+{"id": "black_carpet", "display": "Black Carpet", "stack_size": 64}
+{"id": "terracotta", "display": "Terracotta", "stack_size": 64}
+{"id": "packed_ice", "display": "Packed Ice", "stack_size": 64}
+{"id": "dirt_path", "display": "Dirt Path", "stack_size": 64}
+{"id": "sunflower", "display": "Sunflower", "stack_size": 64}
+{"id": "lilac", "display": "Lilac", "stack_size": 64}
+{"id": "rose_bush", "display": "Rose Bush", "stack_size": 64}
+{"id": "peony", "display": "Peony", "stack_size": 64}
+{"id": "tall_grass", "display": "Tall Grass", "stack_size": 64}
+{"id": "large_fern", "display": "Large Fern", "stack_size": 64}
+{"id": "white_stained_glass", "display": "White Stained Glass", "stack_size": 64}
+{"id": "orange_stained_glass", "display": "Orange Stained Glass", "stack_size": 64}
+{"id": "magenta_stained_glass", "display": "Magenta Stained Glass", "stack_size": 64}
+{"id": "light_blue_stained_glass", "display": "Light Blue Stained Glass", "stack_size": 64}
+{"id": "yellow_stained_glass", "display": "Yellow Stained Glass", "stack_size": 64}
+{"id": "lime_stained_glass", "display": "Lime Stained Glass", "stack_size": 64}
+{"id": "pink_stained_glass", "display": "Pink Stained Glass", "stack_size": 64}
+{"id": "gray_stained_glass", "display": "Gray Stained Glass", "stack_size": 64}
+{"id": "light_gray_stained_glass", "display": "Light Gray Stained Glass", "stack_size": 64}
+{"id": "cyan_stained_glass", "display": "Cyan Stained Glass", "stack_size": 64}
+{"id": "purple_stained_glass", "display": "Purple Stained Glass", "stack_size": 64}
+{"id": "blue_stained_glass", "display": "Blue Stained Glass", "stack_size": 64}
+{"id": "brown_stained_glass", "display": "Brown Stained Glass", "stack_size": 64}
+{"id": "green_stained_glass", "display": "Green Stained Glass", "stack_size": 64}
+{"id": "red_stained_glass", "display": "Red Stained Glass", "stack_size": 64}
+{"id": "black_stained_glass", "display": "Black Stained Glass", "stack_size": 64}
+{"id": "white_stained_glass_pane", "display": "White Stained Glass Pane", "stack_size": 64}
+{"id": "orange_stained_glass_pane", "display": "Orange Stained Glass Pane", "stack_size": 64}
+{"id": "magenta_stained_glass_pane", "display": "Magenta Stained Glass Pane", "stack_size": 64}
+{"id": "light_blue_stained_glass_pane", "display": "Light Blue Stained Glass Pane", "stack_size": 64}
+{"id": "yellow_stained_glass_pane", "display": "Yellow Stained Glass Pane", "stack_size": 64}
+{"id": "lime_stained_glass_pane", "display": "Lime Stained Glass Pane", "stack_size": 64}
+{"id": "pink_stained_glass_pane", "display": "Pink Stained Glass Pane", "stack_size": 64}
+{"id": "gray_stained_glass_pane", "display": "Gray Stained Glass Pane", "stack_size": 64}
+{"id": "light_gray_stained_glass_pane", "display": "Light Gray Stained Glass Pane", "stack_size": 64}
+{"id": "cyan_stained_glass_pane", "display": "Cyan Stained Glass Pane", "stack_size": 64}
+{"id": "purple_stained_glass_pane", "display": "Purple Stained Glass Pane", "stack_size": 64}
+{"id": "blue_stained_glass_pane", "display": "Blue Stained Glass Pane", "stack_size": 64}
+{"id": "brown_stained_glass_pane", "display": "Brown Stained Glass Pane", "stack_size": 64}
+{"id": "green_stained_glass_pane", "display": "Green Stained Glass Pane", "stack_size": 64}
+{"id": "red_stained_glass_pane", "display": "Red Stained Glass Pane", "stack_size": 64}
+{"id": "black_stained_glass_pane", "display": "Black Stained Glass Pane", "stack_size": 64}
+{"id": "prismarine", "display": "Prismarine", "stack_size": 64}
+{"id": "prismarine_bricks", "display": "Prismarine Bricks", "stack_size": 64}
+{"id": "dark_prismarine", "display": "Dark Prismarine", "stack_size": 64}
+{"id": "prismarine_stairs", "display": "Prismarine Stairs", "stack_size": 64}
+{"id": "prismarine_brick_stairs", "display": "Prismarine Brick Stairs", "stack_size": 64}
+{"id": "dark_prismarine_stairs", "display": "Dark Prismarine Stairs", "stack_size": 64}
+{"id": "sea_lantern", "display": "Sea Lantern", "stack_size": 64}
+{"id": "red_sandstone", "display": "Red Sandstone", "stack_size": 64}
+{"id": "chiseled_red_sandstone", "display": "Chiseled Red Sandstone", "stack_size": 64}
+{"id": "cut_red_sandstone", "display": "Cut Red Sandstone", "stack_size": 64}
+{"id": "red_sandstone_stairs", "display": "Red Sandstone Stairs", "stack_size": 64}
+{"id": "repeating_command_block", "display": "Repeating Command Block", "stack_size": 64}
+{"id": "chain_command_block", "display": "Chain Command Block", "stack_size": 64}
+{"id": "magma_block", "display": "Magma Block", "stack_size": 64}
+{"id": "nether_wart_block", "display": "Nether Wart Block", "stack_size": 64}
+{"id": "warped_wart_block", "display": "Warped Wart Block", "stack_size": 64}
+{"id": "red_nether_bricks", "display": "Red Nether Bricks", "stack_size": 64}
+{"id": "bone_block", "display": "Bone Block", "stack_size": 64}
+{"id": "structure_void", "display": "Structure Void", "stack_size": 64}
+{"id": "shulker_box", "display": "Shulker Box", "stack_size": 1}
+{"id": "white_shulker_box", "display": "White Shulker Box", "stack_size": 1}
+{"id": "orange_shulker_box", "display": "Orange Shulker Box", "stack_size": 1}
+{"id": "magenta_shulker_box", "display": "Magenta Shulker Box", "stack_size": 1}
+{"id": "light_blue_shulker_box", "display": "Light Blue Shulker Box", "stack_size": 1}
+{"id": "yellow_shulker_box", "display": "Yellow Shulker Box", "stack_size": 1}
+{"id": "lime_shulker_box", "display": "Lime Shulker Box", "stack_size": 1}
+{"id": "pink_shulker_box", "display": "Pink Shulker Box", "stack_size": 1}
+{"id": "gray_shulker_box", "display": "Gray Shulker Box", "stack_size": 1}
+{"id": "light_gray_shulker_box", "display": "Light Gray Shulker Box", "stack_size": 1}
+{"id": "cyan_shulker_box", "display": "Cyan Shulker Box", "stack_size": 1}
+{"id": "purple_shulker_box", "display": "Purple Shulker Box", "stack_size": 1}
+{"id": "blue_shulker_box", "display": "Blue Shulker Box", "stack_size": 1}
+{"id": "brown_shulker_box", "display": "Brown Shulker Box", "stack_size": 1}
+{"id": "green_shulker_box", "display": "Green Shulker Box", "stack_size": 1}
+{"id": "red_shulker_box", "display": "Red Shulker Box", "stack_size": 1}
+{"id": "black_shulker_box", "display": "Black Shulker Box", "stack_size": 1}
+{"id": "white_glazed_terracotta", "display": "White Glazed Terracotta", "stack_size": 64}
+{"id": "orange_glazed_terracotta", "display": "Orange Glazed Terracotta", "stack_size": 64}
+{"id": "magenta_glazed_terracotta", "display": "Magenta Glazed Terracotta", "stack_size": 64}
+{"id": "light_blue_glazed_terracotta", "display": "Light Blue Glazed Terracotta", "stack_size": 64}
+{"id": "yellow_glazed_terracotta", "display": "Yellow Glazed Terracotta", "stack_size": 64}
+{"id": "lime_glazed_terracotta", "display": "Lime Glazed Terracotta", "stack_size": 64}
+{"id": "pink_glazed_terracotta", "display": "Pink Glazed Terracotta", "stack_size": 64}
+{"id": "gray_glazed_terracotta", "display": "Gray Glazed Terracotta", "stack_size": 64}
+{"id": "light_gray_glazed_terracotta", "display": "Light Gray Glazed Terracotta", "stack_size": 64}
+{"id": "cyan_glazed_terracotta", "display": "Cyan Glazed Terracotta", "stack_size": 64}
+{"id": "purple_glazed_terracotta", "display": "Purple Glazed Terracotta", "stack_size": 64}
+{"id": "blue_glazed_terracotta", "display": "Blue Glazed Terracotta", "stack_size": 64}
+{"id": "brown_glazed_terracotta", "display": "Brown Glazed Terracotta", "stack_size": 64}
+{"id": "green_glazed_terracotta", "display": "Green Glazed Terracotta", "stack_size": 64}
+{"id": "red_glazed_terracotta", "display": "Red Glazed Terracotta", "stack_size": 64}
+{"id": "black_glazed_terracotta", "display": "Black Glazed Terracotta", "stack_size": 64}
+{"id": "white_concrete", "display": "White Concrete", "stack_size": 64}
+{"id": "orange_concrete", "display": "Orange Concrete", "stack_size": 64}
+{"id": "magenta_concrete", "display": "Magenta Concrete", "stack_size": 64}
+{"id": "light_blue_concrete", "display": "Light Blue Concrete", "stack_size": 64}
+{"id": "yellow_concrete", "display": "Yellow Concrete", "stack_size": 64}
+{"id": "lime_concrete", "display": "Lime Concrete", "stack_size": 64}
+{"id": "pink_concrete", "display": "Pink Concrete", "stack_size": 64}
+{"id": "gray_concrete", "display": "Gray Concrete", "stack_size": 64}
+{"id": "light_gray_concrete", "display": "Light Gray Concrete", "stack_size": 64}
+{"id": "cyan_concrete", "display": "Cyan Concrete", "stack_size": 64}
+{"id": "purple_concrete", "display": "Purple Concrete", "stack_size": 64}
+{"id": "blue_concrete", "display": "Blue Concrete", "stack_size": 64}
+{"id": "brown_concrete", "display": "Brown Concrete", "stack_size": 64}
+{"id": "green_concrete", "display": "Green Concrete", "stack_size": 64}
+{"id": "red_concrete", "display": "Red Concrete", "stack_size": 64}
+{"id": "black_concrete", "display": "Black Concrete", "stack_size": 64}
+{"id": "white_concrete_powder", "display": "White Concrete Powder", "stack_size": 64}
+{"id": "orange_concrete_powder", "display": "Orange Concrete Powder", "stack_size": 64}
+{"id": "magenta_concrete_powder", "display": "Magenta Concrete Powder", "stack_size": 64}
+{"id": "light_blue_concrete_powder", "display": "Light Blue Concrete Powder", "stack_size": 64}
+{"id": "yellow_concrete_powder", "display": "Yellow Concrete Powder", "stack_size": 64}
+{"id": "lime_concrete_powder", "display": "Lime Concrete Powder", "stack_size": 64}
+{"id": "pink_concrete_powder", "display": "Pink Concrete Powder", "stack_size": 64}
+{"id": "gray_concrete_powder", "display": "Gray Concrete Powder", "stack_size": 64}
+{"id": "light_gray_concrete_powder", "display": "Light Gray Concrete Powder", "stack_size": 64}
+{"id": "cyan_concrete_powder", "display": "Cyan Concrete Powder", "stack_size": 64}
+{"id": "purple_concrete_powder", "display": "Purple Concrete Powder", "stack_size": 64}
+{"id": "blue_concrete_powder", "display": "Blue Concrete Powder", "stack_size": 64}
+{"id": "brown_concrete_powder", "display": "Brown Concrete Powder", "stack_size": 64}
+{"id": "green_concrete_powder", "display": "Green Concrete Powder", "stack_size": 64}
+{"id": "red_concrete_powder", "display": "Red Concrete Powder", "stack_size": 64}
+{"id": "black_concrete_powder", "display": "Black Concrete Powder", "stack_size": 64}
+{"id": "turtle_egg", "display": "Turtle Egg", "stack_size": 64}
+{"id": "sniffer_egg", "display": "Sniffer Egg", "stack_size": 64}
+{"id": "dead_tube_coral_block", "display": "Dead Tube Coral Block", "stack_size": 64}
+{"id": "dead_brain_coral_block", "display": "Dead Brain Coral Block", "stack_size": 64}
+{"id": "dead_bubble_coral_block", "display": "Dead Bubble Coral Block", "stack_size": 64}
+{"id": "dead_fire_coral_block", "display": "Dead Fire Coral Block", "stack_size": 64}
+{"id": "dead_horn_coral_block", "display": "Dead Horn Coral Block", "stack_size": 64}
+{"id": "tube_coral_block", "display": "Tube Coral Block", "stack_size": 64}
+{"id": "brain_coral_block", "display": "Brain Coral Block", "stack_size": 64}
+{"id": "bubble_coral_block", "display": "Bubble Coral Block", "stack_size": 64}
+{"id": "fire_coral_block", "display": "Fire Coral Block", "stack_size": 64}
+{"id": "horn_coral_block", "display": "Horn Coral Block", "stack_size": 64}
+{"id": "tube_coral", "display": "Tube Coral", "stack_size": 64}
+{"id": "brain_coral", "display": "Brain Coral", "stack_size": 64}
+{"id": "bubble_coral", "display": "Bubble Coral", "stack_size": 64}
+{"id": "fire_coral", "display": "Fire Coral", "stack_size": 64}
+{"id": "horn_coral", "display": "Horn Coral", "stack_size": 64}
+{"id": "dead_brain_coral", "display": "Dead Brain Coral", "stack_size": 64}
+{"id": "dead_bubble_coral", "display": "Dead Bubble Coral", "stack_size": 64}
+{"id": "dead_fire_coral", "display": "Dead Fire Coral", "stack_size": 64}
+{"id": "dead_horn_coral", "display": "Dead Horn Coral", "stack_size": 64}
+{"id": "dead_tube_coral", "display": "Dead Tube Coral", "stack_size": 64}
+{"id": "tube_coral_fan", "display": "Tube Coral Fan", "stack_size": 64}
+{"id": "brain_coral_fan", "display": "Brain Coral Fan", "stack_size": 64}
+{"id": "bubble_coral_fan", "display": "Bubble Coral Fan", "stack_size": 64}
+{"id": "fire_coral_fan", "display": "Fire Coral Fan", "stack_size": 64}
+{"id": "horn_coral_fan", "display": "Horn Coral Fan", "stack_size": 64}
+{"id": "dead_tube_coral_fan", "display": "Dead Tube Coral Fan", "stack_size": 64}
+{"id": "dead_brain_coral_fan", "display": "Dead Brain Coral Fan", "stack_size": 64}
+{"id": "dead_bubble_coral_fan", "display": "Dead Bubble Coral Fan", "stack_size": 64}
+{"id": "dead_fire_coral_fan", "display": "Dead Fire Coral Fan", "stack_size": 64}
+{"id": "dead_horn_coral_fan", "display": "Dead Horn Coral Fan", "stack_size": 64}
+{"id": "blue_ice", "display": "Blue Ice", "stack_size": 64}
+{"id": "conduit", "display": "Conduit", "stack_size": 64}
+{"id": "polished_granite_stairs", "display": "Polished Granite Stairs", "stack_size": 64}
+{"id": "smooth_red_sandstone_stairs", "display": "Smooth Red Sandstone Stairs", "stack_size": 64}
+{"id": "mossy_stone_brick_stairs", "display": "Mossy Stone Brick Stairs", "stack_size": 64}
+{"id": "polished_diorite_stairs", "display": "Polished Diorite Stairs", "stack_size": 64}
+{"id": "mossy_cobblestone_stairs", "display": "Mossy Cobblestone Stairs", "stack_size": 64}
+{"id": "end_stone_brick_stairs", "display": "End Stone Brick Stairs", "stack_size": 64}
+{"id": "stone_stairs", "display": "Stone Stairs", "stack_size": 64}
+{"id": "smooth_sandstone_stairs", "display": "Smooth Sandstone Stairs", "stack_size": 64}
+{"id": "smooth_quartz_stairs", "display": "Smooth Quartz Stairs", "stack_size": 64}
+{"id": "granite_stairs", "display": "Granite Stairs", "stack_size": 64}
+{"id": "andesite_stairs", "display": "Andesite Stairs", "stack_size": 64}
+{"id": "red_nether_brick_stairs", "display": "Red Nether Brick Stairs", "stack_size": 64}
+{"id": "polished_andesite_stairs", "display": "Polished Andesite Stairs", "stack_size": 64}
+{"id": "diorite_stairs", "display": "Diorite Stairs", "stack_size": 64}
+{"id": "cobbled_deepslate_stairs", "display": "Cobbled Deepslate Stairs", "stack_size": 64}
+{"id": "polished_deepslate_stairs", "display": "Polished Deepslate Stairs", "stack_size": 64}
+{"id": "deepslate_brick_stairs", "display": "Deepslate Brick Stairs", "stack_size": 64}
+{"id": "deepslate_tile_stairs", "display": "Deepslate Tile Stairs", "stack_size": 64}
+{"id": "polished_granite_slab", "display": "Polished Granite Slab", "stack_size": 64}
+{"id": "smooth_red_sandstone_slab", "display": "Smooth Red Sandstone Slab", "stack_size": 64}
+{"id": "mossy_stone_brick_slab", "display": "Mossy Stone Brick Slab", "stack_size": 64}
+{"id": "polished_diorite_slab", "display": "Polished Diorite Slab", "stack_size": 64}
+{"id": "mossy_cobblestone_slab", "display": "Mossy Cobblestone Slab", "stack_size": 64}
+{"id": "end_stone_brick_slab", "display": "End Stone Brick Slab", "stack_size": 64}
+{"id": "smooth_sandstone_slab", "display": "Smooth Sandstone Slab", "stack_size": 64}
+{"id": "smooth_quartz_slab", "display": "Smooth Quartz Slab", "stack_size": 64}
+{"id": "granite_slab", "display": "Granite Slab", "stack_size": 64}
+{"id": "andesite_slab", "display": "Andesite Slab", "stack_size": 64}
+{"id": "red_nether_brick_slab", "display": "Red Nether Brick Slab", "stack_size": 64}
+{"id": "polished_andesite_slab", "display": "Polished Andesite Slab", "stack_size": 64}
+{"id": "diorite_slab", "display": "Diorite Slab", "stack_size": 64}
+{"id": "cobbled_deepslate_slab", "display": "Cobbled Deepslate Slab", "stack_size": 64}
+{"id": "polished_deepslate_slab", "display": "Polished Deepslate Slab", "stack_size": 64}
+{"id": "deepslate_brick_slab", "display": "Deepslate Brick Slab", "stack_size": 64}
+{"id": "deepslate_tile_slab", "display": "Deepslate Tile Slab", "stack_size": 64}
+{"id": "scaffolding", "display": "Scaffolding", "stack_size": 64}
+{"id": "redstone", "display": "Redstone Dust", "stack_size": 64}
+{"id": "redstone_torch", "display": "Redstone Torch", "stack_size": 64}
+{"id": "redstone_block", "display": "Block of Redstone", "stack_size": 64}
+{"id": "repeater", "display": "Redstone Repeater", "stack_size": 64}
+{"id": "comparator", "display": "Redstone Comparator", "stack_size": 64}
+{"id": "piston", "display": "Piston", "stack_size": 64}
+{"id": "sticky_piston", "display": "Sticky Piston", "stack_size": 64}
+{"id": "slime_block", "display": "Slime Block", "stack_size": 64}
+{"id": "honey_block", "display": "Honey Block", "stack_size": 64}
+{"id": "observer", "display": "Observer", "stack_size": 64}
+{"id": "hopper", "display": "Hopper", "stack_size": 64}
+{"id": "dispenser", "display": "Dispenser", "stack_size": 64}
+{"id": "dropper", "display": "Dropper", "stack_size": 64}
+{"id": "lectern", "display": "Lectern", "stack_size": 64}
+{"id": "target", "display": "Target", "stack_size": 64}
+{"id": "lever", "display": "Lever", "stack_size": 64}
+{"id": "lightning_rod", "display": "Lightning Rod", "stack_size": 64}
+{"id": "daylight_detector", "display": "Daylight Detector", "stack_size": 64}
+{"id": "sculk_sensor", "display": "Sculk Sensor", "stack_size": 64}
+{"id": "calibrated_sculk_sensor", "display": "Calibrated Sculk Sensor", "stack_size": 64}
+{"id": "tripwire_hook", "display": "Tripwire Hook", "stack_size": 64}
+{"id": "trapped_chest", "display": "Trapped Chest", "stack_size": 64}
+{"id": "tnt", "display": "TNT", "stack_size": 64}
+{"id": "redstone_lamp", "display": "Redstone Lamp", "stack_size": 64}
+{"id": "note_block", "display": "Note Block", "stack_size": 64}
+{"id": "stone_button", "display": "Stone Button", "stack_size": 64}
+{"id": "polished_blackstone_button", "display": "Polished Blackstone Button", "stack_size": 64}
+{"id": "oak_button", "display": "Oak Button", "stack_size": 64}
+{"id": "spruce_button", "display": "Spruce Button", "stack_size": 64}
+{"id": "birch_button", "display": "Birch Button", "stack_size": 64}
+{"id": "jungle_button", "display": "Jungle Button", "stack_size": 64}
+{"id": "acacia_button", "display": "Acacia Button", "stack_size": 64}
+{"id": "cherry_button", "display": "Cherry Button", "stack_size": 64}
+{"id": "dark_oak_button", "display": "Dark Oak Button", "stack_size": 64}
+{"id": "mangrove_button", "display": "Mangrove Button", "stack_size": 64}
+{"id": "bamboo_button", "display": "Bamboo Button", "stack_size": 64}
+{"id": "crimson_button", "display": "Crimson Button", "stack_size": 64}
+{"id": "warped_button", "display": "Warped Button", "stack_size": 64}
+{"id": "stone_pressure_plate", "display": "Stone Pressure Plate", "stack_size": 64}
+{"id": "polished_blackstone_pressure_plate", "display": "Polished Blackstone Pressure Plate", "stack_size": 64}
+{"id": "light_weighted_pressure_plate", "display": "Light Weighted Pressure Plate", "stack_size": 64}
+{"id": "heavy_weighted_pressure_plate", "display": "Heavy Weighted Pressure Plate", "stack_size": 64}
+{"id": "oak_pressure_plate", "display": "Oak Pressure Plate", "stack_size": 64}
+{"id": "spruce_pressure_plate", "display": "Spruce Pressure Plate", "stack_size": 64}
+{"id": "birch_pressure_plate", "display": "Birch Pressure Plate", "stack_size": 64}
+{"id": "jungle_pressure_plate", "display": "Jungle Pressure Plate", "stack_size": 64}
+{"id": "acacia_pressure_plate", "display": "Acacia Pressure Plate", "stack_size": 64}
+{"id": "cherry_pressure_plate", "display": "Cherry Pressure Plate", "stack_size": 64}
+{"id": "dark_oak_pressure_plate", "display": "Dark Oak Pressure Plate", "stack_size": 64}
+{"id": "mangrove_pressure_plate", "display": "Mangrove Pressure Plate", "stack_size": 64}
+{"id": "bamboo_pressure_plate", "display": "Bamboo Pressure Plate", "stack_size": 64}
+{"id": "crimson_pressure_plate", "display": "Crimson Pressure Plate", "stack_size": 64}
+{"id": "warped_pressure_plate", "display": "Warped Pressure Plate", "stack_size": 64}
+{"id": "iron_door", "display": "Iron Door", "stack_size": 64}
+{"id": "oak_door", "display": "Oak Door", "stack_size": 64}
+{"id": "spruce_door", "display": "Spruce Door", "stack_size": 64}
+{"id": "birch_door", "display": "Birch Door", "stack_size": 64}
+{"id": "jungle_door", "display": "Jungle Door", "stack_size": 64}
+{"id": "acacia_door", "display": "Acacia Door", "stack_size": 64}
+{"id": "cherry_door", "display": "Cherry Door", "stack_size": 64}
+{"id": "dark_oak_door", "display": "Dark Oak Door", "stack_size": 64}
+{"id": "mangrove_door", "display": "Mangrove Door", "stack_size": 64}
+{"id": "bamboo_door", "display": "Bamboo Door", "stack_size": 64}
+{"id": "crimson_door", "display": "Crimson Door", "stack_size": 64}
+{"id": "warped_door", "display": "Warped Door", "stack_size": 64}
+{"id": "copper_door", "display": "Copper Door", "stack_size": 64}
+{"id": "exposed_copper_door", "display": "Exposed Copper Door", "stack_size": 64}
+{"id": "weathered_copper_door", "display": "Weathered Copper Door", "stack_size": 64}
+{"id": "oxidized_copper_door", "display": "Oxidized Copper Door", "stack_size": 64}
+{"id": "waxed_copper_door", "display": "Waxed Copper Door", "stack_size": 64}
+{"id": "waxed_exposed_copper_door", "display": "Waxed Exposed Copper Door", "stack_size": 64}
+{"id": "waxed_weathered_copper_door", "display": "Waxed Weathered Copper Door", "stack_size": 64}
+{"id": "waxed_oxidized_copper_door", "display": "Waxed Oxidized Copper Door", "stack_size": 64}
+{"id": "iron_trapdoor", "display": "Iron Trapdoor", "stack_size": 64}
+{"id": "oak_trapdoor", "display": "Oak Trapdoor", "stack_size": 64}
+{"id": "spruce_trapdoor", "display": "Spruce Trapdoor", "stack_size": 64}
+{"id": "birch_trapdoor", "display": "Birch Trapdoor", "stack_size": 64}
+{"id": "jungle_trapdoor", "display": "Jungle Trapdoor", "stack_size": 64}
+{"id": "acacia_trapdoor", "display": "Acacia Trapdoor", "stack_size": 64}
+{"id": "cherry_trapdoor", "display": "Cherry Trapdoor", "stack_size": 64}
+{"id": "dark_oak_trapdoor", "display": "Dark Oak Trapdoor", "stack_size": 64}
+{"id": "mangrove_trapdoor", "display": "Mangrove Trapdoor", "stack_size": 64}
+{"id": "bamboo_trapdoor", "display": "Bamboo Trapdoor", "stack_size": 64}
+{"id": "crimson_trapdoor", "display": "Crimson Trapdoor", "stack_size": 64}
+{"id": "warped_trapdoor", "display": "Warped Trapdoor", "stack_size": 64}
+{"id": "copper_trapdoor", "display": "Copper Trapdoor", "stack_size": 64}
+{"id": "exposed_copper_trapdoor", "display": "Exposed Copper Trapdoor", "stack_size": 64}
+{"id": "weathered_copper_trapdoor", "display": "Weathered Copper Trapdoor", "stack_size": 64}
+{"id": "oxidized_copper_trapdoor", "display": "Oxidized Copper Trapdoor", "stack_size": 64}
+{"id": "waxed_copper_trapdoor", "display": "Waxed Copper Trapdoor", "stack_size": 64}
+{"id": "waxed_exposed_copper_trapdoor", "display": "Waxed Exposed Copper Trapdoor", "stack_size": 64}
+{"id": "waxed_weathered_copper_trapdoor", "display": "Waxed Weathered Copper Trapdoor", "stack_size": 64}
+{"id": "waxed_oxidized_copper_trapdoor", "display": "Waxed Oxidized Copper Trapdoor", "stack_size": 64}
+{"id": "oak_fence_gate", "display": "Oak Fence Gate", "stack_size": 64}
+{"id": "spruce_fence_gate", "display": "Spruce Fence Gate", "stack_size": 64}
+{"id": "birch_fence_gate", "display": "Birch Fence Gate", "stack_size": 64}
+{"id": "jungle_fence_gate", "display": "Jungle Fence Gate", "stack_size": 64}
+{"id": "acacia_fence_gate", "display": "Acacia Fence Gate", "stack_size": 64}
+{"id": "cherry_fence_gate", "display": "Cherry Fence Gate", "stack_size": 64}
+{"id": "dark_oak_fence_gate", "display": "Dark Oak Fence Gate", "stack_size": 64}
+{"id": "mangrove_fence_gate", "display": "Mangrove Fence Gate", "stack_size": 64}
+{"id": "bamboo_fence_gate", "display": "Bamboo Fence Gate", "stack_size": 64}
+{"id": "crimson_fence_gate", "display": "Crimson Fence Gate", "stack_size": 64}
+{"id": "warped_fence_gate", "display": "Warped Fence Gate", "stack_size": 64}
+{"id": "powered_rail", "display": "Powered Rail", "stack_size": 64}
+{"id": "detector_rail", "display": "Detector Rail", "stack_size": 64}
+{"id": "rail", "display": "Rail", "stack_size": 64}
+{"id": "activator_rail", "display": "Activator Rail", "stack_size": 64}
+{"id": "saddle", "display": "Saddle", "stack_size": 1}
+{"id": "minecart", "display": "Minecart", "stack_size": 1}
+{"id": "chest_minecart", "display": "Minecart with Chest", "stack_size": 1}
+{"id": "furnace_minecart", "display": "Minecart with Furnace", "stack_size": 1}
+{"id": "tnt_minecart", "display": "Minecart with TNT", "stack_size": 1}
+{"id": "hopper_minecart", "display": "Minecart with Hopper", "stack_size": 1}
+{"id": "carrot_on_a_stick", "display": "Carrot on a Stick", "stack_size": 1}
+{"id": "warped_fungus_on_a_stick", "display": "Warped Fungus on a Stick", "stack_size": 1}
+{"id": "elytra", "display": "Elytra", "stack_size": 1}
+{"id": "oak_boat", "display": "Oak Boat", "stack_size": 1}
+{"id": "oak_chest_boat", "display": "Oak Boat with Chest", "stack_size": 1}
+{"id": "spruce_boat", "display": "Spruce Boat", "stack_size": 1}
+{"id": "spruce_chest_boat", "display": "Spruce Boat with Chest", "stack_size": 1}
+{"id": "birch_boat", "display": "Birch Boat", "stack_size": 1}
+{"id": "birch_chest_boat", "display": "Birch Boat with Chest", "stack_size": 1}
+{"id": "jungle_boat", "display": "Jungle Boat", "stack_size": 1}
+{"id": "jungle_chest_boat", "display": "Jungle Boat with Chest", "stack_size": 1}
+{"id": "acacia_boat", "display": "Acacia Boat", "stack_size": 1}
+{"id": "acacia_chest_boat", "display": "Acacia Boat with Chest", "stack_size": 1}
+{"id": "cherry_boat", "display": "Cherry Boat", "stack_size": 1}
+{"id": "cherry_chest_boat", "display": "Cherry Boat with Chest", "stack_size": 1}
+{"id": "dark_oak_boat", "display": "Dark Oak Boat", "stack_size": 1}
+{"id": "dark_oak_chest_boat", "display": "Dark Oak Boat with Chest", "stack_size": 1}
+{"id": "mangrove_boat", "display": "Mangrove Boat", "stack_size": 1}
+{"id": "mangrove_chest_boat", "display": "Mangrove Boat with Chest", "stack_size": 1}
+{"id": "bamboo_raft", "display": "Bamboo Raft", "stack_size": 1}
+{"id": "bamboo_chest_raft", "display": "Bamboo Raft with Chest", "stack_size": 1}
+{"id": "structure_block", "display": "Structure Block", "stack_size": 64}
+{"id": "jigsaw", "display": "Jigsaw Block", "stack_size": 64}
+{"id": "turtle_helmet", "display": "Turtle Shell", "stack_size": 1}
+{"id": "turtle_scute", "display": "Turtle Scute", "stack_size": 64}
+{"id": "armadillo_scute", "display": "Armadillo Scute", "stack_size": 64}
+{"id": "wolf_armor", "display": "Wolf Armor", "stack_size": 1}
+{"id": "flint_and_steel", "display": "Flint and Steel", "stack_size": 1}
+{"id": "bowl", "display": "Bowl", "stack_size": 64}
+{"id": "apple", "display": "Apple", "stack_size": 64}
+{"id": "bow", "display": "Bow", "stack_size": 1}
+{"id": "arrow", "display": "Arrow", "stack_size": 64}
+{"id": "coal", "display": "Coal", "stack_size": 64}
+{"id": "charcoal", "display": "Charcoal", "stack_size": 64}
+{"id": "diamond", "display": "Diamond", "stack_size": 64}
+{"id": "emerald", "display": "Emerald", "stack_size": 64}
+{"id": "lapis_lazuli", "display": "Lapis Lazuli", "stack_size": 64}
+{"id": "quartz", "display": "Nether Quartz", "stack_size": 64}
+{"id": "amethyst_shard", "display": "Amethyst Shard", "stack_size": 64}
+{"id": "raw_iron", "display": "Raw Iron", "stack_size": 64}
+{"id": "iron_ingot", "display": "Iron Ingot", "stack_size": 64}
+{"id": "raw_copper", "display": "Raw Copper", "stack_size": 64}
+{"id": "copper_ingot", "display": "Copper Ingot", "stack_size": 64}
+{"id": "raw_gold", "display": "Raw Gold", "stack_size": 64}
+{"id": "gold_ingot", "display": "Gold Ingot", "stack_size": 64}
+{"id": "netherite_ingot", "display": "Netherite Ingot", "stack_size": 64}
+{"id": "netherite_scrap", "display": "Netherite Scrap", "stack_size": 64}
+{"id": "wooden_sword", "display": "Wooden Sword", "stack_size": 1}
+{"id": "wooden_shovel", "display": "Wooden Shovel", "stack_size": 1}
+{"id": "wooden_pickaxe", "display": "Wooden Pickaxe", "stack_size": 1}
+{"id": "wooden_axe", "display": "Wooden Axe", "stack_size": 1}
+{"id": "wooden_hoe", "display": "Wooden Hoe", "stack_size": 1}
+{"id": "stone_sword", "display": "Stone Sword", "stack_size": 1}
+{"id": "stone_shovel", "display": "Stone Shovel", "stack_size": 1}
+{"id": "stone_pickaxe", "display": "Stone Pickaxe", "stack_size": 1}
+{"id": "stone_axe", "display": "Stone Axe", "stack_size": 1}
+{"id": "stone_hoe", "display": "Stone Hoe", "stack_size": 1}
+{"id": "golden_sword", "display": "Golden Sword", "stack_size": 1}
+{"id": "golden_shovel", "display": "Golden Shovel", "stack_size": 1}
+{"id": "golden_pickaxe", "display": "Golden Pickaxe", "stack_size": 1}
+{"id": "golden_axe", "display": "Golden Axe", "stack_size": 1}
+{"id": "golden_hoe", "display": "Golden Hoe", "stack_size": 1}
+{"id": "iron_sword", "display": "Iron Sword", "stack_size": 1}
+{"id": "iron_shovel", "display": "Iron Shovel", "stack_size": 1}
+{"id": "iron_pickaxe", "display": "Iron Pickaxe", "stack_size": 1}
+{"id": "iron_axe", "display": "Iron Axe", "stack_size": 1}
+{"id": "iron_hoe", "display": "Iron Hoe", "stack_size": 1}
+{"id": "diamond_sword", "display": "Diamond Sword", "stack_size": 1}
+{"id": "diamond_shovel", "display": "Diamond Shovel", "stack_size": 1}
+{"id": "diamond_pickaxe", "display": "Diamond Pickaxe", "stack_size": 1}
+{"id": "diamond_axe", "display": "Diamond Axe", "stack_size": 1}
+{"id": "diamond_hoe", "display": "Diamond Hoe", "stack_size": 1}
+{"id": "netherite_sword", "display": "Netherite Sword", "stack_size": 1}
+{"id": "netherite_shovel", "display": "Netherite Shovel", "stack_size": 1}
+{"id": "netherite_pickaxe", "display": "Netherite Pickaxe", "stack_size": 1}
+{"id": "netherite_axe", "display": "Netherite Axe", "stack_size": 1}
+{"id": "netherite_hoe", "display": "Netherite Hoe", "stack_size": 1}
+{"id": "stick", "display": "Stick", "stack_size": 64}
+{"id": "mushroom_stew", "display": "Mushroom Stew", "stack_size": 1}
+{"id": "string", "display": "String", "stack_size": 64}
+{"id": "feather", "display": "Feather", "stack_size": 64}
+{"id": "gunpowder", "display": "Gunpowder", "stack_size": 64}
+{"id": "wheat_seeds", "display": "Wheat Seeds", "stack_size": 64}
+{"id": "wheat", "display": "Wheat", "stack_size": 64}
+{"id": "bread", "display": "Bread", "stack_size": 64}
+{"id": "leather_helmet", "display": "Leather Cap", "stack_size": 1}
+{"id": "leather_chestplate", "display": "Leather Tunic", "stack_size": 1}
+{"id": "leather_leggings", "display": "Leather Pants", "stack_size": 1}
+{"id": "leather_boots", "display": "Leather Boots", "stack_size": 1}
+{"id": "chainmail_helmet", "display": "Chainmail Helmet", "stack_size": 1}
+{"id": "chainmail_chestplate", "display": "Chainmail Chestplate", "stack_size": 1}
+{"id": "chainmail_leggings", "display": "Chainmail Leggings", "stack_size": 1}
+{"id": "chainmail_boots", "display": "Chainmail Boots", "stack_size": 1}
+{"id": "iron_helmet", "display": "Iron Helmet", "stack_size": 1}
+{"id": "iron_chestplate", "display": "Iron Chestplate", "stack_size": 1}
+{"id": "iron_leggings", "display": "Iron Leggings", "stack_size": 1}
+{"id": "iron_boots", "display": "Iron Boots", "stack_size": 1}
+{"id": "diamond_helmet", "display": "Diamond Helmet", "stack_size": 1}
+{"id": "diamond_chestplate", "display": "Diamond Chestplate", "stack_size": 1}
+{"id": "diamond_leggings", "display": "Diamond Leggings", "stack_size": 1}
+{"id": "diamond_boots", "display": "Diamond Boots", "stack_size": 1}
+{"id": "golden_helmet", "display": "Golden Helmet", "stack_size": 1}
+{"id": "golden_chestplate", "display": "Golden Chestplate", "stack_size": 1}
+{"id": "golden_leggings", "display": "Golden Leggings", "stack_size": 1}
+{"id": "golden_boots", "display": "Golden Boots", "stack_size": 1}
+{"id": "netherite_helmet", "display": "Netherite Helmet", "stack_size": 1}
+{"id": "netherite_chestplate", "display": "Netherite Chestplate", "stack_size": 1}
+{"id": "netherite_leggings", "display": "Netherite Leggings", "stack_size": 1}
+{"id": "netherite_boots", "display": "Netherite Boots", "stack_size": 1}
+{"id": "flint", "display": "Flint", "stack_size": 64}
+{"id": "porkchop", "display": "Raw Porkchop", "stack_size": 64}
+{"id": "cooked_porkchop", "display": "Cooked Porkchop", "stack_size": 64}
+{"id": "painting", "display": "Painting", "stack_size": 64}
+{"id": "golden_apple", "display": "Golden Apple", "stack_size": 64}
+{"id": "enchanted_golden_apple", "display": "Enchanted Golden Apple", "stack_size": 64}
+{"id": "oak_sign", "display": "Oak Sign", "stack_size": 16}
+{"id": "spruce_sign", "display": "Spruce Sign", "stack_size": 16}
+{"id": "birch_sign", "display": "Birch Sign", "stack_size": 16}
+{"id": "jungle_sign", "display": "Jungle Sign", "stack_size": 16}
+{"id": "acacia_sign", "display": "Acacia Sign", "stack_size": 16}
+{"id": "cherry_sign", "display": "Cherry Sign", "stack_size": 16}
+{"id": "dark_oak_sign", "display": "Dark Oak Sign", "stack_size": 16}
+{"id": "mangrove_sign", "display": "Mangrove Sign", "stack_size": 16}
+{"id": "bamboo_sign", "display": "Bamboo Sign", "stack_size": 16}
+{"id": "crimson_sign", "display": "Crimson Sign", "stack_size": 16}
+{"id": "warped_sign", "display": "Warped Sign", "stack_size": 16}
+{"id": "oak_hanging_sign", "display": "Oak Hanging Sign", "stack_size": 16}
+{"id": "spruce_hanging_sign", "display": "Spruce Hanging Sign", "stack_size": 16}
+{"id": "birch_hanging_sign", "display": "Birch Hanging Sign", "stack_size": 16}
+{"id": "jungle_hanging_sign", "display": "Jungle Hanging Sign", "stack_size": 16}
+{"id": "acacia_hanging_sign", "display": "Acacia Hanging Sign", "stack_size": 16}
+{"id": "cherry_hanging_sign", "display": "Cherry Hanging Sign", "stack_size": 16}
+{"id": "dark_oak_hanging_sign", "display": "Dark Oak Hanging Sign", "stack_size": 16}
+{"id": "mangrove_hanging_sign", "display": "Mangrove Hanging Sign", "stack_size": 16}
+{"id": "bamboo_hanging_sign", "display": "Bamboo Hanging Sign", "stack_size": 16}
+{"id": "crimson_hanging_sign", "display": "Crimson Hanging Sign", "stack_size": 16}
+{"id": "warped_hanging_sign", "display": "Warped Hanging Sign", "stack_size": 16}
+{"id": "bucket", "display": "Bucket", "stack_size": 16}
+{"id": "water_bucket", "display": "Water Bucket", "stack_size": 1}
+{"id": "lava_bucket", "display": "Lava Bucket", "stack_size": 1}
+{"id": "powder_snow_bucket", "display": "Powder Snow Bucket", "stack_size": 1}
+{"id": "snowball", "display": "Snowball", "stack_size": 16}
+{"id": "leather", "display": "Leather", "stack_size": 64}
+{"id": "milk_bucket", "display": "Milk Bucket", "stack_size": 1}
+{"id": "pufferfish_bucket", "display": "Bucket of Pufferfish", "stack_size": 1}
+{"id": "salmon_bucket", "display": "Bucket of Salmon", "stack_size": 1}
+{"id": "cod_bucket", "display": "Bucket of Cod", "stack_size": 1}
+{"id": "tropical_fish_bucket", "display": "Bucket of Tropical Fish", "stack_size": 1}
+{"id": "axolotl_bucket", "display": "Bucket of Axolotl", "stack_size": 1}
+{"id": "tadpole_bucket", "display": "Bucket of Tadpole", "stack_size": 1}
+{"id": "brick", "display": "Brick", "stack_size": 64}
+{"id": "clay_ball", "display": "Clay Ball", "stack_size": 64}
+{"id": "dried_kelp_block", "display": "Dried Kelp Block", "stack_size": 64}
+{"id": "paper", "display": "Paper", "stack_size": 64}
+{"id": "book", "display": "Book", "stack_size": 64}
+{"id": "slime_ball", "display": "Slimeball", "stack_size": 64}
+{"id": "egg", "display": "Egg", "stack_size": 16}
+{"id": "compass", "display": "Compass", "stack_size": 64}
+{"id": "recovery_compass", "display": "Recovery Compass", "stack_size": 64}
+{"id": "bundle", "display": "Bundle", "stack_size": 1}
+{"id": "fishing_rod", "display": "Fishing Rod", "stack_size": 1}
+{"id": "clock", "display": "Clock", "stack_size": 64}
+{"id": "spyglass", "display": "Spyglass", "stack_size": 1}
+{"id": "glowstone_dust", "display": "Glowstone Dust", "stack_size": 64}
+{"id": "cod", "display": "Raw Cod", "stack_size": 64}
+{"id": "salmon", "display": "Raw Salmon", "stack_size": 64}
+{"id": "tropical_fish", "display": "Tropical Fish", "stack_size": 64}
+{"id": "pufferfish", "display": "Pufferfish", "stack_size": 64}
+{"id": "cooked_cod", "display": "Cooked Cod", "stack_size": 64}
+{"id": "cooked_salmon", "display": "Cooked Salmon", "stack_size": 64}
+{"id": "ink_sac", "display": "Ink Sac", "stack_size": 64}
+{"id": "glow_ink_sac", "display": "Glow Ink Sac", "stack_size": 64}
+{"id": "cocoa_beans", "display": "Cocoa Beans", "stack_size": 64}
+{"id": "white_dye", "display": "White Dye", "stack_size": 64}
+{"id": "orange_dye", "display": "Orange Dye", "stack_size": 64}
+{"id": "magenta_dye", "display": "Magenta Dye", "stack_size": 64}
+{"id": "light_blue_dye", "display": "Light Blue Dye", "stack_size": 64}
+{"id": "yellow_dye", "display": "Yellow Dye", "stack_size": 64}
+{"id": "lime_dye", "display": "Lime Dye", "stack_size": 64}
+{"id": "pink_dye", "display": "Pink Dye", "stack_size": 64}
+{"id": "gray_dye", "display": "Gray Dye", "stack_size": 64}
+{"id": "light_gray_dye", "display": "Light Gray Dye", "stack_size": 64}
+{"id": "cyan_dye", "display": "Cyan Dye", "stack_size": 64}
+{"id": "purple_dye", "display": "Purple Dye", "stack_size": 64}
+{"id": "blue_dye", "display": "Blue Dye", "stack_size": 64}
+{"id": "brown_dye", "display": "Brown Dye", "stack_size": 64}
+{"id": "green_dye", "display": "Green Dye", "stack_size": 64}
+{"id": "red_dye", "display": "Red Dye", "stack_size": 64}
+{"id": "black_dye", "display": "Black Dye", "stack_size": 64}
+{"id": "bone_meal", "display": "Bone Meal", "stack_size": 64}
+{"id": "bone", "display": "Bone", "stack_size": 64}
+{"id": "sugar", "display": "Sugar", "stack_size": 64}
+{"id": "cake", "display": "Cake", "stack_size": 1}
+{"id": "white_bed", "display": "White Bed", "stack_size": 1}
+{"id": "orange_bed", "display": "Orange Bed", "stack_size": 1}
+{"id": "magenta_bed", "display": "Magenta Bed", "stack_size": 1}
+{"id": "light_blue_bed", "display": "Light Blue Bed", "stack_size": 1}
+{"id": "yellow_bed", "display": "Yellow Bed", "stack_size": 1}
+{"id": "lime_bed", "display": "Lime Bed", "stack_size": 1}
+{"id": "pink_bed", "display": "Pink Bed", "stack_size": 1}
+{"id": "gray_bed", "display": "Gray Bed", "stack_size": 1}
+{"id": "light_gray_bed", "display": "Light Gray Bed", "stack_size": 1}
+{"id": "cyan_bed", "display": "Cyan Bed", "stack_size": 1}
+{"id": "purple_bed", "display": "Purple Bed", "stack_size": 1}
+{"id": "blue_bed", "display": "Blue Bed", "stack_size": 1}
+{"id": "brown_bed", "display": "Brown Bed", "stack_size": 1}
+{"id": "green_bed", "display": "Green Bed", "stack_size": 1}
+{"id": "red_bed", "display": "Red Bed", "stack_size": 1}
+{"id": "black_bed", "display": "Black Bed", "stack_size": 1}
+{"id": "cookie", "display": "Cookie", "stack_size": 64}
+{"id": "crafter", "display": "Crafter", "stack_size": 64}
+{"id": "filled_map", "display": "Map", "stack_size": 64}
+{"id": "shears", "display": "Shears", "stack_size": 1}
+{"id": "melon_slice", "display": "Melon Slice", "stack_size": 64}
+{"id": "dried_kelp", "display": "Dried Kelp", "stack_size": 64}
+{"id": "pumpkin_seeds", "display": "Pumpkin Seeds", "stack_size": 64}
+{"id": "melon_seeds", "display": "Melon Seeds", "stack_size": 64}
+{"id": "beef", "display": "Raw Beef", "stack_size": 64}
+{"id": "cooked_beef", "display": "Steak", "stack_size": 64}
+{"id": "chicken", "display": "Raw Chicken", "stack_size": 64}
+{"id": "cooked_chicken", "display": "Cooked Chicken", "stack_size": 64}
+{"id": "rotten_flesh", "display": "Rotten Flesh", "stack_size": 64}
+{"id": "ender_pearl", "display": "Ender Pearl", "stack_size": 16}
+{"id": "blaze_rod", "display": "Blaze Rod", "stack_size": 64}
+{"id": "ghast_tear", "display": "Ghast Tear", "stack_size": 64}
+{"id": "gold_nugget", "display": "Gold Nugget", "stack_size": 64}
+{"id": "nether_wart", "display": "Nether Wart", "stack_size": 64}
+{"id": "potion", "display": "Potion", "stack_size": 1}
+{"id": "glass_bottle", "display": "Glass Bottle", "stack_size": 64}
+{"id": "spider_eye", "display": "Spider Eye", "stack_size": 64}
+{"id": "fermented_spider_eye", "display": "Fermented Spider Eye", "stack_size": 64}
+{"id": "blaze_powder", "display": "Blaze Powder", "stack_size": 64}
+{"id": "magma_cream", "display": "Magma Cream", "stack_size": 64}
+{"id": "brewing_stand", "display": "Brewing Stand", "stack_size": 64}
+{"id": "cauldron", "display": "Cauldron", "stack_size": 64}
+{"id": "ender_eye", "display": "Eye of Ender", "stack_size": 64}
+{"id": "glistering_melon_slice", "display": "Glistering Melon Slice", "stack_size": 64}
+{"id": "armadillo_spawn_egg", "display": "Armadillo Spawn Egg", "stack_size": 64}
+{"id": "allay_spawn_egg", "display": "Allay Spawn Egg", "stack_size": 64}
+{"id": "axolotl_spawn_egg", "display": "Axolotl Spawn Egg", "stack_size": 64}
+{"id": "bat_spawn_egg", "display": "Bat Spawn Egg", "stack_size": 64}
+{"id": "bee_spawn_egg", "display": "Bee Spawn Egg", "stack_size": 64}
+{"id": "blaze_spawn_egg", "display": "Blaze Spawn Egg", "stack_size": 64}
+{"id": "bogged_spawn_egg", "display": "Bogged Spawn Egg", "stack_size": 64}
+{"id": "breeze_spawn_egg", "display": "Breeze Spawn Egg", "stack_size": 64}
+{"id": "cat_spawn_egg", "display": "Cat Spawn Egg", "stack_size": 64}
+{"id": "camel_spawn_egg", "display": "Camel Spawn Egg", "stack_size": 64}
+{"id": "cave_spider_spawn_egg", "display": "Cave Spider Spawn Egg", "stack_size": 64}
+{"id": "chicken_spawn_egg", "display": "Chicken Spawn Egg", "stack_size": 64}
+{"id": "cod_spawn_egg", "display": "Cod Spawn Egg", "stack_size": 64}
+{"id": "cow_spawn_egg", "display": "Cow Spawn Egg", "stack_size": 64}
+{"id": "creeper_spawn_egg", "display": "Creeper Spawn Egg", "stack_size": 64}
+{"id": "dolphin_spawn_egg", "display": "Dolphin Spawn Egg", "stack_size": 64}
+{"id": "donkey_spawn_egg", "display": "Donkey Spawn Egg", "stack_size": 64}
+{"id": "drowned_spawn_egg", "display": "Drowned Spawn Egg", "stack_size": 64}
+{"id": "elder_guardian_spawn_egg", "display": "Elder Guardian Spawn Egg", "stack_size": 64}
+{"id": "ender_dragon_spawn_egg", "display": "Ender Dragon Spawn Egg", "stack_size": 64}
+{"id": "enderman_spawn_egg", "display": "Enderman Spawn Egg", "stack_size": 64}
+{"id": "endermite_spawn_egg", "display": "Endermite Spawn Egg", "stack_size": 64}
+{"id": "evoker_spawn_egg", "display": "Evoker Spawn Egg", "stack_size": 64}
+{"id": "fox_spawn_egg", "display": "Fox Spawn Egg", "stack_size": 64}
+{"id": "frog_spawn_egg", "display": "Frog Spawn Egg", "stack_size": 64}
+{"id": "ghast_spawn_egg", "display": "Ghast Spawn Egg", "stack_size": 64}
+{"id": "glow_squid_spawn_egg", "display": "Glow Squid Spawn Egg", "stack_size": 64}
+{"id": "goat_spawn_egg", "display": "Goat Spawn Egg", "stack_size": 64}
+{"id": "guardian_spawn_egg", "display": "Guardian Spawn Egg", "stack_size": 64}
+{"id": "hoglin_spawn_egg", "display": "Hoglin Spawn Egg", "stack_size": 64}
+{"id": "horse_spawn_egg", "display": "Horse Spawn Egg", "stack_size": 64}
+{"id": "husk_spawn_egg", "display": "Husk Spawn Egg", "stack_size": 64}
+{"id": "iron_golem_spawn_egg", "display": "Iron Golem Spawn Egg", "stack_size": 64}
+{"id": "llama_spawn_egg", "display": "Llama Spawn Egg", "stack_size": 64}
+{"id": "magma_cube_spawn_egg", "display": "Magma Cube Spawn Egg", "stack_size": 64}
+{"id": "mooshroom_spawn_egg", "display": "Mooshroom Spawn Egg", "stack_size": 64}
+{"id": "mule_spawn_egg", "display": "Mule Spawn Egg", "stack_size": 64}
+{"id": "ocelot_spawn_egg", "display": "Ocelot Spawn Egg", "stack_size": 64}
+{"id": "panda_spawn_egg", "display": "Panda Spawn Egg", "stack_size": 64}
+{"id": "parrot_spawn_egg", "display": "Parrot Spawn Egg", "stack_size": 64}
+{"id": "phantom_spawn_egg", "display": "Phantom Spawn Egg", "stack_size": 64}
+{"id": "pig_spawn_egg", "display": "Pig Spawn Egg", "stack_size": 64}
+{"id": "piglin_spawn_egg", "display": "Piglin Spawn Egg", "stack_size": 64}
+{"id": "piglin_brute_spawn_egg", "display": "Piglin Brute Spawn Egg", "stack_size": 64}
+{"id": "pillager_spawn_egg", "display": "Pillager Spawn Egg", "stack_size": 64}
+{"id": "polar_bear_spawn_egg", "display": "Polar Bear Spawn Egg", "stack_size": 64}
+{"id": "pufferfish_spawn_egg", "display": "Pufferfish Spawn Egg", "stack_size": 64}
+{"id": "rabbit_spawn_egg", "display": "Rabbit Spawn Egg", "stack_size": 64}
+{"id": "ravager_spawn_egg", "display": "Ravager Spawn Egg", "stack_size": 64}
+{"id": "salmon_spawn_egg", "display": "Salmon Spawn Egg", "stack_size": 64}
+{"id": "sheep_spawn_egg", "display": "Sheep Spawn Egg", "stack_size": 64}
+{"id": "shulker_spawn_egg", "display": "Shulker Spawn Egg", "stack_size": 64}
+{"id": "silverfish_spawn_egg", "display": "Silverfish Spawn Egg", "stack_size": 64}
+{"id": "skeleton_spawn_egg", "display": "Skeleton Spawn Egg", "stack_size": 64}
+{"id": "skeleton_horse_spawn_egg", "display": "Skeleton Horse Spawn Egg", "stack_size": 64}
+{"id": "slime_spawn_egg", "display": "Slime Spawn Egg", "stack_size": 64}
+{"id": "sniffer_spawn_egg", "display": "Sniffer Spawn Egg", "stack_size": 64}
+{"id": "snow_golem_spawn_egg", "display": "Snow Golem Spawn Egg", "stack_size": 64}
+{"id": "spider_spawn_egg", "display": "Spider Spawn Egg", "stack_size": 64}
+{"id": "squid_spawn_egg", "display": "Squid Spawn Egg", "stack_size": 64}
+{"id": "stray_spawn_egg", "display": "Stray Spawn Egg", "stack_size": 64}
+{"id": "strider_spawn_egg", "display": "Strider Spawn Egg", "stack_size": 64}
+{"id": "tadpole_spawn_egg", "display": "Tadpole Spawn Egg", "stack_size": 64}
+{"id": "trader_llama_spawn_egg", "display": "Trader Llama Spawn Egg", "stack_size": 64}
+{"id": "tropical_fish_spawn_egg", "display": "Tropical Fish Spawn Egg", "stack_size": 64}
+{"id": "turtle_spawn_egg", "display": "Turtle Spawn Egg", "stack_size": 64}
+{"id": "vex_spawn_egg", "display": "Vex Spawn Egg", "stack_size": 64}
+{"id": "villager_spawn_egg", "display": "Villager Spawn Egg", "stack_size": 64}
+{"id": "vindicator_spawn_egg", "display": "Vindicator Spawn Egg", "stack_size": 64}
+{"id": "wandering_trader_spawn_egg", "display": "Wandering Trader Spawn Egg", "stack_size": 64}
+{"id": "warden_spawn_egg", "display": "Warden Spawn Egg", "stack_size": 64}
+{"id": "witch_spawn_egg", "display": "Witch Spawn Egg", "stack_size": 64}
+{"id": "wither_spawn_egg", "display": "Wither Spawn Egg", "stack_size": 64}
+{"id": "wither_skeleton_spawn_egg", "display": "Wither Skeleton Spawn Egg", "stack_size": 64}
+{"id": "wolf_spawn_egg", "display": "Wolf Spawn Egg", "stack_size": 64}
+{"id": "zoglin_spawn_egg", "display": "Zoglin Spawn Egg", "stack_size": 64}
+{"id": "zombie_spawn_egg", "display": "Zombie Spawn Egg", "stack_size": 64}
+{"id": "zombie_horse_spawn_egg", "display": "Zombie Horse Spawn Egg", "stack_size": 64}
+{"id": "zombie_villager_spawn_egg", "display": "Zombie Villager Spawn Egg", "stack_size": 64}
+{"id": "zombified_piglin_spawn_egg", "display": "Zombified Piglin Spawn Egg", "stack_size": 64}
+{"id": "experience_bottle", "display": "Bottle o' Enchanting", "stack_size": 64}
+{"id": "fire_charge", "display": "Fire Charge", "stack_size": 64}
+{"id": "wind_charge", "display": "Wind Charge", "stack_size": 64}
+{"id": "writable_book", "display": "Book and Quill", "stack_size": 1}
+{"id": "written_book", "display": "Written Book", "stack_size": 16}
+{"id": "mace", "display": "Mace", "stack_size": 1}
+{"id": "item_frame", "display": "Item Frame", "stack_size": 64}
+{"id": "glow_item_frame", "display": "Glow Item Frame", "stack_size": 64}
+{"id": "flower_pot", "display": "Flower Pot", "stack_size": 64}
+{"id": "carrot", "display": "Carrot", "stack_size": 64}
+{"id": "potato", "display": "Potato", "stack_size": 64}
+{"id": "baked_potato", "display": "Baked Potato", "stack_size": 64}
+{"id": "poisonous_potato", "display": "Poisonous Potato", "stack_size": 64}
+{"id": "map", "display": "Empty Map", "stack_size": 64}
+{"id": "golden_carrot", "display": "Golden Carrot", "stack_size": 64}
+{"id": "skeleton_skull", "display": "Skeleton Skull", "stack_size": 64}
+{"id": "wither_skeleton_skull", "display": "Wither Skeleton Skull", "stack_size": 64}
+{"id": "player_head", "display": "Player Head", "stack_size": 64}
+{"id": "zombie_head", "display": "Zombie Head", "stack_size": 64}
+{"id": "creeper_head", "display": "Creeper Head", "stack_size": 64}
+{"id": "dragon_head", "display": "Dragon Head", "stack_size": 64}
+{"id": "piglin_head", "display": "Piglin Head", "stack_size": 64}
+{"id": "nether_star", "display": "Nether Star", "stack_size": 64}
+{"id": "pumpkin_pie", "display": "Pumpkin Pie", "stack_size": 64}
+{"id": "firework_rocket", "display": "Firework Rocket", "stack_size": 64}
+{"id": "firework_star", "display": "Firework Star", "stack_size": 64}
+{"id": "enchanted_book", "display": "Enchanted Book", "stack_size": 1}
+{"id": "nether_brick", "display": "Nether Brick", "stack_size": 64}
+{"id": "prismarine_shard", "display": "Prismarine Shard", "stack_size": 64}
+{"id": "prismarine_crystals", "display": "Prismarine Crystals", "stack_size": 64}
+{"id": "rabbit", "display": "Raw Rabbit", "stack_size": 64}
+{"id": "cooked_rabbit", "display": "Cooked Rabbit", "stack_size": 64}
+{"id": "rabbit_stew", "display": "Rabbit Stew", "stack_size": 1}
+{"id": "rabbit_foot", "display": "Rabbit's Foot", "stack_size": 64}
+{"id": "rabbit_hide", "display": "Rabbit Hide", "stack_size": 64}
+{"id": "armor_stand", "display": "Armor Stand", "stack_size": 16}
+{"id": "iron_horse_armor", "display": "Iron Horse Armor", "stack_size": 1}
+{"id": "golden_horse_armor", "display": "Golden Horse Armor", "stack_size": 1}
+{"id": "diamond_horse_armor", "display": "Diamond Horse Armor", "stack_size": 1}
+{"id": "leather_horse_armor", "display": "Leather Horse Armor", "stack_size": 1}
+{"id": "lead", "display": "Lead", "stack_size": 64}
+{"id": "name_tag", "display": "Name Tag", "stack_size": 64}
+{"id": "command_block_minecart", "display": "Minecart with Command Block", "stack_size": 1}
+{"id": "mutton", "display": "Raw Mutton", "stack_size": 64}
+{"id": "cooked_mutton", "display": "Cooked Mutton", "stack_size": 64}
+{"id": "white_banner", "display": "White Banner", "stack_size": 16}
+{"id": "orange_banner", "display": "Orange Banner", "stack_size": 16}
+{"id": "magenta_banner", "display": "Magenta Banner", "stack_size": 16}
+{"id": "light_blue_banner", "display": "Light Blue Banner", "stack_size": 16}
+{"id": "yellow_banner", "display": "Yellow Banner", "stack_size": 16}
+{"id": "lime_banner", "display": "Lime Banner", "stack_size": 16}
+{"id": "pink_banner", "display": "Pink Banner", "stack_size": 16}
+{"id": "gray_banner", "display": "Gray Banner", "stack_size": 16}
+{"id": "light_gray_banner", "display": "Light Gray Banner", "stack_size": 16}
+{"id": "cyan_banner", "display": "Cyan Banner", "stack_size": 16}
+{"id": "purple_banner", "display": "Purple Banner", "stack_size": 16}
+{"id": "blue_banner", "display": "Blue Banner", "stack_size": 16}
+{"id": "brown_banner", "display": "Brown Banner", "stack_size": 16}
+{"id": "green_banner", "display": "Green Banner", "stack_size": 16}
+{"id": "red_banner", "display": "Red Banner", "stack_size": 16}
+{"id": "black_banner", "display": "Black Banner", "stack_size": 16}
+{"id": "end_crystal", "display": "End Crystal", "stack_size": 64}
+{"id": "chorus_fruit", "display": "Chorus Fruit", "stack_size": 64}
+{"id": "popped_chorus_fruit", "display": "Popped Chorus Fruit", "stack_size": 64}
+{"id": "torchflower_seeds", "display": "Torchflower Seeds", "stack_size": 64}
+{"id": "pitcher_pod", "display": "Pitcher Pod", "stack_size": 64}
+{"id": "beetroot", "display": "Beetroot", "stack_size": 64}
+{"id": "beetroot_seeds", "display": "Beetroot Seeds", "stack_size": 64}
+{"id": "beetroot_soup", "display": "Beetroot Soup", "stack_size": 1}
+{"id": "dragon_breath", "display": "Dragon's Breath", "stack_size": 64}
+{"id": "splash_potion", "display": "Splash Potion", "stack_size": 1}
+{"id": "spectral_arrow", "display": "Spectral Arrow", "stack_size": 64}
+{"id": "tipped_arrow", "display": "Tipped Arrow", "stack_size": 64}
+{"id": "lingering_potion", "display": "Lingering Potion", "stack_size": 1}
+{"id": "shield", "display": "Shield", "stack_size": 1}
+{"id": "totem_of_undying", "display": "Totem of Undying", "stack_size": 1}
+{"id": "shulker_shell", "display": "Shulker Shell", "stack_size": 64}
+{"id": "iron_nugget", "display": "Iron Nugget", "stack_size": 64}
+{"id": "knowledge_book", "display": "Knowledge Book", "stack_size": 1}
+{"id": "debug_stick", "display": "Debug Stick", "stack_size": 1}
+{"id": "music_disc_13", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_cat", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_blocks", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_chirp", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_creator", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_creator_music_box", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_far", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_mall", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_mellohi", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_stal", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_strad", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_ward", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_11", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_wait", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_otherside", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_relic", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_5", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_pigstep", "display": "Music Disc", "stack_size": 1}
+{"id": "music_disc_precipice", "display": "Music Disc", "stack_size": 1}
+{"id": "disc_fragment_5", "display": "Disc Fragment", "stack_size": 64}
+{"id": "trident", "display": "Trident", "stack_size": 1}
+{"id": "phantom_membrane", "display": "Phantom Membrane", "stack_size": 64}
+{"id": "nautilus_shell", "display": "Nautilus Shell", "stack_size": 64}
+{"id": "heart_of_the_sea", "display": "Heart of the Sea", "stack_size": 64}
+{"id": "crossbow", "display": "Crossbow", "stack_size": 1}
+{"id": "suspicious_stew", "display": "Suspicious Stew", "stack_size": 1}
+{"id": "loom", "display": "Loom", "stack_size": 64}
+{"id": "flower_banner_pattern", "display": "Banner Pattern", "stack_size": 1}
+{"id": "creeper_banner_pattern", "display": "Banner Pattern", "stack_size": 1}
+{"id": "skull_banner_pattern", "display": "Banner Pattern", "stack_size": 1}
+{"id": "mojang_banner_pattern", "display": "Banner Pattern", "stack_size": 1}
+{"id": "globe_banner_pattern", "display": "Banner Pattern", "stack_size": 1}
+{"id": "piglin_banner_pattern", "display": "Banner Pattern", "stack_size": 1}
+{"id": "flow_banner_pattern", "display": "Banner Pattern", "stack_size": 1}
+{"id": "guster_banner_pattern", "display": "Banner Pattern", "stack_size": 1}
+{"id": "goat_horn", "display": "Goat Horn", "stack_size": 1}
+{"id": "composter", "display": "Composter", "stack_size": 64}
+{"id": "barrel", "display": "Barrel", "stack_size": 64}
+{"id": "smoker", "display": "Smoker", "stack_size": 64}
+{"id": "blast_furnace", "display": "Blast Furnace", "stack_size": 64}
+{"id": "cartography_table", "display": "Cartography Table", "stack_size": 64}
+{"id": "fletching_table", "display": "Fletching Table", "stack_size": 64}
+{"id": "grindstone", "display": "Grindstone", "stack_size": 64}
+{"id": "smithing_table", "display": "Smithing Table", "stack_size": 64}
+{"id": "stonecutter", "display": "Stonecutter", "stack_size": 64}
+{"id": "bell", "display": "Bell", "stack_size": 64}
+{"id": "lantern", "display": "Lantern", "stack_size": 64}
+{"id": "soul_lantern", "display": "Soul Lantern", "stack_size": 64}
+{"id": "sweet_berries", "display": "Sweet Berries", "stack_size": 64}
+{"id": "glow_berries", "display": "Glow Berries", "stack_size": 64}
+{"id": "campfire", "display": "Campfire", "stack_size": 64}
+{"id": "soul_campfire", "display": "Soul Campfire", "stack_size": 64}
+{"id": "shroomlight", "display": "Shroomlight", "stack_size": 64}
+{"id": "honeycomb", "display": "Honeycomb", "stack_size": 64}
+{"id": "bee_nest", "display": "Bee Nest", "stack_size": 64}
+{"id": "beehive", "display": "Beehive", "stack_size": 64}
+{"id": "honey_bottle", "display": "Honey Bottle", "stack_size": 16}
+{"id": "honeycomb_block", "display": "Honeycomb Block", "stack_size": 64}
+{"id": "lodestone", "display": "Lodestone", "stack_size": 64}
+{"id": "crying_obsidian", "display": "Crying Obsidian", "stack_size": 64}
+{"id": "blackstone", "display": "Blackstone", "stack_size": 64}
+{"id": "blackstone_slab", "display": "Blackstone Slab", "stack_size": 64}
+{"id": "blackstone_stairs", "display": "Blackstone Stairs", "stack_size": 64}
+{"id": "gilded_blackstone", "display": "Gilded Blackstone", "stack_size": 64}
+{"id": "polished_blackstone", "display": "Polished Blackstone", "stack_size": 64}
+{"id": "polished_blackstone_slab", "display": "Polished Blackstone Slab", "stack_size": 64}
+{"id": "polished_blackstone_stairs", "display": "Polished Blackstone Stairs", "stack_size": 64}
+{"id": "chiseled_polished_blackstone", "display": "Chiseled Polished Blackstone", "stack_size": 64}
+{"id": "polished_blackstone_bricks", "display": "Polished Blackstone Bricks", "stack_size": 64}
+{"id": "polished_blackstone_brick_slab", "display": "Polished Blackstone Brick Slab", "stack_size": 64}
+{"id": "polished_blackstone_brick_stairs", "display": "Polished Blackstone Brick Stairs", "stack_size": 64}
+{"id": "cracked_polished_blackstone_bricks", "display": "Cracked Polished Blackstone Bricks", "stack_size": 64}
+{"id": "respawn_anchor", "display": "Respawn Anchor", "stack_size": 64}
+{"id": "candle", "display": "Candle", "stack_size": 64}
+{"id": "white_candle", "display": "White Candle", "stack_size": 64}
+{"id": "orange_candle", "display": "Orange Candle", "stack_size": 64}
+{"id": "magenta_candle", "display": "Magenta Candle", "stack_size": 64}
+{"id": "light_blue_candle", "display": "Light Blue Candle", "stack_size": 64}
+{"id": "yellow_candle", "display": "Yellow Candle", "stack_size": 64}
+{"id": "lime_candle", "display": "Lime Candle", "stack_size": 64}
+{"id": "pink_candle", "display": "Pink Candle", "stack_size": 64}
+{"id": "gray_candle", "display": "Gray Candle", "stack_size": 64}
+{"id": "light_gray_candle", "display": "Light Gray Candle", "stack_size": 64}
+{"id": "cyan_candle", "display": "Cyan Candle", "stack_size": 64}
+{"id": "purple_candle", "display": "Purple Candle", "stack_size": 64}
+{"id": "blue_candle", "display": "Blue Candle", "stack_size": 64}
+{"id": "brown_candle", "display": "Brown Candle", "stack_size": 64}
+{"id": "green_candle", "display": "Green Candle", "stack_size": 64}
+{"id": "red_candle", "display": "Red Candle", "stack_size": 64}
+{"id": "black_candle", "display": "Black Candle", "stack_size": 64}
+{"id": "small_amethyst_bud", "display": "Small Amethyst Bud", "stack_size": 64}
+{"id": "medium_amethyst_bud", "display": "Medium Amethyst Bud", "stack_size": 64}
+{"id": "large_amethyst_bud", "display": "Large Amethyst Bud", "stack_size": 64}
+{"id": "amethyst_cluster", "display": "Amethyst Cluster", "stack_size": 64}
+{"id": "pointed_dripstone", "display": "Pointed Dripstone", "stack_size": 64}
+{"id": "ochre_froglight", "display": "Ochre Froglight", "stack_size": 64}
+{"id": "verdant_froglight", "display": "Verdant Froglight", "stack_size": 64}
+{"id": "pearlescent_froglight", "display": "Pearlescent Froglight", "stack_size": 64}
+{"id": "frogspawn", "display": "Frogspawn", "stack_size": 64}
+{"id": "echo_shard", "display": "Echo Shard", "stack_size": 64}
+{"id": "brush", "display": "Brush", "stack_size": 1}
+{"id": "netherite_upgrade_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "sentry_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "dune_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "coast_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "wild_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "ward_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "eye_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "vex_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "tide_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "snout_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "rib_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "spire_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "wayfinder_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "shaper_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "silence_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "raiser_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "host_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "flow_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "bolt_armor_trim_smithing_template", "display": "Smithing Template", "stack_size": 64}
+{"id": "angler_pottery_sherd", "display": "Angler Pottery Sherd", "stack_size": 64}
+{"id": "archer_pottery_sherd", "display": "Archer Pottery Sherd", "stack_size": 64}
+{"id": "arms_up_pottery_sherd", "display": "Arms Up Pottery Sherd", "stack_size": 64}
+{"id": "blade_pottery_sherd", "display": "Blade Pottery Sherd", "stack_size": 64}
+{"id": "brewer_pottery_sherd", "display": "Brewer Pottery Sherd", "stack_size": 64}
+{"id": "burn_pottery_sherd", "display": "Burn Pottery Sherd", "stack_size": 64}
+{"id": "danger_pottery_sherd", "display": "Danger Pottery Sherd", "stack_size": 64}
+{"id": "explorer_pottery_sherd", "display": "Explorer Pottery Sherd", "stack_size": 64}
+{"id": "flow_pottery_sherd", "display": "Flow Pottery Sherd", "stack_size": 64}
+{"id": "friend_pottery_sherd", "display": "Friend Pottery Sherd", "stack_size": 64}
+{"id": "guster_pottery_sherd", "display": "Guster Pottery Sherd", "stack_size": 64}
+{"id": "heart_pottery_sherd", "display": "Heart Pottery Sherd", "stack_size": 64}
+{"id": "heartbreak_pottery_sherd", "display": "Heartbreak Pottery Sherd", "stack_size": 64}
+{"id": "howl_pottery_sherd", "display": "Howl Pottery Sherd", "stack_size": 64}
+{"id": "miner_pottery_sherd", "display": "Miner Pottery Sherd", "stack_size": 64}
+{"id": "mourner_pottery_sherd", "display": "Mourner Pottery Sherd", "stack_size": 64}
+{"id": "plenty_pottery_sherd", "display": "Plenty Pottery Sherd", "stack_size": 64}
+{"id": "prize_pottery_sherd", "display": "Prize Pottery Sherd", "stack_size": 64}
+{"id": "scrape_pottery_sherd", "display": "Scrape Pottery Sherd", "stack_size": 64}
+{"id": "sheaf_pottery_sherd", "display": "Sheaf Pottery Sherd", "stack_size": 64}
+{"id": "shelter_pottery_sherd", "display": "Shelter Pottery Sherd", "stack_size": 64}
+{"id": "skull_pottery_sherd", "display": "Skull Pottery Sherd", "stack_size": 64}
+{"id": "snort_pottery_sherd", "display": "Snort Pottery Sherd", "stack_size": 64}
+{"id": "copper_grate", "display": "Copper Grate", "stack_size": 64}
+{"id": "exposed_copper_grate", "display": "Exposed Copper Grate", "stack_size": 64}
+{"id": "weathered_copper_grate", "display": "Weathered Copper Grate", "stack_size": 64}
+{"id": "oxidized_copper_grate", "display": "Oxidized Copper Grate", "stack_size": 64}
+{"id": "waxed_copper_grate", "display": "Waxed Copper Grate", "stack_size": 64}
+{"id": "waxed_exposed_copper_grate", "display": "Waxed Exposed Copper Grate", "stack_size": 64}
+{"id": "waxed_weathered_copper_grate", "display": "Waxed Weathered Copper Grate", "stack_size": 64}
+{"id": "waxed_oxidized_copper_grate", "display": "Waxed Oxidized Copper Grate", "stack_size": 64}
+{"id": "copper_bulb", "display": "Copper Bulb", "stack_size": 64}
+{"id": "exposed_copper_bulb", "display": "Exposed Copper Bulb", "stack_size": 64}
+{"id": "weathered_copper_bulb", "display": "Weathered Copper Bulb", "stack_size": 64}
+{"id": "oxidized_copper_bulb", "display": "Oxidized Copper Bulb", "stack_size": 64}
+{"id": "waxed_copper_bulb", "display": "Waxed Copper Bulb", "stack_size": 64}
+{"id": "waxed_exposed_copper_bulb", "display": "Waxed Exposed Copper Bulb", "stack_size": 64}
+{"id": "waxed_weathered_copper_bulb", "display": "Waxed Weathered Copper Bulb", "stack_size": 64}
+{"id": "waxed_oxidized_copper_bulb", "display": "Waxed Oxidized Copper Bulb", "stack_size": 64}
+{"id": "trial_spawner", "display": "Trial Spawner", "stack_size": 64}
+{"id": "trial_key", "display": "Trial Key", "stack_size": 64}
+{"id": "ominous_trial_key", "display": "Ominous Trial Key", "stack_size": 64}
+{"id": "vault", "display": "Vault", "stack_size": 64}
+{"id": "ominous_bottle", "display": "Ominous Bottle", "stack_size": 64}
+{"id": "breeze_rod", "display": "Breeze Rod", "stack_size": 64}

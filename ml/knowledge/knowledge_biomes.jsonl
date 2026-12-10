@@ -1,0 +1,63 @@
+{"id": "the_void", "display": "The Void", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "plains", "display": "Plains", "dimension": "overworld", "temperature": 0.8, "rainfall": 0.4}
+{"id": "sunflower_plains", "display": "Sunflower Plains", "dimension": "overworld", "temperature": 0.8, "rainfall": 0.4}
+{"id": "snowy_plains", "display": "Snowy Plains", "dimension": "overworld", "temperature": 0.0, "rainfall": 0.5}
+{"id": "ice_spikes", "display": "Ice Spikes", "dimension": "overworld", "temperature": 0.0, "rainfall": 0.5}
+{"id": "desert", "display": "Desert", "dimension": "overworld", "temperature": 2.0, "rainfall": 0.0}
+{"id": "swamp", "display": "Swamp", "dimension": "overworld", "temperature": 0.8, "rainfall": 0.9}
+{"id": "mangrove_swamp", "display": "Mangrove Swamp", "dimension": "overworld", "temperature": 0.8, "rainfall": 0.9}
+{"id": "forest", "display": "Forest", "dimension": "overworld", "temperature": 0.7, "rainfall": 0.8}
+{"id": "flower_forest", "display": "Flower Forest", "dimension": "overworld", "temperature": 0.7, "rainfall": 0.8}
+{"id": "birch_forest", "display": "Birch Forest", "dimension": "overworld", "temperature": 0.6, "rainfall": 0.6}
+{"id": "dark_forest", "display": "Dark Forest", "dimension": "overworld", "temperature": 0.7, "rainfall": 0.8}
+{"id": "old_growth_birch_forest", "display": "Old Growth Birch Forest", "dimension": "overworld", "temperature": 0.6, "rainfall": 0.6}
+{"id": "old_growth_pine_taiga", "display": "Old Growth Pine Taiga", "dimension": "overworld", "temperature": 0.3, "rainfall": 0.8}
+{"id": "old_growth_spruce_taiga", "display": "Old Growth Spruce Taiga", "dimension": "overworld", "temperature": 0.25, "rainfall": 0.8}
+{"id": "taiga", "display": "Taiga", "dimension": "overworld", "temperature": 0.25, "rainfall": 0.8}
+{"id": "snowy_taiga", "display": "Snowy Taiga", "dimension": "overworld", "temperature": -0.5, "rainfall": 0.4}
+{"id": "savanna", "display": "Savanna", "dimension": "overworld", "temperature": 2.0, "rainfall": 0.0}
+{"id": "savanna_plateau", "display": "Savanna Plateau", "dimension": "overworld", "temperature": 2.0, "rainfall": 0.0}
+{"id": "windswept_hills", "display": "Windswept Hills", "dimension": "overworld", "temperature": 0.2, "rainfall": 0.3}
+{"id": "windswept_gravelly_hills", "display": "Windswept Gravelly Hills", "dimension": "overworld", "temperature": 0.2, "rainfall": 0.3}
+{"id": "windswept_forest", "display": "Windswept Forest", "dimension": "overworld", "temperature": 0.2, "rainfall": 0.3}
+{"id": "windswept_savanna", "display": "Windswept Savanna", "dimension": "overworld", "temperature": 2.0, "rainfall": 0.0}
+{"id": "jungle", "display": "Jungle", "dimension": "overworld", "temperature": 0.95, "rainfall": 0.9}
+{"id": "sparse_jungle", "display": "Sparse Jungle", "dimension": "overworld", "temperature": 0.95, "rainfall": 0.8}
+{"id": "bamboo_jungle", "display": "Bamboo Jungle", "dimension": "overworld", "temperature": 0.95, "rainfall": 0.9}
+{"id": "badlands", "display": "Badlands", "dimension": "overworld", "temperature": 2.0, "rainfall": 0.0}
+{"id": "eroded_badlands", "display": "Eroded Badlands", "dimension": "overworld", "temperature": 2.0, "rainfall": 0.0}
+{"id": "wooded_badlands", "display": "Wooded Badlands", "dimension": "overworld", "temperature": 2.0, "rainfall": 0.0}
+{"id": "meadow", "display": "Meadow", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.8}
+{"id": "grove", "display": "Grove", "dimension": "overworld", "temperature": -0.2, "rainfall": 0.8}
+{"id": "snowy_slopes", "display": "Snowy Slopes", "dimension": "overworld", "temperature": -0.3, "rainfall": 0.9}
+{"id": "frozen_peaks", "display": "Frozen Peaks", "dimension": "overworld", "temperature": -0.7, "rainfall": 0.9}
+{"id": "jagged_peaks", "display": "Jagged Peaks", "dimension": "overworld", "temperature": -0.7, "rainfall": 0.9}
+{"id": "stony_peaks", "display": "Stony Peaks", "dimension": "overworld", "temperature": 1.0, "rainfall": 0.3}
+{"id": "river", "display": "River", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "frozen_river", "display": "Frozen River", "dimension": "overworld", "temperature": 0.0, "rainfall": 0.5}
+{"id": "beach", "display": "Beach", "dimension": "overworld", "temperature": 0.8, "rainfall": 0.4}
+{"id": "snowy_beach", "display": "Snowy Beach", "dimension": "overworld", "temperature": 0.05, "rainfall": 0.3}
+{"id": "stony_shore", "display": "Stony Shore", "dimension": "overworld", "temperature": 0.2, "rainfall": 0.3}
+{"id": "warm_ocean", "display": "Warm Ocean", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "lukewarm_ocean", "display": "Lukewarm Ocean", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "deep_lukewarm_ocean", "display": "Deep Lukewarm Ocean", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "ocean", "display": "Ocean", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "deep_ocean", "display": "Deep Ocean", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "cold_ocean", "display": "Cold Ocean", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "deep_cold_ocean", "display": "Deep Cold Ocean", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "frozen_ocean", "display": "Frozen Ocean", "dimension": "overworld", "temperature": 0.0, "rainfall": 0.5}
+{"id": "deep_frozen_ocean", "display": "Deep Frozen Ocean", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "mushroom_fields", "display": "Mushroom Fields", "dimension": "overworld", "temperature": 0.9, "rainfall": 1.0}
+{"id": "dripstone_caves", "display": "Dripstone Caves", "dimension": "overworld", "temperature": 0.8, "rainfall": 0.4}
+{"id": "lush_caves", "display": "Lush Caves", "dimension": "overworld", "temperature": 0.5, "rainfall": 0.5}
+{"id": "deep_dark", "display": "Deep Dark", "dimension": "overworld", "temperature": 0.8, "rainfall": 0.4}
+{"id": "nether_wastes", "display": "Nether Wastes", "dimension": "nether", "temperature": 2.0, "rainfall": 0.0}
+{"id": "warped_forest", "display": "Warped Forest", "dimension": "nether", "temperature": 2.0, "rainfall": 0.0}
+{"id": "crimson_forest", "display": "Crimson Forest", "dimension": "nether", "temperature": 2.0, "rainfall": 0.0}
+{"id": "soul_sand_valley", "display": "Soul Sand Valley", "dimension": "nether", "temperature": 2.0, "rainfall": 0.0}
+{"id": "basalt_deltas", "display": "Basalt Deltas", "dimension": "nether", "temperature": 2.0, "rainfall": 0.0}
+{"id": "the_end", "display": "The End", "dimension": "end", "temperature": 0.5, "rainfall": 0.5}
+{"id": "end_highlands", "display": "End Highlands", "dimension": "end", "temperature": 0.5, "rainfall": 0.5}
+{"id": "end_midlands", "display": "End Midlands", "dimension": "end", "temperature": 0.5, "rainfall": 0.5}
+{"id": "small_end_islands", "display": "Small End Islands", "dimension": "end", "temperature": 0.5, "rainfall": 0.5}
+{"id": "end_barrens", "display": "End Barrens", "dimension": "end", "temperature": 0.5, "rainfall": 0.5}

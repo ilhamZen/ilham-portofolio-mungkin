@@ -1,0 +1,118 @@
+{"id": "allay", "display": "Allay", "type": "mob", "category": "Passive mobs", "width": 0.35, "height": 0.6}
+{"id": "area_effect_cloud", "display": "Area Effect Cloud", "type": "other", "category": "UNKNOWN", "width": 6.0, "height": 0.5}
+{"id": "armor_stand", "display": "Armor Stand", "type": "living", "category": "Immobile", "width": 0.5, "height": 1.975}
+{"id": "arrow", "display": "Arrow", "type": "projectile", "category": "Projectiles", "width": 0.5, "height": 0.5}
+{"id": "axolotl", "display": "Axolotl", "type": "animal", "category": "Passive mobs", "width": 0.75, "height": 0.42}
+{"id": "bat", "display": "Bat", "type": "ambient", "category": "Passive mobs", "width": 0.5, "height": 0.9}
+{"id": "bee", "display": "Bee", "type": "animal", "category": "Passive mobs", "width": 0.7, "height": 0.6}
+{"id": "blaze", "display": "Blaze", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.8}
+{"id": "boat", "display": "Boat", "type": "other", "category": "Vehicles", "width": 1.375, "height": 0.5625}
+{"id": "chest_boat", "display": "Boat with Chest", "type": "other", "category": "Vehicles", "width": 1.375, "height": 0.5625}
+{"id": "cat", "display": "Cat", "type": "animal", "category": "Passive mobs", "width": 0.6, "height": 0.7}
+{"id": "cave_spider", "display": "Cave Spider", "type": "hostile", "category": "Hostile mobs", "width": 0.7, "height": 0.5}
+{"id": "chicken", "display": "Chicken", "type": "animal", "category": "Passive mobs", "width": 0.4, "height": 0.7}
+{"id": "cod", "display": "Cod", "type": "water_creature", "category": "Passive mobs", "width": 0.5, "height": 0.3}
+{"id": "cow", "display": "Cow", "type": "animal", "category": "Passive mobs", "width": 0.9, "height": 1.4}
+{"id": "creeper", "display": "Creeper", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.7}
+{"id": "dolphin", "display": "Dolphin", "type": "water_creature", "category": "Passive mobs", "width": 0.9, "height": 0.6}
+{"id": "donkey", "display": "Donkey", "type": "animal", "category": "Passive mobs", "width": 1.3964844, "height": 1.5}
+{"id": "dragon_fireball", "display": "Dragon Fireball", "type": "projectile", "category": "Projectiles", "width": 1.0, "height": 1.0}
+{"id": "drowned", "display": "Drowned", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "elder_guardian", "display": "Elder Guardian", "type": "hostile", "category": "Hostile mobs", "width": 1.9975, "height": 1.9975}
+{"id": "end_crystal", "display": "End Crystal", "type": "other", "category": "Immobile", "width": 2.0, "height": 2.0}
+{"id": "ender_dragon", "display": "Ender Dragon", "type": "mob", "category": "Hostile mobs", "width": 16.0, "height": 8.0}
+{"id": "enderman", "display": "Enderman", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 2.9}
+{"id": "endermite", "display": "Endermite", "type": "hostile", "category": "Hostile mobs", "width": 0.4, "height": 0.3}
+{"id": "evoker", "display": "Evoker", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "evoker_fangs", "display": "Evoker Fangs", "type": "other", "category": "Hostile mobs", "width": 0.5, "height": 0.8}
+{"id": "experience_orb", "display": "Experience Orb", "type": "other", "category": "UNKNOWN", "width": 0.5, "height": 0.5}
+{"id": "eye_of_ender", "display": "Eye of Ender", "type": "other", "category": "UNKNOWN", "width": 0.25, "height": 0.25}
+{"id": "falling_block", "display": "Falling Block", "type": "other", "category": "UNKNOWN", "width": 0.98, "height": 0.98}
+{"id": "firework_rocket", "display": "Firework Rocket", "type": "projectile", "category": "Projectiles", "width": 0.25, "height": 0.25}
+{"id": "fox", "display": "Fox", "type": "animal", "category": "Passive mobs", "width": 0.6, "height": 0.7}
+{"id": "frog", "display": "Frog", "type": "animal", "category": "Passive mobs", "width": 0.5, "height": 0.5}
+{"id": "ghast", "display": "Ghast", "type": "mob", "category": "Hostile mobs", "width": 4.0, "height": 4.0}
+{"id": "giant", "display": "Giant", "type": "hostile", "category": "Hostile mobs", "width": 3.6, "height": 12.0}
+{"id": "glow_item_frame", "display": "Glow Item Frame", "type": "other", "category": "Immobile", "width": 0.5, "height": 0.5}
+{"id": "glow_squid", "display": "Glow Squid", "type": "water_creature", "category": "Passive mobs", "width": 0.8, "height": 0.8}
+{"id": "goat", "display": "Goat", "type": "animal", "category": "Passive mobs", "width": 0.9, "height": 1.3}
+{"id": "guardian", "display": "Guardian", "type": "hostile", "category": "Hostile mobs", "width": 0.85, "height": 0.85}
+{"id": "hoglin", "display": "Hoglin", "type": "animal", "category": "Hostile mobs", "width": 1.3964844, "height": 1.4}
+{"id": "horse", "display": "Horse", "type": "animal", "category": "Passive mobs", "width": 1.3964844, "height": 1.6}
+{"id": "husk", "display": "Husk", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "illusioner", "display": "Illusioner", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "iron_golem", "display": "Iron Golem", "type": "mob", "category": "Passive mobs", "width": 1.4, "height": 2.7}
+{"id": "item", "display": "Item", "type": "other", "category": "UNKNOWN", "width": 0.25, "height": 0.25}
+{"id": "item_frame", "display": "Item Frame", "type": "other", "category": "Immobile", "width": 0.5, "height": 0.5}
+{"id": "fireball", "display": "Fireball", "type": "projectile", "category": "Projectiles", "width": 1.0, "height": 1.0}
+{"id": "leash_knot", "display": "Leash Knot", "type": "other", "category": "Immobile", "width": 0.375, "height": 0.5}
+{"id": "lightning_bolt", "display": "Lightning Bolt", "type": "other", "category": "UNKNOWN", "width": 0.0, "height": 0.0}
+{"id": "llama", "display": "Llama", "type": "animal", "category": "Passive mobs", "width": 0.9, "height": 1.87}
+{"id": "llama_spit", "display": "Llama Spit", "type": "projectile", "category": "Projectiles", "width": 0.25, "height": 0.25}
+{"id": "magma_cube", "display": "Magma Cube", "type": "mob", "category": "Hostile mobs", "width": 2.04, "height": 2.04}
+{"id": "marker", "display": "Marker", "type": "other", "category": "UNKNOWN", "width": 0.0, "height": 0.0}
+{"id": "minecart", "display": "Minecart", "type": "other", "category": "Vehicles", "width": 0.98, "height": 0.7}
+{"id": "chest_minecart", "display": "Minecart with Chest", "type": "other", "category": "Vehicles", "width": 0.98, "height": 0.7}
+{"id": "command_block_minecart", "display": "Minecart with Command Block", "type": "other", "category": "Vehicles", "width": 0.98, "height": 0.7}
+{"id": "furnace_minecart", "display": "Minecart with Furnace", "type": "other", "category": "Vehicles", "width": 0.98, "height": 0.7}
+{"id": "hopper_minecart", "display": "Minecart with Hopper", "type": "other", "category": "Vehicles", "width": 0.98, "height": 0.7}
+{"id": "spawner_minecart", "display": "Minecart with Spawner", "type": "other", "category": "Vehicles", "width": 0.98, "height": 0.7}
+{"id": "tnt_minecart", "display": "Minecart with TNT", "type": "other", "category": "Vehicles", "width": 0.98, "height": 0.7}
+{"id": "mule", "display": "Mule", "type": "animal", "category": "Passive mobs", "width": 1.3964844, "height": 1.6}
+{"id": "mooshroom", "display": "Mooshroom", "type": "animal", "category": "Passive mobs", "width": 0.9, "height": 1.4}
+{"id": "ocelot", "display": "Ocelot", "type": "animal", "category": "Passive mobs", "width": 0.6, "height": 0.7}
+{"id": "painting", "display": "Painting", "type": "other", "category": "Immobile", "width": 0.5, "height": 0.5}
+{"id": "panda", "display": "Panda", "type": "animal", "category": "Passive mobs", "width": 1.3, "height": 1.25}
+{"id": "parrot", "display": "Parrot", "type": "animal", "category": "Passive mobs", "width": 0.5, "height": 0.9}
+{"id": "phantom", "display": "Phantom", "type": "mob", "category": "Hostile mobs", "width": 0.9, "height": 0.5}
+{"id": "pig", "display": "Pig", "type": "animal", "category": "Passive mobs", "width": 0.9, "height": 0.9}
+{"id": "piglin", "display": "Piglin", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "piglin_brute", "display": "Piglin Brute", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "pillager", "display": "Pillager", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "polar_bear", "display": "Polar Bear", "type": "animal", "category": "Passive mobs", "width": 1.4, "height": 1.4}
+{"id": "tnt", "display": "Primed TNT", "type": "other", "category": "UNKNOWN", "width": 0.98, "height": 0.98}
+{"id": "pufferfish", "display": "Pufferfish", "type": "water_creature", "category": "Passive mobs", "width": 0.7, "height": 0.7}
+{"id": "rabbit", "display": "Rabbit", "type": "animal", "category": "Passive mobs", "width": 0.4, "height": 0.5}
+{"id": "ravager", "display": "Ravager", "type": "hostile", "category": "Hostile mobs", "width": 1.95, "height": 2.2}
+{"id": "salmon", "display": "Salmon", "type": "water_creature", "category": "Passive mobs", "width": 0.7, "height": 0.4}
+{"id": "sheep", "display": "Sheep", "type": "animal", "category": "Passive mobs", "width": 0.9, "height": 1.3}
+{"id": "shulker", "display": "Shulker", "type": "mob", "category": "Hostile mobs", "width": 1.0, "height": 1.0}
+{"id": "shulker_bullet", "display": "Shulker Bullet", "type": "projectile", "category": "Projectiles", "width": 0.3125, "height": 0.3125}
+{"id": "silverfish", "display": "Silverfish", "type": "hostile", "category": "Hostile mobs", "width": 0.4, "height": 0.3}
+{"id": "skeleton", "display": "Skeleton", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.99}
+{"id": "skeleton_horse", "display": "Skeleton Horse", "type": "animal", "category": "Hostile mobs", "width": 1.3964844, "height": 1.6}
+{"id": "slime", "display": "Slime", "type": "mob", "category": "Hostile mobs", "width": 2.04, "height": 2.04}
+{"id": "small_fireball", "display": "Small Fireball", "type": "projectile", "category": "Projectiles", "width": 0.3125, "height": 0.3125}
+{"id": "snow_golem", "display": "Snow Golem", "type": "mob", "category": "Passive mobs", "width": 0.7, "height": 1.9}
+{"id": "snowball", "display": "Snowball", "type": "projectile", "category": "Projectiles", "width": 0.25, "height": 0.25}
+{"id": "spectral_arrow", "display": "Spectral Arrow", "type": "projectile", "category": "Projectiles", "width": 0.5, "height": 0.5}
+{"id": "spider", "display": "Spider", "type": "hostile", "category": "Hostile mobs", "width": 1.4, "height": 0.9}
+{"id": "squid", "display": "Squid", "type": "water_creature", "category": "Passive mobs", "width": 0.8, "height": 0.8}
+{"id": "stray", "display": "Stray", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.99}
+{"id": "strider", "display": "Strider", "type": "animal", "category": "Passive mobs", "width": 0.9, "height": 1.7}
+{"id": "tadpole", "display": "Tadpole", "type": "water_creature", "category": "Passive mobs", "width": 0.4, "height": 0.3}
+{"id": "egg", "display": "Thrown Egg", "type": "projectile", "category": "Projectiles", "width": 0.25, "height": 0.25}
+{"id": "ender_pearl", "display": "Thrown Ender Pearl", "type": "projectile", "category": "Projectiles", "width": 0.25, "height": 0.25}
+{"id": "experience_bottle", "display": "Thrown Bottle o' Enchanting", "type": "projectile", "category": "Projectiles", "width": 0.25, "height": 0.25}
+{"id": "potion", "display": "Potion", "type": "projectile", "category": "Projectiles", "width": 0.25, "height": 0.25}
+{"id": "trident", "display": "Trident", "type": "projectile", "category": "Projectiles", "width": 0.5, "height": 0.5}
+{"id": "trader_llama", "display": "Trader Llama", "type": "animal", "category": "Passive mobs", "width": 0.9, "height": 1.87}
+{"id": "tropical_fish", "display": "Tropical Fish", "type": "water_creature", "category": "Passive mobs", "width": 0.5, "height": 0.4}
+{"id": "turtle", "display": "Turtle", "type": "animal", "category": "Passive mobs", "width": 1.2, "height": 0.4}
+{"id": "vex", "display": "Vex", "type": "hostile", "category": "Hostile mobs", "width": 0.4, "height": 0.8}
+{"id": "villager", "display": "Villager", "type": "passive", "category": "Passive mobs", "width": 0.6, "height": 1.95}
+{"id": "vindicator", "display": "Vindicator", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "wandering_trader", "display": "Wandering Trader", "type": "passive", "category": "Passive mobs", "width": 0.6, "height": 1.95}
+{"id": "warden", "display": "Warden", "type": "hostile", "category": "Hostile mobs", "width": 0.9, "height": 2.9}
+{"id": "witch", "display": "Witch", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "wither", "display": "Wither", "type": "hostile", "category": "Hostile mobs", "width": 0.9, "height": 3.5}
+{"id": "wither_skeleton", "display": "Wither Skeleton", "type": "hostile", "category": "Hostile mobs", "width": 0.7, "height": 2.4}
+{"id": "wither_skull", "display": "Wither Skull", "type": "projectile", "category": "Projectiles", "width": 0.3125, "height": 0.3125}
+{"id": "wolf", "display": "Wolf", "type": "animal", "category": "Passive mobs", "width": 0.6, "height": 0.85}
+{"id": "zoglin", "display": "Zoglin", "type": "hostile", "category": "Hostile mobs", "width": 1.3964844, "height": 1.4}
+{"id": "zombie", "display": "Zombie", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "zombie_horse", "display": "Zombie Horse", "type": "animal", "category": "Hostile mobs", "width": 1.3964844, "height": 1.6}
+{"id": "zombie_villager", "display": "Zombie Villager", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "zombified_piglin", "display": "Zombified Piglin", "type": "hostile", "category": "Hostile mobs", "width": 0.6, "height": 1.95}
+{"id": "player", "display": "Player", "type": "player", "category": "UNKNOWN", "width": 0.6, "height": 1.8}
+{"id": "fishing_bobber", "display": "Fishing Bobber", "type": "projectile", "category": "Projectiles", "width": 0.25, "height": 0.25}
