@@ -1,0 +1,1 @@
+{"shape": {"vocab": 8000, "dim": 512, "layers": 5, "heads": 8, "drive_dim": 10, "seq": 40}, "parameters": 20147712, "onnx_bytes": 32785645, "encrypted_bytes": 32785695, "coherence_float": 0.6666666666666666, "coherence_quantised": 0.6666666666666666}

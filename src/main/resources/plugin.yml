@@ -1,0 +1,41 @@
+name: NobleCompanion
+version: '1.0.0'
+main: dev.noblecompanion.NobleCompanion
+api-version: '26.3'
+description: Pip, a persistent baby Happy Ghast companion with brains, voice, fetch, light, healing and stamina support.
+authors: [NobleHalls]
+website: https://noblehalls.local
+softdepend:
+  - NobleVitality
+  - NobleProfessions
+  - NobleHallsLegacy
+  - MegaEnchantments
+  - PlaceholderAPI
+load: POSTWORLD
+
+commands:
+  pip:
+    description: Summon and manage your companion Pip.
+    usage: /pip <status|why|summon|dismiss|disable|enable|mode|ability|name|friend|mood|stats|help>
+    aliases: [companion, noblecompanion]
+    permission: noblecompanion.use
+  friend:
+    description: Manage the people Pip remembers for you.
+    usage: /friend <add|remove|tp|list> [player]
+    permission: noblecompanion.use
+  "1":
+    description: Answer Pip's question with option 1.
+    usage: /1
+    permission: noblecompanion.use
+  "2":
+    description: Answer Pip's question with option 2.
+    usage: /2
+    permission: noblecompanion.use
+
+permissions:
+  noblecompanion.use:
+    description: Summon and manage Pip.
+    default: true
+  noblecompanion.admin:
+    description: Reload NobleCompanion.
+    default: op

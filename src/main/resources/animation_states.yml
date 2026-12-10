@@ -1,0 +1,145 @@
+animation_states:
+  - name: idle
+    mode: wander
+    speed: 0.9
+    bob: slow
+    particles: dust
+    sound: soft_chime
+  - name: follow
+    mode: follow
+    speed: 1.1
+    bob: steady
+    particles: heart
+    sound: tap
+  - name: stay
+    mode: stay
+    speed: 0.0
+    bob: none
+    particles: smoke
+    sound: hiss
+  - name: alert
+    mode: follow
+    speed: 1.5
+    bob: quick
+    particles: glow
+    sound: alarm
+  - name: protective
+    mode: stay
+    speed: 1.2
+    bob: rapid
+    particles: shield
+    sound: beep
+  - name: punishment
+    mode: wander
+    speed: 1.4
+    bob: jitter
+    particles: ash
+    sound: grumble
+  - name: social
+    mode: orbit
+    speed: 1.0
+    bob: orbit
+    particles: heart
+    sound: chime
+  - name: sad
+    mode: hover
+    speed: 0.7
+    bob: slow
+    particles: smoke
+    sound: whisper
+  - name: angry
+    mode: charge
+    speed: 1.7
+    bob: sharp
+    particles: angry_villager
+    sound: growl
+  - name: afk
+    mode: hover
+    speed: 0.2
+    bob: idle
+    particles: dust
+    sound: sleepy_tone
+  - name: combat
+    mode: circle
+    speed: 1.6
+    bob: fast
+    particles: crit
+    sound: sword_click
+  - name: mining
+    mode: lead
+    speed: 1.0
+    bob: steady
+    particles: block_break
+    sound: drill
+  - name: trading
+    mode: orbit
+    speed: 0.8
+    bob: small
+    particles: emerald
+    sound: coin
+  - name: danger
+    mode: dart
+    speed: 1.9
+    bob: panic
+    particles: poof
+    sound: warning
+  - name: healing
+    mode: circle
+    speed: 1.1
+    bob: soft
+    particles: heart
+    sound: heal
+  - name: gifting
+    mode: float
+    speed: 0.9
+    bob: gentle
+    particles: gift
+    sound: gift_jingle
+  - name: lonely
+    mode: drift
+    speed: 0.6
+    bob: loose
+    particles: soul
+    sound: hollow
+  - name: playful
+    mode: orbit
+    speed: 1.3
+    bob: cheerful
+    particles: note
+    sound: spark
+  - name: worried
+    mode: hover
+    speed: 1.0
+    bob: nervous
+    particles: spark
+    sound: pulse
+  - name: content
+    mode: follow
+    speed: 0.9
+    bob: calm
+    particles: happy_villager
+    sound: hum
+  - name: proud
+    mode: float
+    speed: 1.2
+    bob: proud
+    particles: glow
+    sound: triumph
+  - name: sleeping
+    mode: hover
+    speed: 0.0
+    bob: none
+    particles: cloud
+    sound: snore
+  - name: searching
+    mode: wander
+    speed: 1.2
+    bob: search
+    particles: compass
+    sound: scan
+  - name: remembering
+    mode: orbit
+    speed: 0.8
+    bob: memory
+    particles: echo
+    sound: replay

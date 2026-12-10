@@ -1,0 +1,35 @@
+# NobleCompanion - Pip is a baby vanilla Happy Ghast, so Geyser clients need no pack.
+companion:
+  enabled: true
+  default-name: Pip
+  auto-respawn: true
+  max-name-length: 24
+
+follow:
+  distance: 4.0
+  teleport-distance: 20.0
+  speed: 0.45
+  wander-radius: 8.0
+
+abilities:
+  fetch:
+    radius: 6.0
+    interval-ticks: 40
+  light:
+    threshold: 7
+    duration-ticks: 300
+  heal:
+    threshold: 0.40
+    cooldown-seconds: 30
+    amplifier: 0
+    duration-ticks: 80
+  alarm:
+    radius: 14.0
+    cooldown-seconds: 8
+  soothe:
+    interval-ticks: 100
+    stamina: 2.0
+
+disabled-worlds: []
+
+debug: false

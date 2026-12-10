@@ -1,0 +1,1200 @@
+{
+"source": "https://minecraft.wiki/w/Java_Edition_data_values (Entities, Effects, Structures)",
+"counts": {
+"mobs": 94,
+"effects": 39,
+"structures": 51,
+"self": 14,
+"total": 198
+},
+"facts": [
+{
+"name": "Allay",
+"kind": "mob",
+"category": "passive",
+"text": "Allay \u2014 passive mob: flies to items you give it and brings matching items back."
+},
+{
+"name": "Armadillo",
+"kind": "mob",
+"category": "passive",
+"text": "Armadillo \u2014 passive mob: rolls up when scared and drops scutes used to craft wolf armour."
+},
+{
+"name": "Armor Stand",
+"kind": "mob",
+"category": "utility",
+"text": "Armor Stand \u2014 utility mob: a poseable stand for displaying armour."
+},
+{
+"name": "Axolotl",
+"kind": "mob",
+"category": "passive",
+"text": "Axolotl \u2014 passive mob: swims, hunts fish, and helps you fight underwater."
+},
+{
+"name": "Bat",
+"kind": "mob",
+"category": "passive",
+"text": "Bat \u2014 passive mob: flutters at night in caves and drops nothing."
+},
+{
+"name": "Bee",
+"kind": "mob",
+"category": "neutral",
+"text": "Bee \u2014 neutral mob: pollinates crops and is provoked when its nest is disturbed."
+},
+{
+"name": "Blaze",
+"kind": "mob",
+"category": "hostile",
+"text": "Blaze \u2014 hostile mob: shoots fireballs from Nether fortresses and drops blaze rods."
+},
+{
+"name": "Bogged",
+"kind": "mob",
+"category": "hostile",
+"text": "Bogged \u2014 hostile mob: a skeleton that fires poison-tipped arrows."
+},
+{
+"name": "Breeze",
+"kind": "mob",
+"category": "hostile",
+"text": "Breeze \u2014 hostile mob: launches wind charges that knock you back and trigger traps."
+},
+{
+"name": "Camel",
+"kind": "mob",
+"category": "passive",
+"text": "Camel \u2014 passive mob: a two-seat mount that can dash and step over blocks."
+},
+{
+"name": "Camel Husk",
+"kind": "mob",
+"category": "hostile",
+"text": "Camel Husk \u2014 hostile mob: a desert undead that spits at players."
+},
+{
+"name": "Cat",
+"kind": "mob",
+"category": "passive",
+"text": "Cat \u2014 passive mob: scares creepers and phantoms away and can be tamed."
+},
+{
+"name": "Cave Spider",
+"kind": "mob",
+"category": "hostile",
+"text": "Cave Spider \u2014 hostile mob: small and fast, and its bites poison you."
+},
+{
+"name": "Chicken",
+"kind": "mob",
+"category": "passive",
+"text": "Chicken \u2014 passive mob: drops feathers and chicken and lays eggs."
+},
+{
+"name": "Cod",
+"kind": "mob",
+"category": "passive",
+"text": "Cod \u2014 passive mob: a small fish that swims in schools."
+},
+{
+"name": "Copper Golem",
+"kind": "mob",
+"category": "utility",
+"text": "Copper Golem \u2014 utility mob: sorts items into chests and presses copper buttons."
+},
+{
+"name": "Cow",
+"kind": "mob",
+"category": "passive",
+"text": "Cow \u2014 passive mob: drops leather and beef and gives milk."
+},
+{
+"name": "Creaking",
+"kind": "mob",
+"category": "hostile",
+"text": "Creaking \u2014 hostile mob: appears in pale oak forests and freezes when you look at it."
+},
+{
+"name": "Creeper",
+"kind": "mob",
+"category": "hostile",
+"text": "Creeper \u2014 hostile mob: sneaks up and explodes, destroying blocks."
+},
+{
+"name": "Dolphin",
+"kind": "mob",
+"category": "passive",
+"text": "Dolphin \u2014 passive mob: swims fast, gives Dolphin's Grace when you swim beside it."
+},
+{
+"name": "Donkey",
+"kind": "mob",
+"category": "passive",
+"text": "Donkey \u2014 passive mob: a rideable pack animal that can carry a chest."
+},
+{
+"name": "Drowned",
+"kind": "mob",
+"category": "hostile",
+"text": "Drowned \u2014 hostile mob: a drowned zombie that swims and can throw tridents."
+},
+{
+"name": "Elder Guardian",
+"kind": "mob",
+"category": "hostile",
+"text": "Elder Guardian \u2014 hostile mob: guards ocean monuments and mines you with fatigue."
+},
+{
+"name": "Ender Dragon",
+"kind": "mob",
+"category": "boss",
+"text": "Ender Dragon \u2014 boss mob: the End boss, circles the central island and heals from crystals."
+},
+{
+"name": "Enderman",
+"kind": "mob",
+"category": "neutral",
+"text": "Enderman \u2014 neutral mob: teleports, and attacks if you look straight at its face."
+},
+{
+"name": "Endermite",
+"kind": "mob",
+"category": "hostile",
+"text": "Endermite \u2014 hostile mob: a tiny pest that spawns out of ender pearls."
+},
+{
+"name": "Evoker",
+"kind": "mob",
+"category": "hostile",
+"text": "Evoker \u2014 hostile mob: a woodland mansion raider that summons vexes and fangs."
+},
+{
+"name": "Fox",
+"kind": "mob",
+"category": "passive",
+"text": "Fox \u2014 passive mob: sleeps by day, hunts by night, and can be bred."
+},
+{
+"name": "Frog",
+"kind": "mob",
+"category": "passive",
+"text": "Frog \u2014 passive mob: eats slimes and magma cubes and lays frogspawn."
+},
+{
+"name": "Frostbite",
+"kind": "mob",
+"category": "hostile",
+"text": "Frostbite \u2014 hostile mob: a cold-climate skeleton whose attacks slow you."
+},
+{
+"name": "Ghast",
+"kind": "mob",
+"category": "hostile",
+"text": "Ghast \u2014 hostile mob: a floating Nether mob that fires explosive fireballs."
+},
+{
+"name": "Giant",
+"kind": "mob",
+"category": "other",
+"text": "Giant \u2014 other mob: a huge zombie that never spawns in normal play."
+},
+{
+"name": "Glow Squid",
+"kind": "mob",
+"category": "passive",
+"text": "Glow Squid \u2014 passive mob: glows in the dark and drops glow ink sacs."
+},
+{
+"name": "Goat",
+"kind": "mob",
+"category": "neutral",
+"text": "Goat \u2014 neutral mob: rams anything that gets in its way."
+},
+{
+"name": "Guardian",
+"kind": "mob",
+"category": "hostile",
+"text": "Guardian \u2014 hostile mob: protects ocean monuments with laser beams."
+},
+{
+"name": "Happy Ghast",
+"kind": "mob",
+"category": "passive",
+"text": "Happy Ghast \u2014 passive mob: a rideable ghast that flies a small group of players."
+},
+{
+"name": "Hoglin",
+"kind": "mob",
+"category": "hostile",
+"text": "Hoglin \u2014 hostile mob: charges in the Nether and drops pork chops."
+},
+{
+"name": "Horse",
+"kind": "mob",
+"category": "passive",
+"text": "Horse \u2014 passive mob: a rideable mount that jumps and can wear horse armour."
+},
+{
+"name": "Husk",
+"kind": "mob",
+"category": "hostile",
+"text": "Husk \u2014 hostile mob: a desert zombie that does not burn and adds hunger."
+},
+{
+"name": "Illusioner",
+"kind": "mob",
+"category": "hostile",
+"text": "Illusioner \u2014 hostile mob: casts blindness and clones itself to confuse you."
+},
+{
+"name": "Iron Golem",
+"kind": "mob",
+"category": "neutral",
+"text": "Iron Golem \u2014 neutral mob: a village guardian that throws enemies into the air."
+},
+{
+"name": "Llama",
+"kind": "mob",
+"category": "neutral",
+"text": "Llama \u2014 neutral mob: carries items and spits at whatever annoys it."
+},
+{
+"name": "Magma Cube",
+"kind": "mob",
+"category": "hostile",
+"text": "Magma Cube \u2014 hostile mob: bounces in the Nether and splits into smaller cubes."
+},
+{
+"name": "Mooshroom",
+"kind": "mob",
+"category": "passive",
+"text": "Mooshroom \u2014 passive mob: a cow that grows mushrooms and can give mushroom stew."
+},
+{
+"name": "Mule",
+"kind": "mob",
+"category": "passive",
+"text": "Mule \u2014 passive mob: a horse-donkey mix that carries a chest."
+},
+{
+"name": "Nautilus",
+"kind": "mob",
+"category": "passive",
+"text": "Nautilus \u2014 passive mob: an ocean shell mob that drifts with the current."
+},
+{
+"name": "Ocelot",
+"kind": "mob",
+"category": "passive",
+"text": "Ocelot \u2014 passive mob: a jungle cat that can be tamed into a cat."
+},
+{
+"name": "Panda",
+"kind": "mob",
+"category": "passive",
+"text": "Panda \u2014 passive mob: a bamboo-eating bear with several personalities."
+},
+{
+"name": "Parched",
+"kind": "mob",
+"category": "hostile",
+"text": "Parched \u2014 hostile mob: a desert skeleton that throws arrows and does not burn."
+},
+{
+"name": "Parrot",
+"kind": "mob",
+"category": "passive",
+"text": "Parrot \u2014 passive mob: a shoulder-riding bird that imitates nearby mob sounds."
+},
+{
+"name": "Phantom",
+"kind": "mob",
+"category": "hostile",
+"text": "Phantom \u2014 hostile mob: swoops at players who have not slept for several days."
+},
+{
+"name": "Pig",
+"kind": "mob",
+"category": "passive",
+"text": "Pig \u2014 passive mob: drops pork chops and can wear a saddle."
+},
+{
+"name": "Piglin",
+"kind": "mob",
+"category": "neutral",
+"text": "Piglin \u2014 neutral mob: trades gold in the Nether and hates being in the Overworld."
+},
+{
+"name": "Piglin Brute",
+"kind": "mob",
+"category": "hostile",
+"text": "Piglin Brute \u2014 hostile mob: a piglin that never trades and attacks on sight."
+},
+{
+"name": "Pillager",
+"kind": "mob",
+"category": "hostile",
+"text": "Pillager \u2014 hostile mob: a raider that crossbows you and captains lead raids."
+},
+{
+"name": "Player",
+"kind": "mob",
+"category": "other",
+"text": "Player \u2014 other mob: another player, not a mob - treat them as a person."
+},
+{
+"name": "Polar Bear",
+"kind": "mob",
+"category": "neutral",
+"text": "Polar Bear \u2014 neutral mob: an arctic bear that attacks when you come close."
+},
+{
+"name": "Pufferfish",
+"kind": "mob",
+"category": "neutral",
+"text": "Pufferfish \u2014 neutral mob: inflates and poisons anything that touches it."
+},
+{
+"name": "Rabbit",
+"kind": "mob",
+"category": "passive",
+"text": "Rabbit \u2014 passive mob: a hopping mob that drops rabbit hide and meat."
+},
+{
+"name": "Ravager",
+"kind": "mob",
+"category": "hostile",
+"text": "Ravager \u2014 hostile mob: a raider beast that breaks crops and charges."
+},
+{
+"name": "Salmon",
+"kind": "mob",
+"category": "passive",
+"text": "Salmon \u2014 passive mob: a larger fish that swims upstream."
+},
+{
+"name": "Sheep",
+"kind": "mob",
+"category": "passive",
+"text": "Sheep \u2014 passive mob: grows wool that can be sheared and dyed."
+},
+{
+"name": "Shulker",
+"kind": "mob",
+"category": "hostile",
+"text": "Shulker \u2014 hostile mob: an End mob that floats and shoots levitation."
+},
+{
+"name": "Silverfish",
+"kind": "mob",
+"category": "hostile",
+"text": "Silverfish \u2014 hostile mob: hides in infested stone and calls others when attacked."
+},
+{
+"name": "Skeleton",
+"kind": "mob",
+"category": "hostile",
+"text": "Skeleton \u2014 hostile mob: fires arrows from a bow and burns in daylight."
+},
+{
+"name": "Skeleton Horse",
+"kind": "mob",
+"category": "neutral",
+"text": "Skeleton Horse \u2014 neutral mob: a horse that appears during thunderstorms and can be ridden underwater."
+},
+{
+"name": "Slime",
+"kind": "mob",
+"category": "hostile",
+"text": "Slime \u2014 hostile mob: bounces and splits into smaller slimes."
+},
+{
+"name": "Sniffer",
+"kind": "mob",
+"category": "passive",
+"text": "Sniffer \u2014 passive mob: hatches from an egg and digs up ancient seeds."
+},
+{
+"name": "Snow Golem",
+"kind": "mob",
+"category": "utility",
+"text": "Snow Golem \u2014 utility mob: throws snowballs and leaves a trail of snow."
+},
+{
+"name": "Spider",
+"kind": "mob",
+"category": "hostile",
+"text": "Spider \u2014 hostile mob: climbs walls and turns neutral in bright light."
+},
+{
+"name": "Squid",
+"kind": "mob",
+"category": "passive",
+"text": "Squid \u2014 passive mob: drops ink sacks and flees from players."
+},
+{
+"name": "Stray",
+"kind": "mob",
+"category": "hostile",
+"text": "Stray \u2014 hostile mob: a cold-climate skeleton with slowness arrows."
+},
+{
+"name": "Strider",
+"kind": "mob",
+"category": "passive",
+"text": "Strider \u2014 passive mob: a lava-walking mount that needs a saddle."
+},
+{
+"name": "Sulfur Cube",
+"kind": "mob",
+"category": "hostile",
+"text": "Sulfur Cube \u2014 hostile mob: a bouncing cube from the sulfur caves."
+},
+{
+"name": "Tadpole",
+"kind": "mob",
+"category": "passive",
+"text": "Tadpole \u2014 passive mob: grows into a frog."
+},
+{
+"name": "Trader Llama",
+"kind": "mob",
+"category": "utility",
+"text": "Trader Llama \u2014 utility mob: carries a wandering trader's goods."
+},
+{
+"name": "Tropical Fish",
+"kind": "mob",
+"category": "passive",
+"text": "Tropical Fish \u2014 passive mob: a colourful fish that can be captured in a bucket."
+},
+{
+"name": "Turtle",
+"kind": "mob",
+"category": "passive",
+"text": "Turtle \u2014 passive mob: lays eggs on beaches and gives scute."
+},
+{
+"name": "Vex",
+"kind": "mob",
+"category": "hostile",
+"text": "Vex \u2014 hostile mob: a flying sword that phases through walls, summoned by evokers."
+},
+{
+"name": "Villager",
+"kind": "mob",
+"category": "passive",
+"text": "Villager \u2014 passive mob: trades goods and works a profession at a job site block."
+},
+{
+"name": "Vindicator",
+"kind": "mob",
+"category": "hostile",
+"text": "Vindicator \u2014 hostile mob: a raider that swings an iron axe."
+},
+{
+"name": "Wandering Trader",
+"kind": "mob",
+"category": "passive",
+"text": "Wandering Trader \u2014 passive mob: arrives with llamas and sells rare items."
+},
+{
+"name": "Warden",
+"kind": "mob",
+"category": "hostile",
+"text": "Warden \u2014 hostile mob: senses vibration in the deep dark and hits hard enough to kill instantly."
+},
+{
+"name": "Witch",
+"kind": "mob",
+"category": "hostile",
+"text": "Witch \u2014 hostile mob: throws splash potions of poison, slowness and harm."
+},
+{
+"name": "Wither",
+"kind": "mob",
+"category": "boss",
+"text": "Wither \u2014 boss mob: a summoned boss that fires skulls and destroys blocks."
+},
+{
+"name": "Wither Skeleton",
+"kind": "mob",
+"category": "hostile",
+"text": "Wither Skeleton \u2014 hostile mob: a Nether skeleton whose hits give the wither effect."
+},
+{
+"name": "Wolf",
+"kind": "mob",
+"category": "neutral",
+"text": "Wolf \u2014 neutral mob: can be tamed and will fight beside you."
+},
+{
+"name": "Zoglin",
+"kind": "mob",
+"category": "hostile",
+"text": "Zoglin \u2014 hostile mob: a zombified hoglin that charges."
+},
+{
+"name": "Zombie",
+"kind": "mob",
+"category": "hostile",
+"text": "Zombie \u2014 hostile mob: shambles toward players and burns in daylight."
+},
+{
+"name": "Zombie Horse",
+"kind": "mob",
+"category": "neutral",
+"text": "Zombie Horse \u2014 neutral mob: a rideable undead horse."
+},
+{
+"name": "Zombie Nautilus",
+"kind": "mob",
+"category": "hostile",
+"text": "Zombie Nautilus \u2014 hostile mob: an undead nautilus that drifts through the ocean."
+},
+{
+"name": "Zombie Villager",
+"kind": "mob",
+"category": "hostile",
+"text": "Zombie Villager \u2014 hostile mob: a zombie that can be cured back into a villager."
+},
+{
+"name": "Zombified Piglin",
+"kind": "mob",
+"category": "neutral",
+"text": "Zombified Piglin \u2014 neutral mob: wanders the Nether and attacks in a group if provoked."
+},
+{
+"name": "Arrow",
+"kind": "mob",
+"category": "projectile",
+"text": "Arrow \u2014 projectile mob: fired from bows and crossbows and sticks into blocks."
+},
+{
+"name": "Absorption",
+"kind": "effect",
+"category": "effect",
+"text": "Absorption \u2014 potion effect: adds extra yellow hearts that soak damage first."
+},
+{
+"name": "Bad Omen",
+"kind": "effect",
+"category": "effect",
+"text": "Bad Omen \u2014 potion effect: makes the next village you enter start a raid."
+},
+{
+"name": "Blindness",
+"kind": "effect",
+"category": "effect",
+"text": "Blindness \u2014 potion effect: blacks out your screen except a small radius."
+},
+{
+"name": "Breath of the Nautilus",
+"kind": "effect",
+"category": "effect",
+"text": "Breath of the Nautilus \u2014 potion effect: lets you breathe underwater for a short time."
+},
+{
+"name": "Conduit Power",
+"kind": "effect",
+"category": "effect",
+"text": "Conduit Power \u2014 potion effect: gives underwater breathing, night vision and mining speed near a conduit."
+},
+{
+"name": "Dolphin's Grace",
+"kind": "effect",
+"category": "effect",
+"text": "Dolphin's Grace \u2014 potion effect: makes you swim much faster beside a dolphin."
+},
+{
+"name": "Fire Resistance",
+"kind": "effect",
+"category": "effect",
+"text": "Fire Resistance \u2014 potion effect: stops fire and lava damage."
+},
+{
+"name": "Glowing",
+"kind": "effect",
+"category": "effect",
+"text": "Glowing \u2014 potion effect: outlines you so every player can see you through walls."
+},
+{
+"name": "Haste",
+"kind": "effect",
+"category": "effect",
+"text": "Haste \u2014 potion effect: makes you mine blocks faster."
+},
+{
+"name": "Health Boost",
+"kind": "effect",
+"category": "effect",
+"text": "Health Boost \u2014 potion effect: raises your maximum health."
+},
+{
+"name": "Hero of the Village",
+"kind": "effect",
+"category": "effect",
+"text": "Hero of the Village \u2014 potion effect: makes villagers give you discounts after a raid."
+},
+{
+"name": "Hunger",
+"kind": "effect",
+"category": "effect",
+"text": "Hunger \u2014 potion effect: drains your food bar faster."
+},
+{
+"name": "Infested",
+"kind": "effect",
+"category": "effect",
+"text": "Infested \u2014 potion effect: sometimes spawns a silverfish when you take damage."
+},
+{
+"name": "Instant Health",
+"kind": "effect",
+"category": "effect",
+"text": "Instant Health \u2014 potion effect: restores health immediately, and hurts the undead."
+},
+{
+"name": "Instant Damage",
+"kind": "effect",
+"category": "effect",
+"text": "Instant Damage \u2014 potion effect: removes health immediately, and heals the undead."
+},
+{
+"name": "Invisibility",
+"kind": "effect",
+"category": "effect",
+"text": "Invisibility \u2014 potion effect: hides your body, though armour still shows."
+},
+{
+"name": "Jump Boost",
+"kind": "effect",
+"category": "effect",
+"text": "Jump Boost \u2014 potion effect: makes you jump higher and take less fall damage."
+},
+{
+"name": "Levitation",
+"kind": "effect",
+"category": "effect",
+"text": "Levitation \u2014 potion effect: floats you upward and makes you fall slowly."
+},
+{
+"name": "Luck",
+"kind": "effect",
+"category": "effect",
+"text": "Luck \u2014 potion effect: improves loot rolls from fishing and chests."
+},
+{
+"name": "Mining Fatigue",
+"kind": "effect",
+"category": "effect",
+"text": "Mining Fatigue \u2014 potion effect: makes you mine far slower."
+},
+{
+"name": "Nausea",
+"kind": "effect",
+"category": "effect",
+"text": "Nausea \u2014 potion effect: warps your screen and makes you wobble."
+},
+{
+"name": "Night Vision",
+"kind": "effect",
+"category": "effect",
+"text": "Night Vision \u2014 potion effect: lets you see in the dark."
+},
+{
+"name": "Oozing",
+"kind": "effect",
+"category": "effect",
+"text": "Oozing \u2014 potion effect: makes slimes spawn when you die."
+},
+{
+"name": "Poison",
+"kind": "effect",
+"category": "effect",
+"text": "Poison \u2014 potion effect: drains health but never below half a heart."
+},
+{
+"name": "Raid Omen",
+"kind": "effect",
+"category": "effect",
+"text": "Raid Omen \u2014 potion effect: starts a raid when you enter a village."
+},
+{
+"name": "Regeneration",
+"kind": "effect",
+"category": "effect",
+"text": "Regeneration \u2014 potion effect: restores health steadily over time."
+},
+{
+"name": "Resistance",
+"kind": "effect",
+"category": "effect",
+"text": "Resistance \u2014 potion effect: reduces all incoming damage."
+},
+{
+"name": "Saturation",
+"kind": "effect",
+"category": "effect",
+"text": "Saturation \u2014 potion effect: refills hunger and hidden saturation instantly."
+},
+{
+"name": "Slow Falling",
+"kind": "effect",
+"category": "effect",
+"text": "Slow Falling \u2014 potion effect: stops fall damage and slows your descent."
+},
+{
+"name": "Slowness",
+"kind": "effect",
+"category": "effect",
+"text": "Slowness \u2014 potion effect: makes you walk and move slower."
+},
+{
+"name": "Speed",
+"kind": "effect",
+"category": "effect",
+"text": "Speed \u2014 potion effect: makes you move faster."
+},
+{
+"name": "Strength",
+"kind": "effect",
+"category": "effect",
+"text": "Strength \u2014 potion effect: increases your melee damage."
+},
+{
+"name": "Trial Omen",
+"kind": "effect",
+"category": "effect",
+"text": "Trial Omen \u2014 potion effect: makes trial spawners nearby get stronger and drop better loot."
+},
+{
+"name": "Bad Luck",
+"kind": "effect",
+"category": "effect",
+"text": "Bad Luck \u2014 potion effect: makes loot rolls worse, the opposite of luck."
+},
+{
+"name": "Water Breathing",
+"kind": "effect",
+"category": "effect",
+"text": "Water Breathing \u2014 potion effect: stops your air from running out underwater."
+},
+{
+"name": "Weakness",
+"kind": "effect",
+"category": "effect",
+"text": "Weakness \u2014 potion effect: lowers your melee damage."
+},
+{
+"name": "Weaving",
+"kind": "effect",
+"category": "effect",
+"text": "Weaving \u2014 potion effect: makes cobwebs spread where things die."
+},
+{
+"name": "Wind Charged",
+"kind": "effect",
+"category": "effect",
+"text": "Wind Charged \u2014 potion effect: pops you into the air when you are hit, from a breeze."
+},
+{
+"name": "Wither",
+"kind": "effect",
+"category": "effect",
+"text": "Wither \u2014 potion effect: drains health and can kill you."
+},
+{
+"name": "Bamboo Jungle Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Bamboo Jungle Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Birch Forest Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Birch Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Cherry Grove Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Cherry Grove Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Dappled Forest Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Dappled Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Flower Forest Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Flower Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Forest Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Meadow Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Meadow Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Old Growth Birch Forest Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Old Growth Birch Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Old Growth Pine Taiga Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Old Growth Pine Taiga Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Old Growth Spruce Taiga Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Old Growth Spruce Taiga Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Pale Garden Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Pale Garden Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Savanna Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Savanna Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Snowy Taiga Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Snowy Taiga Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Sparse Jungle Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Sparse Jungle Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Swamp Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Swamp Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Taiga Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Taiga Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Windswept Forest Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Windswept Forest Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Wooded Badlands Abandoned Camp",
+"kind": "structure",
+"category": "structure",
+"text": "Wooded Badlands Abandoned Camp \u2014 structure: a camp with a tent, a campfire, a barrel and a sleeping traveller's loot."
+},
+{
+"name": "Ancient City",
+"kind": "structure",
+"category": "structure",
+"text": "Ancient City \u2014 structure: a sculk city in the deep dark with loot and a warden beneath it."
+},
+{
+"name": "Bastion Remnant",
+"kind": "structure",
+"category": "structure",
+"text": "Bastion Remnant \u2014 structure: a piglin fortress in the Nether with gold and brutes."
+},
+{
+"name": "Buried Treasure",
+"kind": "structure",
+"category": "structure",
+"text": "Buried Treasure \u2014 structure: a chest marked by a treasure map, buried in sand."
+},
+{
+"name": "Desert Pyramid",
+"kind": "structure",
+"category": "structure",
+"text": "Desert Pyramid \u2014 structure: a sandstone pyramid with treasure and a TNT trap."
+},
+{
+"name": "End City",
+"kind": "structure",
+"category": "structure",
+"text": "End City \u2014 structure: a floating End tower with elytra and shulker chests."
+},
+{
+"name": "Nether Fortress",
+"kind": "structure",
+"category": "structure",
+"text": "Nether Fortress \u2014 structure: a Nether bridge structure full of blazes and wither skeletons."
+},
+{
+"name": "Igloo",
+"kind": "structure",
+"category": "structure",
+"text": "Igloo \u2014 structure: a snow hut that hides a basement laboratory."
+},
+{
+"name": "Jungle Pyramid",
+"kind": "structure",
+"category": "structure",
+"text": "Jungle Pyramid \u2014 structure: a desert pyramid with a hidden chamber and a TNT trap."
+},
+{
+"name": "Woodland Mansion",
+"kind": "structure",
+"category": "structure",
+"text": "Woodland Mansion \u2014 structure: a huge mansion of illagers, with an evoker and a secret room."
+},
+{
+"name": "Mineshaft",
+"kind": "structure",
+"category": "structure",
+"text": "Mineshaft \u2014 structure: an abandoned mine of rails, chests and cave spiders."
+},
+{
+"name": "Badlands Mineshaft",
+"kind": "structure",
+"category": "structure",
+"text": "Badlands Mineshaft \u2014 structure: an abandoned mine of rails, chests and cave spiders."
+},
+{
+"name": "Ocean Monument",
+"kind": "structure",
+"category": "structure",
+"text": "Ocean Monument \u2014 structure: a prismarine monument guarded by guardians and an elder guardian."
+},
+{
+"name": "Nether Fossil",
+"kind": "structure",
+"category": "structure",
+"text": "Nether Fossil \u2014 structure: bones buried in sand or gravel, with coal in the skull."
+},
+{
+"name": "Warm Ocean Ruins",
+"kind": "structure",
+"category": "structure",
+"text": "Warm Ocean Ruins \u2014 structure: a sunken ruin with loot and buried chests."
+},
+{
+"name": "Cold Ocean Ruins",
+"kind": "structure",
+"category": "structure",
+"text": "Cold Ocean Ruins \u2014 structure: a sunken ruin with loot and buried chests."
+},
+{
+"name": "Pillager Outpost",
+"kind": "structure",
+"category": "structure",
+"text": "Pillager Outpost \u2014 structure: a wooden tower where pillagers spawn and a captain waits."
+},
+{
+"name": "Ruined Portal",
+"kind": "structure",
+"category": "structure",
+"text": "Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+},
+{
+"name": "Desert Ruined Portal",
+"kind": "structure",
+"category": "structure",
+"text": "Desert Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+},
+{
+"name": "Jungle Ruined Portal",
+"kind": "structure",
+"category": "structure",
+"text": "Jungle Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+},
+{
+"name": "Mountain Ruined Portal",
+"kind": "structure",
+"category": "structure",
+"text": "Mountain Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+},
+{
+"name": "Ocean Ruined Portal",
+"kind": "structure",
+"category": "structure",
+"text": "Ocean Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+},
+{
+"name": "Swamp Ruined Portal",
+"kind": "structure",
+"category": "structure",
+"text": "Swamp Ruined Portal \u2014 structure: a broken Nether portal with a chest of gold blocks and a flint and steel."
+},
+{
+"name": "Shipwreck",
+"kind": "structure",
+"category": "structure",
+"text": "Shipwreck \u2014 structure: a broken ship with loot chests and sometimes a treasure map."
+},
+{
+"name": "Beached Shipwreck",
+"kind": "structure",
+"category": "structure",
+"text": "Beached Shipwreck \u2014 structure: a broken ship with loot chests and sometimes a treasure map."
+},
+{
+"name": "Stronghold",
+"kind": "structure",
+"category": "structure",
+"text": "Stronghold \u2014 structure: a stone fortress with an end portal and silverfish."
+},
+{
+"name": "Swamp Hut",
+"kind": "structure",
+"category": "structure",
+"text": "Swamp Hut \u2014 structure: a swamp hut where a witch lives."
+},
+{
+"name": "Trail Ruins",
+"kind": "structure",
+"category": "structure",
+"text": "Trail Ruins \u2014 structure: buried ruins with suspicious gravel and pottery sherds."
+},
+{
+"name": "Trial Chambers",
+"kind": "structure",
+"category": "structure",
+"text": "Trial Chambers \u2014 structure: a copper chamber of trial spawners, vaults and breeze fights."
+},
+{
+"name": "Plains Village",
+"kind": "structure",
+"category": "structure",
+"text": "Plains Village \u2014 structure: a village of villagers, farms and a bell for trading."
+},
+{
+"name": "Snowy Village",
+"kind": "structure",
+"category": "structure",
+"text": "Snowy Village \u2014 structure: a village of villagers, farms and a bell for trading."
+},
+{
+"name": "Savanna Village",
+"kind": "structure",
+"category": "structure",
+"text": "Savanna Village \u2014 structure: a village of villagers, farms and a bell for trading."
+},
+{
+"name": "Desert Village",
+"kind": "structure",
+"category": "structure",
+"text": "Desert Village \u2014 structure: a village of villagers, farms and a bell for trading."
+},
+{
+"name": "Taiga Village",
+"kind": "structure",
+"category": "structure",
+"text": "Taiga Village \u2014 structure: a village of villagers, farms and a bell for trading."
+},
+{
+"name": "companion",
+"kind": "self",
+"category": "utility",
+"text": "companion \u2014 your own behaviour: a baby Happy Ghast who follows you as your companion."
+},
+{
+"name": "pip",
+"kind": "self",
+"category": "utility",
+"text": "pip \u2014 your own behaviour: a baby Happy Ghast who follows you as your companion."
+},
+{
+"name": "mode follow",
+"kind": "self",
+"category": "mechanism",
+"text": "mode follow \u2014 your own behaviour: you fly behind the player and stay close."
+},
+{
+"name": "mode stay",
+"kind": "self",
+"category": "mechanism",
+"text": "mode stay \u2014 your own behaviour: you hold your position and wait where you are left."
+},
+{
+"name": "mode wander",
+"kind": "self",
+"category": "mechanism",
+"text": "mode wander \u2014 your own behaviour: you drift around a small area on your own."
+},
+{
+"name": "fetch",
+"kind": "self",
+"category": "support",
+"text": "fetch \u2014 your own behaviour: you pick up nearby dropped items and bring them back to the player."
+},
+{
+"name": "light",
+"kind": "self",
+"category": "support",
+"text": "light \u2014 your own behaviour: you glow and light up the area around the player."
+},
+{
+"name": "heal",
+"kind": "self",
+"category": "support",
+"text": "heal \u2014 your own behaviour: you heal the player when their health drops low."
+},
+{
+"name": "alarm",
+"kind": "self",
+"category": "support",
+"text": "alarm \u2014 your own behaviour: you call out when hostile mobs come close."
+},
+{
+"name": "soothe",
+"kind": "self",
+"category": "support",
+"text": "soothe \u2014 your own behaviour: you calm the player after a scare."
+},
+{
+"name": "plague",
+"kind": "self",
+"category": "mechanism",
+"text": "plague \u2014 your own behaviour: NobleVitality's sickness - it affects the player, never you."
+},
+{
+"name": "trust",
+"kind": "self",
+"category": "mechanism",
+"text": "trust \u2014 your own behaviour: how much the player has earned your better manners."
+},
+{
+"name": "affection",
+"kind": "self",
+"category": "mechanism",
+"text": "affection \u2014 your own behaviour: how fond of the player you are, which you deny."
+},
+{
+"name": "stamina",
+"kind": "self",
+"category": "mechanism",
+"text": "stamina \u2014 your own behaviour: the player's energy from NobleVitality; low stamina makes you worry."
+}
+]
+}
